@@ -1,5 +1,6 @@
-<!doctype html>
+Index 2
 
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -61,644 +62,365 @@ const $=id=>document.getElementById(id);
 let history=[],busy=false,lastAnswer='';
 let chats=JSON.parse(localStorage.getItem('petrux_chats')||'[]');
 let currentChat=Date.now().toString();
-
 /* AUTOMATIC MULTILINGUAL SPEECH */
 let speechVoices=[];
 let activeSpeechButton=null;
-let currentAudio=null;
-let currentAudioUrl=null;
-let activeAudioResolve=null;
-let speechRunId=0;
-
 function loadSpeechVoices(){
-if(!(‘speechSynthesis’ in window))return;
+if(!('speechSynthesis' in window))return;
 speechVoices=window.speechSynthesis.getVoices()||[];
 }
-if(‘speechSynthesis’ in window){
+if('speechSynthesis' in window){
 loadSpeechVoices();
 window.speechSynthesis.onvoiceschanged=loadSpeechVoices;
 }
-
-/* Detect the language of the answer automatically. */
 function detectSpeechLanguage(text){
-const value=String(text||’’).trim();
+const value=String(text||'').trim();
 const lower=value.toLowerCase();
-
-if(/[\u0600-\u06ff]/.test(value))return ‘ar’;
-if(/[\u0900-\u097f]/.test(value))return ‘hi’;
-if(/[\u0980-\u09ff]/.test(value))return ‘bn’;
-if(/[\u0a00-\u0a7f]/.test(value))return ‘pa’;
-if(/[\u0e00-\u0e7f]/.test(value))return ‘th’;
-if(/[\u3040-\u30ff\u4e00-\u9fff]/.test(value))return ‘ja’;
-if(/[\uac00-\ud7af]/.test(value))return ‘ko’;
-if(/[\u0400-\u04ff]/.test(value))return ‘ru’;
-if(/[\u0370-\u03ff]/.test(value))return ‘el’;
-
-const label=lower.match(/^\s*(yoruba|igbo|hausa|nigerian english|nigerian pidgin|pidgin|french|spanish|arabic|german|portuguese|italian|hindi|swahili|english)\s*(translation|version|language)?\s*[:-]/);
-
+if(/[\u0600-\u06ff]/.test(value))return 'ar';
+if(/[\u0900-\u097f]/.test(value))return 'hi';
+if(/[\u0980-\u09ff]/.test(value))return 'bn';
+if(/[\u0a00-\u0a7f]/.test(value))return 'pa';
+if(/[\u0e00-\u0e7f]/.test(value))return 'th';
+if(/[\u3040-\u30ff\u4e00-\u9fff]/.test(value))return 'ja';
+if(/[\uac00-\ud7af]/.test(value))return 'ko';
+if(/[\u0400-\u04ff]/.test(value))return 'ru';
+if(/[\u0370-\u03ff]/.test(value))return 'el';
+const label=lower.match(/^\s*(yoruba|igbo|nigerian pidgin|pidgin|french|spanish|arabic|german|portuguese|italian|hindi|swahili|english)\s*(translation|version|language)?\s*[:\-]/);
 if(label){
 const labels={
-yoruba:‘yo’,
-igbo:‘ig’,
-hausa:‘ha’,
-‘nigerian english’:‘en’,
-‘nigerian pidgin’:‘pcm’,
-pidgin:‘pcm’,
-french:‘fr’,
-spanish:‘es’,
-arabic:‘ar’,
-german:‘de’,
-portuguese:‘pt’,
-italian:‘it’,
-hindi:‘hi’,
-swahili:‘sw’,
-english:‘en’
+yoruba:'yo',igbo:'ig', 'nigerian pidgin':'pcm',pidgin:'pcm',
+french:'fr',spanish:'es',arabic:'ar',german:'de',
+portuguese:'pt',italian:'it',hindi:'hi',swahili:'sw',
+english:'en'
 };
-return labels[label[1]]||‘en’;
+return labels[label[1]]||'en';
 }
-
-const words=lower.match(/[\p{L}’]+/gu)||[];
-const joined=’ ‘+words.join(’ ‘)+’ ‘;
-const countMatches=list=>list.reduce((n,word)=>n+(joined.includes(’ ‘+word+’ ’)?1:0),0);
-
+const words=lower.match(/[\p{L}']+/gu)||[];
+const joined=' '+words.join(' ')+' ';
+const countMatches=list=>list.reduce((n,word)=>n+(joined.includes(' '+word+' ')?1:0),0);
 const languageSignals=[
-[‘yo’,[‘ẹ káàárọ̀’,‘ẹ káàsán’,‘ẹ káalẹ́’,‘ẹ ṣé’,‘ẹ jọ̀ọ́’,‘mo nífẹ̀ẹ́ rẹ’,‘mo fẹ́ràn rẹ’,‘báwo ni’,‘dáadáa’,‘ọmọ’,‘orúkọ’,‘ṣé’,‘àwọn’,‘kí ló’,‘ẹ kú’]],
-[‘ig’,[‘ndewo’,‘kedu’,‘daalụ’,‘biko’,‘anyị’,‘ụtụtụ’,‘ọ dị mma’,‘ị hụrụ’,‘nna’,‘nne’,‘ụlọ’,‘nwanne’,‘m hụrụ gị n’anya’,‘m hụrụ gị nanya’]],
-[‘ha’,[‘sannu’,‘na gode’,‘yaya dai’,‘lafiya lau’,‘lafiya’,‘ina kwana’,‘ina yini’,‘ina wuni’,‘kai ne’,‘ke ce’,‘don Allah’,‘nagode’,‘barka da zuwa’,‘yaya kake’,‘yaya kike’]],
-[‘pcm’,[‘how far’,‘wetin’,‘wahala’,‘abeg’,‘na so’,‘no be’,‘dey’,‘dem’,‘una’,‘oga’,‘abi’,‘sha’,‘sabi’,‘chop’,‘shey’,‘e don’,‘i go’,‘make we’,‘wetin happen’]],
-[‘fr’,[‘bonjour’,‘bonsoir’,‘merci’,‘comment’,‘pourquoi’,‘au revoir’,‘je suis’,‘vous êtes’,‘mon amour’,‘je t aime’,‘s il vous plaît’]],
-[‘es’,[‘hola’,‘gracias’,‘buenos’,‘buenas’,‘como estas’,‘cómo estás’,‘por favor’,‘te quiero’,‘mi amor’,‘español’,‘muchas’]],
-[‘de’,[‘guten’,‘danke’,‘bitte’,‘hallo’,‘ich bin’,‘wie geht’,‘auf wiedersehen’,‘liebe’]],
-[‘pt’,[‘olá’,‘obrigado’,‘obrigada’,‘bom dia’,‘boa noite’,‘por favor’,‘eu sou’,‘te amo’,‘você’]],
-[‘it’,[‘ciao’,‘grazie’,‘buongiorno’,‘buonasera’,‘per favore’,‘ti amo’,‘come stai’]],
-[‘sw’,[‘habari’,‘asante’,‘karibu’,‘jambo’,‘tafadhali’,‘nakupenda’,‘hujambo’]]
+['yo',['ẹ káàárọ̀','ẹ káàsán','ẹ káalẹ́','ẹ ṣé','ẹ jọ̀ọ́','mo nífẹ̀ẹ́ rẹ','mo fẹ́ràn rẹ','báwo ni','dáadáa','ọmọ','orúkọ','ṣé','àwọn','kí ló','ẹ kú']],
+['ig',['ndewo','kedu','daalụ','biko','anyị','ụtụtụ','ọ dị mma','ị hụrụ','nna','nne','ụlọ','nwanne','m hụrụ gị n’anya','m hụrụ gị nanya']],
+['pcm',['how far','wetin','wahala','abeg','na so','no be','dey','dem','una','oga','abi','sha','sabi','chop','shey','e don','i go','make we','wetin happen']],
+['fr',['bonjour','bonsoir','merci','comment','pourquoi','au revoir','je suis','vous êtes','mon amour','je t aime','s il vous plaît']],
+['es',['hola','gracias','buenos','buenas','como estas','cómo estás','por favor','te quiero','mi amor','español','muchas']],
+['de',['guten','danke','bitte','hallo','ich bin','wie geht','auf wiedersehen','liebe']],
+['pt',['olá','obrigado','obrigada','bom dia','boa noite','por favor','eu sou','te amo','você']],
+['it',['ciao','grazie','buongiorno','buonasera','per favore','ti amo','come stai']],
+['sw',['habari','asante','karibu','jambo','tafadhali','nakupenda','hujambo']]
 ];
-
-let best=‘en’,bestScore=0;
-
+let best='en',bestScore=0;
 for(const [language,signals] of languageSignals){
 let score=0;
 for(const signal of signals){
-if(signal.includes(’ ’)){
+if(signal.includes(' ')){
 if(lower.includes(signal))score+=2;
 }else score+=countMatches([signal]);
 }
 if(score>bestScore){bestScore=score;best=language}
 }
-
-return bestScore>0?best:‘en’;
+return bestScore>0?best:'en';
 }
-
 function localeForLanguage(language){
 const locales={
-en:[‘en-NG’,‘en-GB’,‘en-US’,‘en-ZA’,‘en-AU’],
-yo:[‘yo-NG’,‘yo’],
-ig:[‘ig-NG’,‘ig’],
-ha:[‘ha-NG’,‘ha’],
-pcm:[‘pcm-NG’,‘en-NG’,‘en-GB’,‘en-US’],
-fr:[‘fr-FR’,‘fr-CA’,‘fr’],
-es:[‘es-ES’,‘es-MX’,‘es’],
-ar:[‘ar-SA’,‘ar-EG’,‘ar’],
-de:[‘de-DE’,‘de-AT’,‘de’],
-pt:[‘pt-PT’,‘pt-BR’,‘pt’],
-it:[‘it-IT’,‘it’],
-hi:[‘hi-IN’,‘hi’],
-bn:[‘bn-BD’,‘bn-IN’,‘bn’],
-pa:[‘pa-IN’,‘pa’],
-th:[‘th-TH’,‘th’],
-ja:[‘ja-JP’,‘ja’],
-ko:[‘ko-KR’,‘ko’],
-ru:[‘ru-RU’,‘ru’],
-el:[‘el-GR’,‘el’],
-sw:[‘sw-KE’,‘sw-TZ’,‘sw’]
+en:['en-NG','en-GB','en-US','en-ZA','en-AU'],
+yo:['yo-NG','yo'],
+ig:['ig-NG','ig'],
+pcm:['pcm-NG','en-NG','en-GB','en-US'],
+fr:['fr-FR','fr-CA','fr'],
+es:['es-ES','es-MX','es'],
+ar:['ar-SA','ar-EG','ar'],
+de:['de-DE','de-AT','de'],
+pt:['pt-PT','pt-BR','pt'],
+it:['it-IT','it'],
+hi:['hi-IN','hi'],
+bn:['bn-BD','bn-IN','bn'],
+pa:['pa-IN','pa'],
+th:['th-TH','th'],
+ja:['ja-JP','ja'],
+ko:['ko-KR','ko'],
+ru:['ru-RU','ru'],
+el:['el-GR','el'],
+sw:['sw-KE','sw-TZ','sw']
 };
 return locales[language]||[language];
 }
-
 function chooseSpeechVoice(language){
 loadSpeechVoices();
 if(!speechVoices.length)return null;
-
 const preferred=localeForLanguage(language);
-
 for(const locale of preferred){
 const exact=speechVoices.find(voice=>voice.lang.toLowerCase()===locale.toLowerCase());
 if(exact)return exact;
 }
-
 for(const locale of preferred){
-const base=locale.split(’-’)[0].toLowerCase();
-const match=speechVoices.find(voice=>voice.lang.toLowerCase().split(’-’)[0]===base);
+const base=locale.split('-')[0].toLowerCase();
+const match=speechVoices.find(voice=>voice.lang.toLowerCase().split('-')[0]===base);
 if(match)return match;
 }
-
-if(language===‘pcm’||language===‘yo’||language===‘ig’||language===‘ha’){
-return speechVoices.find(voice=>voice.lang.toLowerCase()===‘en-ng’)||
-speechVoices.find(voice=>voice.lang.toLowerCase().startsWith(‘en-’))||
-speechVoices.find(voice=>voice.lang.toLowerCase().startsWith(‘en’))||null;
+if(language==='pcm'||language==='yo'||language==='ig'){
+return speechVoices.find(voice=>voice.lang.toLowerCase()==='en-ng')||
+speechVoices.find(voice=>voice.lang.toLowerCase().startsWith('en-'))||
+speechVoices.find(voice=>voice.lang.toLowerCase().startsWith('en'))||null;
 }
-
 return speechVoices.find(voice=>voice.default)||speechVoices[0]||null;
 }
-
-/* Split long answers into requests within the speech API’s 1,000-character limit. */
-function splitSpeechText(text,maxLength=950){
-const clean=String(text||’’).trim();
-if(clean.length<=maxLength)return clean?[clean]:[];
-
-const chunks=[];
-let remaining=clean;
-
-while(remaining.length>maxLength){
-let cut=remaining.lastIndexOf(’ ’,maxLength);
-
-if(cut<Math.floor(maxLength0.55)){
-cut=remaining.lastIndexOf(’.’,maxLength);
-if(cut<Math.floor(maxLength0.55))cut=remaining.lastIndexOf(’ ’,maxLength);
-}
-
-if(cut<1)cut=maxLength;
-
-chunks.push(remaining.slice(0,cut).trim());
-remaining=remaining.slice(cut).trim();
-}
-
-if(remaining)chunks.push(remaining);
-return chunks;
-}
-
 function stopSpeech(){
-speechRunId++;
-
-if(‘speechSynthesis’ in window){
-window.speechSynthesis.cancel();
-}
-
-if(currentAudio){
-try{
-currentAudio.pause();
-currentAudio.currentTime=0;
-}catch(error){}
-currentAudio=null;
-}
-
-if(activeAudioResolve){
-const resolve=activeAudioResolve;
-activeAudioResolve=null;
-resolve();
-}
-
-if(currentAudioUrl){
-URL.revokeObjectURL(currentAudioUrl);
-currentAudioUrl=null;
-}
-
+if('speechSynthesis' in window)window.speechSynthesis.cancel();
 if(activeSpeechButton){
-activeSpeechButton.textContent=‘🔊 Listen’;
+activeSpeechButton.textContent='🔊 Listen';
 activeSpeechButton.disabled=false;
 activeSpeechButton=null;
 }
 }
-
-/* Play one MP3 response returned by the Petrux backend. */
-async function playSpeechAudio(blob,runId){
-if(runId!==speechRunId)return;
-
-const audioUrl=URL.createObjectURL(blob);
-currentAudioUrl=audioUrl;
-
-const audio=new Audio(audioUrl);
-currentAudio=audio;
-
-await new Promise((resolve,reject)=>{
-let finished=false;
-
-const finish=()=>{
-if(finished)return;
-finished=true;
-audio.removeEventListener(‘ended’,onEnded);
-audio.removeEventListener(‘error’,onError);
-if(activeAudioResolve===finish)activeAudioResolve=null;
-resolve();
-};
-
-const onEnded=()=>finish();
-const onError=()=>{
-if(finished)return;
-finished=true;
-audio.removeEventListener(‘ended’,onEnded);
-audio.removeEventListener(‘error’,onError);
-if(activeAudioResolve===finish)activeAudioResolve=null;
-reject(new Error(‘Audio playback failed.’));
-};
-
-activeAudioResolve=finish;
-audio.addEventListener(‘ended’,onEnded);
-audio.addEventListener(‘error’,onError);
-
-audio.play().catch(onError);
-});
-
-if(currentAudio===audio)currentAudio=null;
-
-if(currentAudioUrl===audioUrl){
-URL.revokeObjectURL(audioUrl);
-currentAudioUrl=null;
-}
-}
-
-/* Naija Speech API playback. The API key stays on the server. */
-async function speakWithNaijaAPI(text,language,runId){
-const chunks=splitSpeechText(text);
-
-for(const chunk of chunks){
-if(runId!==speechRunId)return;
-
-const response=await fetch(’/api/tts’,{
-method:‘POST’,
-headers:{‘Content-Type’:‘application/json’},
-body:JSON.stringify({
-text:chunk,
-language:language
-})
-});
-
-if(!response.ok){
-let message=‘Naija speech service is unavailable.’;
-try{
-const data=await response.json();
-message=data.error||message;
-}catch(error){}
-throw new Error(message);
-}
-
-const contentType=response.headers.get(‘content-type’)||’’;
-
-if(!contentType.includes(‘audio’)&&!contentType.includes(‘octet-stream’)){
-throw new Error(‘The speech service did not return audio.’);
-}
-
-const audioBlob=await response.blob();
-
-if(!audioBlob.size)throw new Error(‘The speech service returned empty audio.’);
-
-if(runId!==speechRunId)return;
-
-await playSpeechAudio(audioBlob,runId);
-}
-}
-
-/* Browser speech fallback for unsupported languages or API errors. */
-function speakWithBrowser(text,language,button,runId){
-if(!(‘speechSynthesis’ in window)||!(‘SpeechSynthesisUtterance’ in window)){
-if(button&&button===activeSpeechButton){
-button.textContent=‘🔊 Listen’;
-button.disabled=false;
-activeSpeechButton=null;
-}
-alert(‘Speech playback is not supported by this browser.’);
+function speakText(text,button=null){
+if(!('speechSynthesis' in window)||!('SpeechSynthesisUtterance' in window)){
+alert('Speech playback is not supported by this browser. Try another browser or device.');
 return;
 }
-
-if(runId!==speechRunId)return;
-
-const utterance=new SpeechSynthesisUtterance(String(text||’’));
+const cleanText=String(text||'').trim();
+if(!cleanText)return;
+stopSpeech();
+const language=detectSpeechLanguage(cleanText);
+const utterance=new SpeechSynthesisUtterance(cleanText);
 const voice=chooseSpeechVoice(language);
-
 utterance.lang=voice?voice.lang:localeForLanguage(language)[0];
 if(voice)utterance.voice=voice;
-
 utterance.rate=1;
 utterance.pitch=1;
-
-utterance.onend=()=>{
-if(runId!==speechRunId)return;
-if(button&&button===activeSpeechButton){
-button.textContent=‘🔊 Listen’;
-button.disabled=false;
-activeSpeechButton=null;
-}
-};
-
-utterance.onerror=()=>{
-if(runId!==speechRunId)return;
-if(button&&button===activeSpeechButton){
-button.textContent=‘🔊 Listen’;
-button.disabled=false;
-activeSpeechButton=null;
-}
-};
-
-window.speechSynthesis.speak(utterance);
-}
-
-/* Main automatic speech function. */
-async function speakText(text,button=null){
-const cleanText=String(text||’’).trim();
-if(!cleanText)return;
-
-stopSpeech();
-
-const runId=speechRunId;
-const language=detectSpeechLanguage(cleanText);
-
 if(button){
 activeSpeechButton=button;
-button.textContent=‘🔊 Playing…’;
-button.disabled=true;
+button.textContent='🔊 Playing...';
 }
-
-/* Naija Speech API currently supports these four languages. */
-const naijaLanguages=[‘en’,‘yo’,‘ig’,‘ha’];
-
-if(naijaLanguages.includes(language)){
-try{
-await speakWithNaijaAPI(cleanText,language,runId);
-
-if(runId===speechRunId&&button&&button===activeSpeechButton){
-button.textContent=‘🔊 Listen’;
-button.disabled=false;
-activeSpeechButton=null;
+utterance.onend=()=>{
+if(button&&button===activeSpeechButton)button.textContent='🔊 Listen';
+if(button===activeSpeechButton)activeSpeechButton=null;
+};
+utterance.onerror=()=>{
+if(button&&button===activeSpeechButton)button.textContent='🔊 Listen';
+if(button===activeSpeechButton)activeSpeechButton=null;
+};
+window.speechSynthesis.speak(utterance);
 }
-return;
-
-}catch(error){
-if(runId!==speechRunId)return;
-console.warn(‘Naija Speech API unavailable; using browser speech fallback:’,error);
-}
-}
-
-/* Unsupported language or API error: use device speech. */
-if(runId===speechRunId){
-if(button&&button===activeSpeechButton){
-button.textContent=‘🔊 Playing…’;
-button.disabled=false;
-}
-speakWithBrowser(cleanText,language,button,runId);
-}
-}
-
-function toggleSidebar(open){$(‘sidebar’).classList.toggle(‘open’,open);$(‘backdrop’).classList.toggle(‘show’,open)}
-$(‘backdrop’).onclick=()=>toggleSidebar(false);
-function showPage(id){document.querySelectorAll(’.page’).forEach(page=>page.classList.toggle(‘active’,page.id===id));toggleSidebar(false)}
-function saveChats(){localStorage.setItem(‘petrux_chats’,JSON.stringify(chats.slice(-30)));renderChats()}
-function renderChats(){$(‘chatlist’).innerHTML=’’;chats.slice().reverse().forEach(chat=>{const button=document.createElement(‘button’);button.className=‘chatitem’+(chat.id===currentChat?’ active’:’’);button.textContent=chat.title||‘New chat’;button.onclick=()=>loadChat(chat.id);$(‘chatlist’).append(button)})}
-function newChat(){stopSpeech();history=[];currentChat=Date.now().toString();$(‘messages’).innerHTML=’’;$(‘welcome’).style.display=‘flex’;$(‘chatStatus’).textContent=‘New conversation’;renderChats();showPage(‘chat’)}
-function loadChat(id){stopSpeech();const chat=chats.find(item=>item.id===id);if(!chat)return;history=chat.messages||[];currentChat=id;$(‘messages’).innerHTML=’’;$(‘welcome’).style.display=history.length?‘none’:‘flex’;history.forEach(message=>addMessage(message.role,message.content,message.sources||[]));renderChats();showPage(‘chat’)}
-
+function toggleSidebar(open){$('sidebar').classList.toggle('open',open);$('backdrop').classList.toggle('show',open)}
+$('backdrop').onclick=()=>toggleSidebar(false);
+function showPage(id){document.querySelectorAll('.page').forEach(page=>page.classList.toggle('active',page.id===id));toggleSidebar(false)}
+function saveChats(){localStorage.setItem('petrux_chats',JSON.stringify(chats.slice(-30)));renderChats()}
+function renderChats(){$('chatlist').innerHTML='';chats.slice().reverse().forEach(chat=>{const button=document.createElement('button');button.className='chatitem'+(chat.id===currentChat?' active':'');button.textContent=chat.title||'New chat';button.onclick=()=>loadChat(chat.id);$('chatlist').append(button)})}
+function newChat(){stopSpeech();history=[];currentChat=Date.now().toString();$('messages').innerHTML='';$('welcome').style.display='flex';$('chatStatus').textContent='New conversation';renderChats();showPage('chat')}
+function loadChat(id){stopSpeech();const chat=chats.find(item=>item.id===id);if(!chat)return;history=chat.messages||[];currentChat=id;$('messages').innerHTML='';$('welcome').style.display=history.length?'none':'flex';history.forEach(message=>addMessage(message.role,message.content,message.sources||[]));renderChats();showPage('chat')}
 function createSourcesBox(sources){
 if(!Array.isArray(sources)||!sources.length)return null;
 const unique=[],seen=new Set();
 sources.forEach(source=>{if(!source||!source.url||seen.has(source.url))return;seen.add(source.url);unique.push(source)});
 if(!unique.length)return null;
-const box=document.createElement(‘div’);box.className=‘sources-box’;
-const title=document.createElement(‘div’);title.className=‘sources-title’;title.textContent=‘Sources’;box.append(title);
-unique.slice(0,8).forEach(source=>{const link=document.createElement(‘a’);link.className=‘source-link’;link.href=source.url;link.target=’_blank’;link.rel=‘noopener noreferrer’;link.textContent=source.title||source.url;box.append(link)});
+const box=document.createElement('div');box.className='sources-box';
+const title=document.createElement('div');title.className='sources-title';title.textContent='Sources';box.append(title);
+unique.slice(0,8).forEach(source=>{const link=document.createElement('a');link.className='source-link';link.href=source.url;link.target='_blank';link.rel='noopener noreferrer';link.textContent=source.title||source.url;box.append(link)});
 return box;
 }
-
 function addMessage(role,text,sources=[]){
-$(‘welcome’).style.display=‘none’;
-const row=document.createElement(‘div’);row.className=’message ’+role;
-const bubble=document.createElement(‘div’);bubble.className=‘bubble’;bubble.textContent=text;
-
-if(role===‘assistant’){
-const avatar=document.createElement(‘div’);avatar.className=‘avatar’;avatar.textContent=‘P’;
-const answerBox=document.createElement(‘div’);answerBox.append(bubble);
+$('welcome').style.display='none';
+const row=document.createElement('div');row.className='message '+role;
+const bubble=document.createElement('div');bubble.className='bubble';bubble.textContent=text;
+if(role==='assistant'){
+const avatar=document.createElement('div');avatar.className='avatar';avatar.textContent='P';
+const answerBox=document.createElement('div');answerBox.append(bubble);
 const sourcesBox=createSourcesBox(sources);if(sourcesBox)answerBox.append(sourcesBox);
-const actions=document.createElement(‘div’);actions.className=‘answer-actions’;
-
-const copyButton=document.createElement(‘button’);
-copyButton.className=‘answer-action’;
-copyButton.textContent=‘📋 Copy’;
+const actions=document.createElement('div');actions.className='answer-actions';
+const copyButton=document.createElement('button');
+copyButton.className='answer-action';
+copyButton.textContent='📋 Copy';
 copyButton.onclick=async()=>{
 try{
 if(navigator.clipboard&&navigator.clipboard.writeText){
 await navigator.clipboard.writeText(bubble.textContent);
 }else{
-const temporary=document.createElement(‘textarea’);
+const temporary=document.createElement('textarea');
 temporary.value=bubble.textContent;
 document.body.append(temporary);
 temporary.select();
-document.execCommand(‘copy’);
+document.execCommand('copy');
 temporary.remove();
 }
-copyButton.textContent=‘✓ Copied!’;
-}catch(error){copyButton.textContent=‘Copy failed’}
-setTimeout(()=>copyButton.textContent=‘📋 Copy’,1500);
+copyButton.textContent='✓ Copied!';
+}catch(error){copyButton.textContent='Copy failed'}
+setTimeout(()=>copyButton.textContent='📋 Copy',1500);
 };
-
-const listenButton=document.createElement(‘button’);
-listenButton.className=‘answer-action’;
-listenButton.textContent=‘🔊 Listen’;
+const listenButton=document.createElement('button');
+listenButton.className='answer-action';
+listenButton.textContent='🔊 Listen';
 listenButton.onclick=()=>speakText(bubble.textContent,listenButton);
-
-const stopButton=document.createElement(‘button’);
-stopButton.className=‘answer-action’;
-stopButton.textContent=‘⏹ Stop’;
+const stopButton=document.createElement('button');
+stopButton.className='answer-action';
+stopButton.textContent='⏹ Stop';
 stopButton.onclick=stopSpeech;
-
 actions.append(copyButton,listenButton,stopButton);
 answerBox.append(actions);
 row.append(avatar,answerBox);
 }else row.append(bubble);
-
-$(‘messages’).append(row);
-$(‘chatarea’).scrollTop=$(‘chatarea’).scrollHeight;
-return bubble;
+$('messages').append(row);$('chatarea').scrollTop=$('chatarea').scrollHeight;return bubble;
 }
-
 function addSourcesToBubble(bubble,sources){
 const answerBox=bubble.parentElement;
-const old=answerBox.querySelector(’.sources-box’);if(old)old.remove();
+const old=answerBox.querySelector('.sources-box');if(old)old.remove();
 const box=createSourcesBox(sources);
-if(box)answerBox.insertBefore(box,answerBox.querySelector(’.answer-actions’));
+if(box)answerBox.insertBefore(box,answerBox.querySelector('.answer-actions'));
 }
-
 async function sendMessage(){
-const input=$(‘question’),text=input.value.trim();if(!text||busy)return;
+const input=$('question'),text=input.value.trim();if(!text||busy)return;
 stopSpeech();
-input.value=’’;input.style.height=‘auto’;history.push({role:‘user’,content:text});addMessage(‘user’,text);
-const bubble=addMessage(‘assistant’,‘Thinking…’);busy=true;$(‘sendBtn’).disabled=true;$(‘chatStatus’).textContent=‘Petrux is thinking…’;
-
+input.value='';input.style.height='auto';history.push({role:'user',content:text});addMessage('user',text);
+const bubble=addMessage('assistant','Thinking...');busy=true;$('sendBtn').disabled=true;$('chatStatus').textContent='Petrux is thinking...';
 try{
-const response=await fetch(’/api/chat’,{method:‘POST’,headers:{‘Content-Type’:‘application/json’},body:JSON.stringify({messages:history,research:$(‘research’).checked})});
-const data=await response.json();if(!response.ok)throw new Error(data.error||‘Could not connect to Petrux AI.’);
-const answer=data.answer||‘Sorry, no answer was returned.’;
+const response=await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({messages:history,research:$('research').checked})});
+const data=await response.json();if(!response.ok)throw new Error(data.error||'Could not connect to Petrux AI.');
+const answer=data.answer||'Sorry, no answer was returned.';
 const sources=Array.isArray(data.sources)?data.sources:[];
 bubble.textContent=answer;addSourcesToBubble(bubble,sources);
-history.push({role:‘assistant’,content:answer,sources:sources});lastAnswer=answer;$(‘chatStatus’).textContent=‘Ready’;
-chats=chats.filter(chat=>chat.id!==currentChat);chats.push({id:currentChat,title:history.find(message=>message.role===‘user’)?.content.slice(0,36)||‘New chat’,messages:[…history]});saveChats();
-}catch(error){console.error(error);bubble.textContent=’Sorry, there was a problem: ’+error.message;$(‘chatStatus’).textContent=‘Connection error’}
-finally{busy=false;$(‘sendBtn’).disabled=false;input.focus()}
+history.push({role:'assistant',content:answer,sources:sources});lastAnswer=answer;$('chatStatus').textContent='Ready';
+chats=chats.filter(chat=>chat.id!==currentChat);chats.push({id:currentChat,title:history.find(message=>message.role==='user')?.content.slice(0,36)||'New chat',messages:[...history]});saveChats();
+}catch(error){console.error(error);bubble.textContent='Sorry, there was a problem: '+error.message;$('chatStatus').textContent='Connection error'}
+finally{busy=false;$('sendBtn').disabled=false;input.focus()}
 }
-
 async function writeSong(){
-const idea=$(‘songIdea’).value.trim();if(!idea){alert(‘Please enter a song idea.’);return}
-const result=$(‘songResult’),button=$(‘songBtn’);result.style.display=‘block’;result.textContent=‘Petrux is writing your song…’;button.disabled=true;
-try{const response=await fetch(’/api/song’,{method:‘POST’,headers:{‘Content-Type’:‘application/json’},body:JSON.stringify({idea,genre:$(‘genre’).value,mood:$(‘mood’).value})});const data=await response.json();if(!response.ok)throw new Error(data.error||‘Song generation failed.’);result.textContent=data.lyrics}catch(error){result.textContent=’Error: ’+error.message}finally{button.disabled=false}
+const idea=$('songIdea').value.trim();if(!idea){alert('Please enter a song idea.');return}
+const result=$('songResult'),button=$('songBtn');result.style.display='block';result.textContent='Petrux is writing your song...';button.disabled=true;
+try{const response=await fetch('/api/song',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({idea,genre:$('genre').value,mood:$('mood').value})});const data=await response.json();if(!response.ok)throw new Error(data.error||'Song generation failed.');result.textContent=data.lyrics}catch(error){result.textContent='Error: '+error.message}finally{button.disabled=false}
 }
-
 function updateImageLimit(data){
-if(!data||typeof data!==‘object’)return;
-const info=$(‘imageLimitInfo’);
+if(!data||typeof data!=='object')return;
+const info=$('imageLimitInfo');
 if(Number.isFinite(data.remaining)){
-info.textContent=‘You have ‘+data.remaining+’ free image generation’+(data.remaining===1?’’:‘s’)+’ remaining today.’;
+info.textContent='You have '+data.remaining+' free image generation'+(data.remaining===1?'':'s')+' remaining today.';
 }else if(Number.isFinite(data.imagesRemaining)){
-info.textContent=‘You have ‘+data.imagesRemaining+’ free image generation’+(data.imagesRemaining===1?’’:‘s’)+’ remaining today.’;
+info.textContent='You have '+data.imagesRemaining+' free image generation'+(data.imagesRemaining===1?'':'s')+' remaining today.';
 }else if(data.isPro||data.pro){
-info.textContent=‘💎 Petrux Pro image generation is active.’;
+info.textContent='💎 Petrux Pro image generation is active.';
 }
 }
-
 async function createImage(){
-const prompt=$(‘imagePrompt’).value.trim();
-if(!prompt){alert(‘Please describe the image you want.’);return}
-const result=$(‘imageResult’);
-const button=$(‘imageBtn’);
-const token=localStorage.getItem(‘petrux_pro_token’);
-result.style.display=‘block’;
-result.innerHTML=’’;
-const loading=document.createElement(‘p’);
-loading.textContent=‘🎨 Petrux AI is creating your image. This may take a little while…’;
+const prompt=$('imagePrompt').value.trim();
+if(!prompt){alert('Please describe the image you want.');return}
+const result=$('imageResult');
+const button=$('imageBtn');
+const token=localStorage.getItem('petrux_pro_token');
+result.style.display='block';
+result.innerHTML='';
+const loading=document.createElement('p');
+loading.textContent='🎨 Petrux AI is creating your image. This may take a little while...';
 result.append(loading);
 button.disabled=true;
-button.textContent=‘Generating…’;
-
+button.textContent='Generating...';
 try{
-const headers={‘Content-Type’:‘application/json’};
-if(token)headers.Authorization=‘Bearer ‘+token;
-const response=await fetch(’/api/image’,{method:‘POST’,headers,body:JSON.stringify({prompt})});
+const headers={'Content-Type':'application/json'};
+if(token)headers.Authorization='Bearer '+token;
+const response=await fetch('/api/image',{method:'POST',headers,body:JSON.stringify({prompt})});
 const data=await response.json();
 updateImageLimit(data);
-
 if(!response.ok){
 if(response.status===429){
-result.textContent=‘🎨 You have used your 3 free images for today. Upgrade to Petrux Pro for higher image-generation limits.’;
+result.textContent='🎨 You have used your 3 free images for today. Upgrade to Petrux Pro for higher image-generation limits.';
 openPro();
 return;
 }
-throw new Error(data.error||‘Image generation failed.’);
+throw new Error(data.error||'Image generation failed.');
 }
-
 const imageUrl=data.image;
-if(!imageUrl||typeof imageUrl!==‘string’)throw new Error(‘The image service did not return an image. Please try again.’);
-
-result.innerHTML=’’;
-const heading=document.createElement(‘p’);
-heading.textContent=‘✨ Your image is ready!’;
+if(!imageUrl||typeof imageUrl!=='string')throw new Error('The image service did not return an image. Please try again.');
+result.innerHTML='';
+const heading=document.createElement('p');
+heading.textContent='✨ Your image is ready!';
 result.append(heading);
-
-const image=document.createElement(‘img’);
-image.className=‘generated-image’;
+const image=document.createElement('img');
+image.className='generated-image';
 image.alt=prompt;
 image.src=imageUrl;
-image.onerror=()=>{image.remove();const error=document.createElement(‘p’);error.textContent=‘The generated image could not be displayed. Please try again.’;result.append(error)};
+image.onerror=()=>{image.remove();const error=document.createElement('p');error.textContent='The generated image could not be displayed. Please try again.';result.append(error)};
 result.append(image);
-
-const actions=document.createElement(‘div’);
-actions.className=‘image-actions’;
-const download=document.createElement(‘a’);
+const actions=document.createElement('div');
+actions.className='image-actions';
+const download=document.createElement('a');
 download.href=imageUrl;
-download.download=‘petrux-ai-image.jpg’;
-download.textContent=‘⬇ Download image’;
+download.download='petrux-ai-image.jpg';
+download.textContent='⬇ Download image';
 actions.append(download);
 result.append(actions);
-
 }catch(error){
-console.error(‘Image generation error:’,error);
-result.textContent=’🎨 ’+error.message;
+console.error('Image generation error:',error);
+result.textContent='🎨 '+error.message;
 if(responseIsProError(error.message))openPro();
 }finally{
 button.disabled=false;
-button.textContent=‘Generate image’;
+button.textContent='Generate image';
 }
 }
-
 function responseIsProError(message){
 return /pro required|subscription required|unauthorized|access denied/i.test(message);
 }
-
 async function askVoice(){
-const text=$(‘voiceInput’).value.trim();if(!text){alert(‘Please enter a message.’);return}
-const result=$(‘voiceResult’);result.textContent=‘Petrux is thinking…’;
-
+const text=$('voiceInput').value.trim();if(!text){alert('Please enter a message.');return}
+const result=$('voiceResult');result.textContent='Petrux is thinking...';
 try{
-const response=await fetch(’/api/chat’,{method:‘POST’,headers:{‘Content-Type’:‘application/json’},body:JSON.stringify({message:text})});
-const data=await response.json();if(!response.ok)throw new Error(data.error||‘Could not get a response.’);
-lastAnswer=data.answer||‘No answer was returned.’;
+const response=await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:text})});
+const data=await response.json();if(!response.ok)throw new Error(data.error||'Could not get a response.');
+lastAnswer=data.answer||'No answer was returned.';
 result.textContent=lastAnswer;
-}catch(error){result.textContent=’Error: ’+error.message}
+}catch(error){result.textContent='Error: '+error.message}
 }
-
 function startDictation(){
 const Recognition=window.SpeechRecognition||window.webkitSpeechRecognition;
-if(!Recognition){alert(‘Voice dictation is not supported by this browser.’);return}
+if(!Recognition){alert('Voice dictation is not supported by this browser.');return}
 const recognition=new Recognition();
-recognition.lang=‘en-US’;
-recognition.onresult=event=>{$(‘voiceInput’).value=event.results[0][0].transcript};
+recognition.lang='en-US';
+recognition.onresult=event=>{$('voiceInput').value=event.results[0][0].transcript};
 recognition.start();
 }
-
 function speakLast(){
-if(!lastAnswer){alert(‘There is no answer to read yet.’);return}
+if(!lastAnswer){alert('There is no answer to read yet.');return}
 speakText(lastAnswer);
 }
-
-function openPro(){$(‘proModal’).classList.add(‘show’)}
-function closePro(){$(‘proModal’).classList.remove(‘show’)}
-
+function openPro(){$('proModal').classList.add('show')}
+function closePro(){$('proModal').classList.remove('show')}
 async function subscribePro(){
-const email=$(‘proEmail’).value.trim(),button=document.querySelector(’.pro-subscribe’),status=$(‘paymentStatus’);
-if(!email||!/^[^\s@]+@[^\s@]+.[^\s@]+$/.test(email)){status.textContent=‘Please enter a valid email address.’;status.style.color=’#ff7777’;return}
-button.disabled=true;button.textContent=‘Connecting to Paystack…’;status.textContent=‘Preparing your secure payment…’;status.style.color=’#aaa’;
-
+const email=$('proEmail').value.trim(),button=document.querySelector('.pro-subscribe'),status=$('paymentStatus');
+if(!email||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){status.textContent='Please enter a valid email address.';status.style.color='#ff7777';return}
+button.disabled=true;button.textContent='Connecting to Paystack...';status.textContent='Preparing your secure payment...';status.style.color='#aaa';
 try{
-const response=await fetch(’/api/paystack/initialize’,{method:‘POST’,headers:{‘Content-Type’:‘application/json’},body:JSON.stringify({email})});
-const data=await response.json();if(!response.ok)throw new Error(data.error||‘Payment could not be started.’);
-if(!data.authorization_url)throw new Error(‘Paystack did not return a checkout link.’);
+const response=await fetch('/api/paystack/initialize',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email})});
+const data=await response.json();if(!response.ok)throw new Error(data.error||'Payment could not be started.');
+if(!data.authorization_url)throw new Error('Paystack did not return a checkout link.');
 window.location.href=data.authorization_url;
-}catch(error){status.textContent=error.message;status.style.color=’#ff7777’;button.disabled=false;button.textContent=‘Get Petrux Pro’}
+}catch(error){status.textContent=error.message;status.style.color='#ff7777';button.disabled=false;button.textContent='Get Petrux Pro'}
 }
-
 async function verifyReturnedPayment(){
-const params=new URLSearchParams(window.location.search),reference=params.get(‘reference’);
+const params=new URLSearchParams(window.location.search),reference=params.get('reference');
 if(!reference)return;
-
-const status=$(‘paymentStatus’);
-$(‘proModal’).classList.add(‘show’);
-status.textContent=‘Verifying your payment…’;
-status.style.color=’#aaa’;
-
+const status=$('paymentStatus');
+$('proModal').classList.add('show');
+status.textContent='Verifying your payment...';
+status.style.color='#aaa';
 try{
-const response=await fetch(’/api/paystack/verify’,{method:‘POST’,headers:{‘Content-Type’:‘application/json’},body:JSON.stringify({reference})});
+const response=await fetch('/api/paystack/verify',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({reference})});
 const data=await response.json();
-if(!response.ok||!data.verified)throw new Error(data.error||‘Payment could not be verified.’);
+if(!response.ok||!data.verified)throw new Error(data.error||'Payment could not be verified.');
 const proToken=data.token||data.proToken||data.pro_token;
-if(proToken)localStorage.setItem(‘petrux_pro_token’,proToken);
-status.textContent=‘Payment successful! Your Petrux Pro payment has been verified.’;
-status.style.color=’#10a37f’;
-}catch(error){status.textContent=error.message;status.style.color=’#ff7777’}
+if(proToken)localStorage.setItem('petrux_pro_token',proToken);
+status.textContent='Payment successful! Your Petrux Pro payment has been verified.';
+status.style.color='#10a37f';
+}catch(error){status.textContent=error.message;status.style.color='#ff7777'}
 finally{window.history.replaceState({},document.title,window.location.pathname)}
 }
-
-$(‘question’).addEventListener(‘input’,function(){this.style.height=‘auto’;this.style.height=Math.min(this.scrollHeight,180)+‘px’});
-$(‘question’).addEventListener(‘keydown’,function(event){if(event.key===‘Enter’&&!event.shiftKey){event.preventDefault();sendMessage()}});
-
-renderChats();
-checkStatus();
-verifyReturnedPayment();
-setInterval(checkStatus,30000);
-
+$('question').addEventListener('input',function(){this.style.height='auto';this.style.height=Math.min(this.scrollHeight,180)+'px'});
+$('question').addEventListener('keydown',function(event){if(event.key==='Enter'&&!event.shiftKey){event.preventDefault();sendMessage()}});
+renderChats();checkStatus();verifyReturnedPayment();setInterval(checkStatus,30000);
 async function checkStatus(){
 try{
-const response=await fetch(’/api/status’);
+const response=await fetch('/api/status');
 const data=await response.json();
-if(data.online){$(‘dot’).classList.add(‘on’);$(‘statusText’).textContent=‘Online’}
-}catch(error){
-$(‘dot’).classList.remove(‘on’);
-$(‘statusText’).textContent=‘Offline’;
+if(data.online){$('dot').classList.add('on');$('statusText').textContent='Online'}
+}catch(error){$('dot').classList.remove('on');$('statusText').textContent='Offline'}
 }
-}
+</script>
 </body>
 </html>
