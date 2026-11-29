@@ -146,22 +146,37 @@ return locales[language]||[language];
 function chooseSpeechVoice(language){
 loadSpeechVoices();
 if(!speechVoices.length)return null;
-const preferred=localeForLanguage(language);
-for(const locale of preferred){
-const exact=speechVoices.find(voice=>voice.lang.toLowerCase()===locale.toLowerCase());
-if(exact)return exact;
+
+const preferredLocales=localeForLanguage(language||'en');
+const baseLanguage=(preferredLocales[0]||'en').split('-')[0].toLowerCase();
+
+const femaleNames=/samantha|ava|allison|susan|zoe|karen|moira|tessa|fiona|serena|victoria|nicky|siri female|female|woman|shelley|grandma/i;
+const naturalNames=/natural|premium|enhanced|neural|siri/i;
+
+function scoreVoice(voice){
+const name=voice.name||'';
+const voiceLanguage=(voice.lang||'').toLowerCase();
+let score=0;
+
+if(femaleNames.test(name))score+=100;
+
+if(preferredLocales.some(locale=>voiceLanguage===locale.toLowerCase()))score+=60;
+else if(voiceLanguage.split('-')[0]===baseLanguage)score+=35;
+
+if(naturalNames.test(name))score+=15;
+if(voice.localService)score+=5;
+if(voice.default)score+=2;
+
+return score;
 }
-for(const locale of preferred){
-const base=locale.split('-')[0].toLowerCase();
-const match=speechVoices.find(voice=>voice.lang.toLowerCase().split('-')[0]===base);
-if(match)return match;
+
+const femaleVoices=speechVoices.filter(voice=>femaleNames.test(voice.name||''));
+
+if(femaleVoices.length){
+return femaleVoices.slice().sort((a,b)=>scoreVoice(b)-scoreVoice(a))[0];
 }
-if(language==='pcm'||language==='yo'||language==='ig'){
-return speechVoices.find(voice=>voice.lang.toLowerCase()==='en-ng')||
-speechVoices.find(voice=>voice.lang.toLowerCase().startsWith('en-'))||
-speechVoices.find(voice=>voice.lang.toLowerCase().startsWith('en'))||null;
-}
-return speechVoices.find(voice=>voice.default)||speechVoices[0]||null;
+
+return speechVoices.slice().sort((a,b)=>scoreVoice(b)-scoreVoice(a))[0]||null;
 }
 function stopSpeech(){
 if('speechSynthesis' in window)window.speechSynthesis.cancel();
