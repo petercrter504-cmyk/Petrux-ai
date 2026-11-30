@@ -23,7 +23,7 @@
 .answer-action:hover{background:#333;color:white}
 .answer-action:disabled{opacity:.45;cursor:not-allowed}
 .sources-box{margin-top:14px;padding:12px;border:1px solid #444;border-radius:12px;background:#292929;max-width:690px}.sources-title{font-size:12px;font-weight:700;color:#aaa;margin-bottom:8px}.source-link{display:block;color:#7dd3fc;font-size:13px;padding:7px 0;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.source-link:hover{text-decoration:underline;color:white}
-.composerwrap{width:min(790px,calc(100% - 30px));margin:0 auto 16px}.composer{background:#303030;border:1px solid #454545;border-radius:26px;padding:10px 12px;display:flex;align-items:flex-end;gap:9px}#question{flex:1;resize:none;max-height:180px;min-height:34px;border:0;outline:0;background:transparent;color:white;padding:7px 4px;font-size:15px}.round{width:38px;height:38px;flex:0 0 38px;border:0;border-radius:50%;display:grid;place-items:center;background:#555}.round.send{background:#f4f4f4;color:#171717;font-size:20px;font-weight:700}.round:disabled{opacity:.5}.toolsrow{display:flex;align-items:center;justify-content:space-between;padding:8px 8px 0;color:#999;font-size:11px}.toolsrow label{display:flex;align-items:center;gap:6px}.disclaimer{text-align:center;color:#888;font-size:11px;padding:0 10px 12px}
+.composerwrap{width:min(790px,calc(100% - 30px));margin:0 auto 16px}.composer{background:#303030;border:1px solid #454545;border-radius:26px;padding:10px 12px;display:flex;align-items:flex-end;gap:9px}#question{flex:1;resize:none;max-height:180px;min-height:34px;border:0;outline:0;background:transparent;color:white;padding:7px 4px;font-size:15px}.round{width:38px;height:38px;flex:0 0 38px;border:0;border-radius:50%;display:grid;place-items:center;background:#555}.round.send{background:#f4f4f4;color:#171717;font-size:20px;font-weight:700}.round:disabled{opacity:.5}.language-select{max-width:118px;min-width:88px;height:38px;padding:0 8px;border:1px solid #505050;border-radius:19px;background:#252525;color:#eee;font-size:11px;outline:none}.language-select:focus{border-color:#10a37f}.language-select option{background:#252525;color:#fff}.round.mic{background:#3d514c;font-size:17px}.round.mic.recording{background:#b42323;animation:petruxPulse 1s infinite}@keyframes petruxPulse{0%,100%{opacity:1}50%{opacity:.55}}.toolsrow{display:flex;align-items:center;justify-content:space-between;padding:8px 8px 0;color:#999;font-size:11px}.toolsrow label{display:flex;align-items:center;gap:6px}.disclaimer{text-align:center;color:#888;font-size:11px;padding:0 10px 12px}
 .pageinner{width:min(790px,calc(100% - 32px));margin:35px auto}.pageinner h1{font-size:27px}.muted{color:#aaa}.field{margin:18px 0}.field label{display:block;font-size:13px;margin-bottom:8px}.field textarea,.field select{width:100%;background:#303030;border:1px solid #484848;border-radius:13px;padding:13px;color:white;outline:0}.primary{background:#10a37f;border:0;color:white;border-radius:12px;padding:11px 17px;font-weight:650}.secondary{background:#333;border:1px solid #555;border-radius:12px;padding:10px 15px}.result{margin-top:18px;padding:16px;background:#2b2b2b;border:1px solid #414141;border-radius:13px;white-space:pre-wrap;overflow-wrap:anywhere}
 .generated-image{display:block;width:100%;height:auto;max-height:700px;object-fit:contain;border-radius:12px;margin-top:12px;background:#171717}
 .image-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
@@ -31,6 +31,7 @@
 .image-limit{font-size:13px;color:#aaa;margin-top:10px}
 .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .modal{display:none;position:fixed;inset:0;z-index:100;background:#000b;align-items:center;justify-content:center;padding:18px;overflow-y:auto}.modal.show{display:flex}.pro-card{width:min(440px,100%);max-height:95vh;overflow-y:auto;background:linear-gradient(145deg,#242438,#171725);border:1px solid #6550a5;border-radius:23px;padding:25px;position:relative;box-shadow:0 0 45px #7655ff35}.close-modal{position:absolute;right:16px;top:13px;border:0;background:#333;border-radius:50%;width:30px;height:30px}.pro-logo{font-size:40px;text-align:center}.pro-title{text-align:center;font-size:27px;font-weight:850;color:#b985ff}.pro-description{text-align:center;color:#aaa}.pro-price{text-align:center;font-size:30px;font-weight:800;margin:15px}.pro-benefits{list-style:none;padding:0}.pro-benefits li{padding:9px 0;border-bottom:1px solid #ffffff12}.pro-subscribe{width:100%;padding:14px;border:0;border-radius:12px;font-weight:800;background:linear-gradient(100deg,#398cff,#9a55ed);color:white}.pro-subscribe:disabled{opacity:.6;cursor:wait}.pro-email{width:100%;padding:13px;background:#303030;color:white;border:1px solid #555;border-radius:12px;outline:0}.payment-status{text-align:center;margin:12px 0;color:#aaa;font-size:13px;overflow-wrap:anywhere}.mobilebackdrop{display:none}
+@media(max-width:480px){.language-select{max-width:94px;min-width:76px;padding:0 5px;font-size:10px}.composer{gap:6px;padding:9px}}
 @media(max-width:700px){.sidebar{position:fixed;z-index:20;inset:0 auto 0 0;transform:translateX(-105%);box-shadow:10px 0 40px #0008}.sidebar.open{transform:translateX(0)}.mobilebackdrop.show{display:block;position:fixed;inset:0;background:#0008;z-index:19}.mobilemenu{display:inline-block}.topbar{padding:0 12px}.status{display:none}.chatarea{padding:12px 14px 20px}.composerwrap{width:calc(100% - 20px)}}
 </style>
 </head>
@@ -49,20 +50,68 @@
 </aside>
 <main class="main">
 <header class="topbar"><div class="row"><button class="iconbtn mobilemenu" onclick="toggleSidebar(true)">☰</button><div class="modelname" onclick="showPage('chat')">Petrux AI</div></div><div class="status"><i class="dot" id="dot"></i><span id="statusText">Connecting...</span></div></header>
-<section class="page active" id="chat"><div class="chatarea" id="chatarea"><div class="welcome" id="welcome"><h1>What can I help with?</h1><p>Ask Petrux anything. Get help with ideas, writing, learning and more.</p></div><div class="messages" id="messages"></div></div><div class="composerwrap"><div class="composer"><button class="round" onclick="showPage('images')">＋</button><textarea id="question" rows="1" placeholder="Message Petrux AI..."></textarea><button class="round send" id="sendBtn" onclick="sendMessage()">↑</button></div><div class="toolsrow"><label><input type="checkbox" id="research">Search the web</label><span id="chatStatus">Petrux can make mistakes. Check important information.</span></div></div><div class="disclaimer">AI-generated responses may be inaccurate. Verify important information.</div></section>
+<section class="page active" id="chat">
+<div class="chatarea" id="chatarea">
+<div class="welcome" id="welcome"><h1>What can I help with?</h1><p>Ask Petrux anything. Get help with ideas, writing, learning and more.</p></div>
+<div class="messages" id="messages"></div>
+</div>
+<div class="composerwrap">
+<div class="composer">
+<button class="round" onclick="showPage('images')" aria-label="Create image">＋</button>
+<select id="speechLanguage" class="language-select" aria-label="Speech and dictation language" title="Choose the language Petrux speaks and listens to">
+<option value="auto">🌐 Auto</option>
+<option value="en-NG">English (Nigeria)</option>
+<option value="en-GB">English (UK)</option>
+<option value="en-US">English (US)</option>
+<option value="pcm-NG">Nigerian Pidgin</option>
+<option value="yo-NG">Yoruba</option>
+<option value="ig-NG">Igbo</option>
+<option value="ha-NG">Hausa</option>
+<option value="fr-FR">French</option>
+<option value="es-ES">Spanish</option>
+<option value="pt-PT">Portuguese</option>
+<option value="de-DE">German</option>
+<option value="it-IT">Italian</option>
+<option value="ar-SA">Arabic</option>
+<option value="hi-IN">Hindi</option>
+<option value="bn-BD">Bengali</option>
+<option value="pa-IN">Punjabi</option>
+<option value="th-TH">Thai</option>
+<option value="ja-JP">Japanese</option>
+<option value="ko-KR">Korean</option>
+<option value="zh-CN">Chinese</option>
+<option value="ru-RU">Russian</option>
+<option value="el-GR">Greek</option>
+<option value="sw-KE">Swahili</option>
+</select>
+<textarea id="question" rows="1" placeholder="Message Petrux AI..."></textarea>
+<button class="round mic" id="chatMicBtn" onclick="startChatDictation()" aria-label="Dictate message" title="Dictate message">🎙</button>
+<button class="round send" id="sendBtn" onclick="sendMessage()" aria-label="Send message">↑</button>
+</div>
+<div class="toolsrow"><label><input type="checkbox" id="research">Search the web</label><span id="chatStatus">Petrux can make mistakes. Check important information.</span></div>
+</div>
+<div class="disclaimer">AI-generated responses may be inaccurate. Verify important information.</div>
+</section>
 <section class="page" id="images"><div class="pageinner"><h1>Create an image</h1><p class="muted">Describe the image you want Petrux AI to create.</p><p class="image-limit" id="imageLimitInfo">Free users can create up to 3 images per day. Pro users get higher limits.</p><div class="field"><textarea id="imagePrompt" rows="5" placeholder="A beautiful cinematic view of Lagos at sunset..."></textarea></div><button class="primary" id="imageBtn" onclick="createImage()">Generate image</button><div class="result" id="imageResult" style="display:none"></div></div></section>
 <section class="page" id="songs"><div class="pageinner"><h1>Song Lab</h1><p class="muted">Create original lyrics and music ideas.</p><div class="field"><label>Song idea</label><textarea id="songIdea" rows="4" placeholder="A motivational Afrobeats song about rising from nothing..."></textarea></div><div class="row"><div class="field" style="flex:1"><label>Genre</label><select id="genre"><option>Afrobeats</option><option>Afro-fusion</option><option>Hip-hop</option><option>Afro-R&B</option><option>Pop</option><option>Dancehall</option></select></div><div class="field" style="flex:1"><label>Mood</label><select id="mood"><option>Confident</option><option>Emotional</option><option>Romantic</option><option>Motivational</option><option>Joyful</option></select></div></div><button class="primary" id="songBtn" onclick="writeSong()">Write lyrics</button><div class="result" id="songResult" style="display:none"></div></div></section>
 <section class="page" id="voice"><div class="pageinner"><h1>Voice Studio</h1><p class="muted">Speak your message or listen to Petrux read a reply.</p><div class="field"><textarea id="voiceInput" rows="4" placeholder="Type or dictate your message..."></textarea></div><div class="row"><button class="primary" onclick="askVoice()">Ask Petrux</button><button class="secondary" onclick="startDictation()">🎙 Dictate</button><button class="secondary" onclick="speakLast()">🔊 Read answer</button><button class="secondary" onclick="stopSpeech()">⏹ Stop</button></div><div class="result" id="voiceResult">Your answer will appear here.</div></div></section>
 </main></div>
 <div class="modal" id="proModal"><div class="pro-card"><button class="close-modal" onclick="closePro()">✕</button><div class="pro-logo">💎</div><div class="pro-title">PETRUX PRO</div><p class="pro-description">Unlock a more powerful Petrux AI experience.</p><div class="pro-price">₦1,200 <small>/ 7 days</small></div><div class="field"><label for="proEmail">Your email address</label><input class="pro-email" id="proEmail" type="email" placeholder="Enter your email address" autocomplete="email"></div><ul class="pro-benefits"><li>✨ Higher AI conversation limits</li><li>🌐 Extended research features</li><li>🎨 Higher image-generation limits</li><li>⚡ Priority response experience</li><li>🎵 Extended Song Lab features</li><li>💎 Exclusive Pro experience</li></ul><div id="paymentStatus" class="payment-status"></div><button class="pro-subscribe" onclick="subscribePro()">Get Petrux Pro</button></div></div>
+
 <script>
 const $=id=>document.getElementById(id);
 let history=[],busy=false,lastAnswer='';
 let chats=JSON.parse(localStorage.getItem('petrux_chats')||'[]');
 let currentChat=Date.now().toString();
-/* AUTOMATIC MULTILINGUAL SPEECH */
+
+/* MULTILINGUAL SPEECH */
 let speechVoices=[];
 let activeSpeechButton=null;
+let currentAudio=null;
+let currentAudioUrl=null;
+let activeAudioResolve=null;
+let speechRunId=0;
+
 function loadSpeechVoices(){
 if(!('speechSynthesis' in window))return;
 speechVoices=window.speechSynthesis.getVoices()||[];
@@ -71,34 +120,54 @@ if('speechSynthesis' in window){
 loadSpeechVoices();
 window.speechSynthesis.onvoiceschanged=loadSpeechVoices;
 }
+
+/* Detect the language of the answer automatically. */
 function detectSpeechLanguage(text){
 const value=String(text||'').trim();
 const lower=value.toLowerCase();
+
 if(/[\u0600-\u06ff]/.test(value))return 'ar';
 if(/[\u0900-\u097f]/.test(value))return 'hi';
 if(/[\u0980-\u09ff]/.test(value))return 'bn';
 if(/[\u0a00-\u0a7f]/.test(value))return 'pa';
 if(/[\u0e00-\u0e7f]/.test(value))return 'th';
-if(/[\u3040-\u30ff\u4e00-\u9fff]/.test(value))return 'ja';
+if(/[\u3040-\u30ff]/.test(value))return 'ja';
+if(/[\u4e00-\u9fff]/.test(value))return 'zh';
 if(/[\uac00-\ud7af]/.test(value))return 'ko';
 if(/[\u0400-\u04ff]/.test(value))return 'ru';
 if(/[\u0370-\u03ff]/.test(value))return 'el';
-const label=lower.match(/^\s*(yoruba|igbo|nigerian pidgin|pidgin|french|spanish|arabic|german|portuguese|italian|hindi|swahili|english)\s*(translation|version|language)?\s*[:\-]/);
+
+const label=lower.match(/^\s*(yoruba|igbo|hausa|nigerian english|nigerian pidgin|pidgin|french|spanish|arabic|german|portuguese|italian|hindi|swahili|english)\s*(translation|version|language)?\s*[:-]/);
+
 if(label){
 const labels={
-yoruba:'yo',igbo:'ig', 'nigerian pidgin':'pcm',pidgin:'pcm',
-french:'fr',spanish:'es',arabic:'ar',german:'de',
-portuguese:'pt',italian:'it',hindi:'hi',swahili:'sw',
+yoruba:'yo',
+igbo:'ig',
+hausa:'ha',
+'nigerian english':'en',
+'nigerian pidgin':'pcm',
+pidgin:'pcm',
+french:'fr',
+spanish:'es',
+arabic:'ar',
+german:'de',
+portuguese:'pt',
+italian:'it',
+hindi:'hi',
+swahili:'sw',
 english:'en'
 };
 return labels[label[1]]||'en';
 }
-const words=lower.match(/[\p{L}']+/gu)||[];
+
+const words=lower.match(/[\p{L}’]+/gu)||[];
 const joined=' '+words.join(' ')+' ';
 const countMatches=list=>list.reduce((n,word)=>n+(joined.includes(' '+word+' ')?1:0),0);
+
 const languageSignals=[
 ['yo',['ẹ káàárọ̀','ẹ káàsán','ẹ káalẹ́','ẹ ṣé','ẹ jọ̀ọ́','mo nífẹ̀ẹ́ rẹ','mo fẹ́ràn rẹ','báwo ni','dáadáa','ọmọ','orúkọ','ṣé','àwọn','kí ló','ẹ kú']],
 ['ig',['ndewo','kedu','daalụ','biko','anyị','ụtụtụ','ọ dị mma','ị hụrụ','nna','nne','ụlọ','nwanne','m hụrụ gị n’anya','m hụrụ gị nanya']],
+['ha',['sannu','na gode','yaya dai','lafiya lau','lafiya','ina kwana','ina yini','ina wuni','kai ne','ke ce','don Allah','nagode','barka da zuwa','yaya kake','yaya kike']],
 ['pcm',['how far','wetin','wahala','abeg','na so','no be','dey','dem','una','oga','abi','sha','sabi','chop','shey','e don','i go','make we','wetin happen']],
 ['fr',['bonjour','bonsoir','merci','comment','pourquoi','au revoir','je suis','vous êtes','mon amour','je t aime','s il vous plaît']],
 ['es',['hola','gracias','buenos','buenas','como estas','cómo estás','por favor','te quiero','mi amor','español','muchas']],
@@ -107,7 +176,9 @@ const languageSignals=[
 ['it',['ciao','grazie','buongiorno','buonasera','per favore','ti amo','come stai']],
 ['sw',['habari','asante','karibu','jambo','tafadhali','nakupenda','hujambo']]
 ];
+
 let best='en',bestScore=0;
+
 for(const [language,signals] of languageSignals){
 let score=0;
 for(const signal of signals){
@@ -117,13 +188,45 @@ if(lower.includes(signal))score+=2;
 }
 if(score>bestScore){bestScore=score;best=language}
 }
+
 return bestScore>0?best:'en';
 }
+
+const SPEECH_LANGUAGE_KEY='petrux_speech_language';
+const SUPPORTED_SPEECH_LOCALES=['auto','en-NG','en-GB','en-US','pcm-NG','yo-NG','ig-NG','ha-NG','fr-FR','es-ES','pt-PT','de-DE','it-IT','ar-SA','hi-IN','bn-BD','pa-IN','th-TH','ja-JP','ko-KR','zh-CN','ru-RU','el-GR','sw-KE'];
+
+function getSpeechLanguageSetting(){
+let saved='auto';
+try{saved=localStorage.getItem(SPEECH_LANGUAGE_KEY)||'auto'}catch(error){}
+return SUPPORTED_SPEECH_LOCALES.includes(saved)?saved:'auto';
+}
+
+function speechLanguageCode(setting){
+return setting==='auto'?'auto':String(setting).split('-')[0].toLowerCase();
+}
+
+function saveSpeechLanguage(setting){
+if(!SUPPORTED_SPEECH_LOCALES.includes(setting))setting='auto';
+try{localStorage.setItem(SPEECH_LANGUAGE_KEY,setting)}catch(error){}
+const selector=$('speechLanguage');
+if(selector&&selector.value!==setting)selector.value=setting;
+}
+
+function initialiseSpeechLanguage(){
+const selector=$('speechLanguage');
+if(!selector)return;
+selector.value=getSpeechLanguageSetting();
+selector.addEventListener('change',()=>saveSpeechLanguage(selector.value));
+}
+
+function selectedSpeechLocale(){return getSpeechLanguageSetting()}
+
 function localeForLanguage(language){
 const locales={
 en:['en-NG','en-GB','en-US','en-ZA','en-AU'],
 yo:['yo-NG','yo'],
 ig:['ig-NG','ig'],
+ha:['ha-NG','ha'],
 pcm:['pcm-NG','en-NG','en-GB','en-US'],
 fr:['fr-FR','fr-CA','fr'],
 es:['es-ES','es-MX','es'],
@@ -139,82 +242,280 @@ ja:['ja-JP','ja'],
 ko:['ko-KR','ko'],
 ru:['ru-RU','ru'],
 el:['el-GR','el'],
+zh:['zh-CN','zh-TW','zh'],
 sw:['sw-KE','sw-TZ','sw']
 };
 return locales[language]||[language];
 }
+
 function chooseSpeechVoice(language){
 loadSpeechVoices();
 if(!speechVoices.length)return null;
 
-const preferredLocales=localeForLanguage(language||'en');
-const baseLanguage=(preferredLocales[0]||'en').split('-')[0].toLowerCase();
+const preferred=localeForLanguage(language);
 
-const femaleNames=/samantha|ava|allison|susan|zoe|karen|moira|tessa|fiona|serena|victoria|nicky|siri female|female|woman|shelley|grandma/i;
-const naturalNames=/natural|premium|enhanced|neural|siri/i;
-
-function scoreVoice(voice){
-const name=voice.name||'';
-const voiceLanguage=(voice.lang||'').toLowerCase();
-let score=0;
-
-if(femaleNames.test(name))score+=100;
-
-if(preferredLocales.some(locale=>voiceLanguage===locale.toLowerCase()))score+=60;
-else if(voiceLanguage.split('-')[0]===baseLanguage)score+=35;
-
-if(naturalNames.test(name))score+=15;
-if(voice.localService)score+=5;
-if(voice.default)score+=2;
-
-return score;
+for(const locale of preferred){
+const exact=speechVoices.find(voice=>voice.lang.toLowerCase()===locale.toLowerCase());
+if(exact)return exact;
 }
 
-const femaleVoices=speechVoices.filter(voice=>femaleNames.test(voice.name||''));
-
-if(femaleVoices.length){
-return femaleVoices.slice().sort((a,b)=>scoreVoice(b)-scoreVoice(a))[0];
+for(const locale of preferred){
+const base=locale.split('-')[0].toLowerCase();
+const match=speechVoices.find(voice=>voice.lang.toLowerCase().split('-')[0]===base);
+if(match)return match;
 }
 
-return speechVoices.slice().sort((a,b)=>scoreVoice(b)-scoreVoice(a))[0]||null;
+if(language==='pcm'||language==='yo'||language==='ig'||language==='ha'){
+return speechVoices.find(voice=>voice.lang.toLowerCase()==='en-ng')||
+speechVoices.find(voice=>voice.lang.toLowerCase().startsWith('en-'))||
+speechVoices.find(voice=>voice.lang.toLowerCase().startsWith('en'))||null;
 }
+
+return speechVoices.find(voice=>voice.default)||speechVoices[0]||null;
+}
+
+/* Split long answers into requests within the speech API's 1,000-character limit. */
+function splitSpeechText(text,maxLength=950){
+const clean=String(text||'').trim();
+if(clean.length<=maxLength)return clean?[clean]:[];
+
+const chunks=[];
+let remaining=clean;
+
+while(remaining.length>maxLength){
+let cut=remaining.lastIndexOf(' ',maxLength);
+
+if(cut<Math.floor(maxLength*0.55)){
+cut=remaining.lastIndexOf('.',maxLength);
+if(cut<Math.floor(maxLength*0.55))cut=remaining.lastIndexOf(' ',maxLength);
+}
+
+if(cut<1)cut=maxLength;
+
+chunks.push(remaining.slice(0,cut).trim());
+remaining=remaining.slice(cut).trim();
+}
+
+if(remaining)chunks.push(remaining);
+return chunks;
+}
+
 function stopSpeech(){
-if('speechSynthesis' in window)window.speechSynthesis.cancel();
+speechRunId++;
+
+if('speechSynthesis' in window){
+window.speechSynthesis.cancel();
+}
+
+if(currentAudio){
+try{
+currentAudio.pause();
+currentAudio.currentTime=0;
+}catch(error){}
+currentAudio=null;
+}
+
+if(activeAudioResolve){
+const resolve=activeAudioResolve;
+activeAudioResolve=null;
+resolve();
+}
+
+if(currentAudioUrl){
+URL.revokeObjectURL(currentAudioUrl);
+currentAudioUrl=null;
+}
+
 if(activeSpeechButton){
 activeSpeechButton.textContent='🔊 Listen';
 activeSpeechButton.disabled=false;
 activeSpeechButton=null;
 }
 }
-function speakText(text,button=null){
+
+/* Play one MP3 response returned by the Petrux backend. */
+async function playSpeechAudio(blob,runId){
+if(runId!==speechRunId)return;
+
+const audioUrl=URL.createObjectURL(blob);
+currentAudioUrl=audioUrl;
+
+const audio=new Audio(audioUrl);
+currentAudio=audio;
+
+await new Promise((resolve,reject)=>{
+let finished=false;
+
+const finish=()=>{
+if(finished)return;
+finished=true;
+audio.removeEventListener('ended',onEnded);
+audio.removeEventListener('error',onError);
+if(activeAudioResolve===finish)activeAudioResolve=null;
+resolve();
+};
+
+const onEnded=()=>finish();
+const onError=()=>{
+if(finished)return;
+finished=true;
+audio.removeEventListener('ended',onEnded);
+audio.removeEventListener('error',onError);
+if(activeAudioResolve===finish)activeAudioResolve=null;
+reject(new Error('Audio playback failed.'));
+};
+
+activeAudioResolve=finish;
+audio.addEventListener('ended',onEnded);
+audio.addEventListener('error',onError);
+
+audio.play().catch(onError);
+});
+
+if(currentAudio===audio)currentAudio=null;
+
+if(currentAudioUrl===audioUrl){
+URL.revokeObjectURL(audioUrl);
+currentAudioUrl=null;
+}
+}
+
+/* Naija Speech API playback. The API key stays on the server. */
+async function speakWithNaijaAPI(text,language,runId){
+const chunks=splitSpeechText(text);
+
+for(const chunk of chunks){
+if(runId!==speechRunId)return;
+
+const response=await fetch('/api/tts',{
+method:'POST',
+headers:{'Content-Type':'application/json'},
+body:JSON.stringify({
+text:chunk,
+language:language
+})
+});
+
+if(!response.ok){
+let message='Naija speech service is unavailable.';
+try{
+const data=await response.json();
+message=data.error||message;
+}catch(error){}
+throw new Error(message);
+}
+
+const contentType=response.headers.get('content-type')||'';
+
+if(!contentType.includes('audio')&&!contentType.includes('octet-stream')){
+throw new Error('The speech service did not return audio.');
+}
+
+const audioBlob=await response.blob();
+
+if(!audioBlob.size)throw new Error('The speech service returned empty audio.');
+
+if(runId!==speechRunId)return;
+
+await playSpeechAudio(audioBlob,runId);
+}
+}
+
+/* Browser speech fallback for unsupported languages or API errors. */
+function speakWithBrowser(text,language,button,runId){
 if(!('speechSynthesis' in window)||!('SpeechSynthesisUtterance' in window)){
-alert('Speech playback is not supported by this browser. Try another browser or device.');
+if(button&&button===activeSpeechButton){
+button.textContent='🔊 Listen';
+button.disabled=false;
+activeSpeechButton=null;
+}
+alert('Speech playback is not supported by this browser.');
 return;
 }
-const cleanText=String(text||'').trim();
-if(!cleanText)return;
-stopSpeech();
-const language=detectSpeechLanguage(cleanText);
-const utterance=new SpeechSynthesisUtterance(cleanText);
-const voice=chooseSpeechVoice(language);
-utterance.lang=voice?voice.lang:localeForLanguage(language)[0];
+
+if(runId!==speechRunId)return;
+
+const utterance=new SpeechSynthesisUtterance(String(text||''));
+const languageValue=String(language||'en');
+const languageCode=languageValue.split('-')[0].toLowerCase();
+const exactLocaleVoice=languageValue.includes('-')?speechVoices.find(item=>item.lang.toLowerCase()===languageValue.toLowerCase()):null;
+const voice=exactLocaleVoice||chooseSpeechVoice(languageCode);
+
+utterance.lang=voice?voice.lang:(languageValue.includes('-')?languageValue:localeForLanguage(languageCode)[0]);
 if(voice)utterance.voice=voice;
+
 utterance.rate=1;
 utterance.pitch=1;
-if(button){
-activeSpeechButton=button;
-button.textContent='🔊 Playing...';
-}
+
 utterance.onend=()=>{
-if(button&&button===activeSpeechButton)button.textContent='🔊 Listen';
-if(button===activeSpeechButton)activeSpeechButton=null;
+if(runId!==speechRunId)return;
+if(button&&button===activeSpeechButton){
+button.textContent='🔊 Listen';
+button.disabled=false;
+activeSpeechButton=null;
+}
 };
+
 utterance.onerror=()=>{
-if(button&&button===activeSpeechButton)button.textContent='🔊 Listen';
-if(button===activeSpeechButton)activeSpeechButton=null;
+if(runId!==speechRunId)return;
+if(button&&button===activeSpeechButton){
+button.textContent='🔊 Listen';
+button.disabled=false;
+activeSpeechButton=null;
+}
 };
+
 window.speechSynthesis.speak(utterance);
 }
+
+/* Main automatic speech function. */
+async function speakText(text,button=null){
+const cleanText=String(text||'').trim();
+if(!cleanText)return;
+
+stopSpeech();
+
+const runId=speechRunId;
+const selectedLocale=selectedSpeechLocale();
+const language=selectedLocale==='auto'?detectSpeechLanguage(cleanText):speechLanguageCode(selectedLocale);
+
+if(button){
+activeSpeechButton=button;
+button.textContent='🔊 Playing…';
+button.disabled=true;
+}
+
+/* Naija Speech API currently supports these four languages. */
+const naijaLanguages=['yo','ig','ha'];
+const useNaijaEnglish=language==='en'&&(selectedLocale==='auto'||selectedLocale==='en-NG');
+
+if(naijaLanguages.includes(language)||useNaijaEnglish){
+try{
+await speakWithNaijaAPI(cleanText,language,runId);
+
+if(runId===speechRunId&&button&&button===activeSpeechButton){
+button.textContent='🔊 Listen';
+button.disabled=false;
+activeSpeechButton=null;
+}
+return;
+
+}catch(error){
+if(runId!==speechRunId)return;
+console.warn('Naija Speech API unavailable; using browser speech fallback:',error);
+}
+}
+
+/* Unsupported language or API error: use device speech. */
+if(runId===speechRunId){
+if(button&&button===activeSpeechButton){
+button.textContent='🔊 Playing…';
+button.disabled=false;
+}
+speakWithBrowser(cleanText,selectedLocale==='auto'?language:selectedLocale,button,runId);
+}
+}
+
 function toggleSidebar(open){$('sidebar').classList.toggle('open',open);$('backdrop').classList.toggle('show',open)}
 $('backdrop').onclick=()=>toggleSidebar(false);
 function showPage(id){document.querySelectorAll('.page').forEach(page=>page.classList.toggle('active',page.id===id));toggleSidebar(false)}
@@ -222,6 +523,7 @@ function saveChats(){localStorage.setItem('petrux_chats',JSON.stringify(chats.sl
 function renderChats(){$('chatlist').innerHTML='';chats.slice().reverse().forEach(chat=>{const button=document.createElement('button');button.className='chatitem'+(chat.id===currentChat?' active':'');button.textContent=chat.title||'New chat';button.onclick=()=>loadChat(chat.id);$('chatlist').append(button)})}
 function newChat(){stopSpeech();history=[];currentChat=Date.now().toString();$('messages').innerHTML='';$('welcome').style.display='flex';$('chatStatus').textContent='New conversation';renderChats();showPage('chat')}
 function loadChat(id){stopSpeech();const chat=chats.find(item=>item.id===id);if(!chat)return;history=chat.messages||[];currentChat=id;$('messages').innerHTML='';$('welcome').style.display=history.length?'none':'flex';history.forEach(message=>addMessage(message.role,message.content,message.sources||[]));renderChats();showPage('chat')}
+
 function createSourcesBox(sources){
 if(!Array.isArray(sources)||!sources.length)return null;
 const unique=[],seen=new Set();
@@ -232,15 +534,18 @@ const title=document.createElement('div');title.className='sources-title';title.
 unique.slice(0,8).forEach(source=>{const link=document.createElement('a');link.className='source-link';link.href=source.url;link.target='_blank';link.rel='noopener noreferrer';link.textContent=source.title||source.url;box.append(link)});
 return box;
 }
+
 function addMessage(role,text,sources=[]){
 $('welcome').style.display='none';
 const row=document.createElement('div');row.className='message '+role;
 const bubble=document.createElement('div');bubble.className='bubble';bubble.textContent=text;
+
 if(role==='assistant'){
 const avatar=document.createElement('div');avatar.className='avatar';avatar.textContent='P';
 const answerBox=document.createElement('div');answerBox.append(bubble);
 const sourcesBox=createSourcesBox(sources);if(sourcesBox)answerBox.append(sourcesBox);
 const actions=document.createElement('div');actions.className='answer-actions';
+
 const copyButton=document.createElement('button');
 copyButton.className='answer-action';
 copyButton.textContent='📋 Copy';
@@ -260,31 +565,40 @@ copyButton.textContent='✓ Copied!';
 }catch(error){copyButton.textContent='Copy failed'}
 setTimeout(()=>copyButton.textContent='📋 Copy',1500);
 };
+
 const listenButton=document.createElement('button');
 listenButton.className='answer-action';
 listenButton.textContent='🔊 Listen';
 listenButton.onclick=()=>speakText(bubble.textContent,listenButton);
+
 const stopButton=document.createElement('button');
 stopButton.className='answer-action';
 stopButton.textContent='⏹ Stop';
 stopButton.onclick=stopSpeech;
+
 actions.append(copyButton,listenButton,stopButton);
 answerBox.append(actions);
 row.append(avatar,answerBox);
 }else row.append(bubble);
-$('messages').append(row);$('chatarea').scrollTop=$('chatarea').scrollHeight;return bubble;
+
+$('messages').append(row);
+$('chatarea').scrollTop=$('chatarea').scrollHeight;
+return bubble;
 }
+
 function addSourcesToBubble(bubble,sources){
 const answerBox=bubble.parentElement;
 const old=answerBox.querySelector('.sources-box');if(old)old.remove();
 const box=createSourcesBox(sources);
 if(box)answerBox.insertBefore(box,answerBox.querySelector('.answer-actions'));
 }
+
 async function sendMessage(){
 const input=$('question'),text=input.value.trim();if(!text||busy)return;
 stopSpeech();
 input.value='';input.style.height='auto';history.push({role:'user',content:text});addMessage('user',text);
-const bubble=addMessage('assistant','Thinking...');busy=true;$('sendBtn').disabled=true;$('chatStatus').textContent='Petrux is thinking...';
+const bubble=addMessage('assistant','Thinking…');busy=true;$('sendBtn').disabled=true;$('chatStatus').textContent='Petrux is thinking…';
+
 try{
 const response=await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({messages:history,research:$('research').checked})});
 const data=await response.json();if(!response.ok)throw new Error(data.error||'Could not connect to Petrux AI.');
@@ -296,11 +610,13 @@ chats=chats.filter(chat=>chat.id!==currentChat);chats.push({id:currentChat,title
 }catch(error){console.error(error);bubble.textContent='Sorry, there was a problem: '+error.message;$('chatStatus').textContent='Connection error'}
 finally{busy=false;$('sendBtn').disabled=false;input.focus()}
 }
+
 async function writeSong(){
 const idea=$('songIdea').value.trim();if(!idea){alert('Please enter a song idea.');return}
-const result=$('songResult'),button=$('songBtn');result.style.display='block';result.textContent='Petrux is writing your song...';button.disabled=true;
+const result=$('songResult'),button=$('songBtn');result.style.display='block';result.textContent='Petrux is writing your song…';button.disabled=true;
 try{const response=await fetch('/api/song',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({idea,genre:$('genre').value,mood:$('mood').value})});const data=await response.json();if(!response.ok)throw new Error(data.error||'Song generation failed.');result.textContent=data.lyrics}catch(error){result.textContent='Error: '+error.message}finally{button.disabled=false}
 }
+
 function updateImageLimit(data){
 if(!data||typeof data!=='object')return;
 const info=$('imageLimitInfo');
@@ -312,6 +628,7 @@ info.textContent='You have '+data.imagesRemaining+' free image generation'+(data
 info.textContent='💎 Petrux Pro image generation is active.';
 }
 }
+
 async function createImage(){
 const prompt=$('imagePrompt').value.trim();
 if(!prompt){alert('Please describe the image you want.');return}
@@ -321,16 +638,18 @@ const token=localStorage.getItem('petrux_pro_token');
 result.style.display='block';
 result.innerHTML='';
 const loading=document.createElement('p');
-loading.textContent='🎨 Petrux AI is creating your image. This may take a little while...';
+loading.textContent='🎨 Petrux AI is creating your image. This may take a little while…';
 result.append(loading);
 button.disabled=true;
-button.textContent='Generating...';
+button.textContent='Generating…';
+
 try{
 const headers={'Content-Type':'application/json'};
 if(token)headers.Authorization='Bearer '+token;
 const response=await fetch('/api/image',{method:'POST',headers,body:JSON.stringify({prompt})});
 const data=await response.json();
 updateImageLimit(data);
+
 if(!response.ok){
 if(response.status===429){
 result.textContent='🎨 You have used your 3 free images for today. Upgrade to Petrux Pro for higher image-generation limits.';
@@ -339,18 +658,22 @@ return;
 }
 throw new Error(data.error||'Image generation failed.');
 }
+
 const imageUrl=data.image;
 if(!imageUrl||typeof imageUrl!=='string')throw new Error('The image service did not return an image. Please try again.');
+
 result.innerHTML='';
 const heading=document.createElement('p');
 heading.textContent='✨ Your image is ready!';
 result.append(heading);
+
 const image=document.createElement('img');
 image.className='generated-image';
 image.alt=prompt;
 image.src=imageUrl;
 image.onerror=()=>{image.remove();const error=document.createElement('p');error.textContent='The generated image could not be displayed. Please try again.';result.append(error)};
 result.append(image);
+
 const actions=document.createElement('div');
 actions.className='image-actions';
 const download=document.createElement('a');
@@ -359,6 +682,7 @@ download.download='petrux-ai-image.jpg';
 download.textContent='⬇ Download image';
 actions.append(download);
 result.append(actions);
+
 }catch(error){
 console.error('Image generation error:',error);
 result.textContent='🎨 '+error.message;
@@ -368,12 +692,15 @@ button.disabled=false;
 button.textContent='Generate image';
 }
 }
+
 function responseIsProError(message){
 return /pro required|subscription required|unauthorized|access denied/i.test(message);
 }
+
 async function askVoice(){
 const text=$('voiceInput').value.trim();if(!text){alert('Please enter a message.');return}
-const result=$('voiceResult');result.textContent='Petrux is thinking...';
+const result=$('voiceResult');result.textContent='Petrux is thinking…';
+
 try{
 const response=await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:text})});
 const data=await response.json();if(!response.ok)throw new Error(data.error||'Could not get a response.');
@@ -381,24 +708,59 @@ lastAnswer=data.answer||'No answer was returned.';
 result.textContent=lastAnswer;
 }catch(error){result.textContent='Error: '+error.message}
 }
-function startDictation(){
+
+function createDictationRecognition(onTranscript,onError=null,button=null){
 const Recognition=window.SpeechRecognition||window.webkitSpeechRecognition;
-if(!Recognition){alert('Voice dictation is not supported by this browser.');return}
+if(!Recognition){alert('Voice dictation is not supported in this browser. Try Chrome.');return null}
 const recognition=new Recognition();
-recognition.lang='en-US';
-recognition.onresult=event=>{$('voiceInput').value=event.results[0][0].transcript};
-recognition.start();
+const selectedLocale=selectedSpeechLocale();
+// Browser speech recognition cannot reliably auto-detect every language.
+recognition.lang=selectedLocale==='auto'?'en-NG':selectedLocale;
+recognition.interimResults=false;
+recognition.maxAlternatives=1;
+recognition.onresult=event=>{
+const transcript=event.results&&event.results[0]&&event.results[0][0]?event.results[0][0].transcript:'';
+if(transcript)onTranscript(transcript);
+};
+recognition.onerror=event=>{
+const message='Dictation error: '+(event.error||'speech recognition failed');
+if(onError)onError(message);
+else alert(message+' Check whether your browser supports the selected language.');
+};
+recognition.onend=()=>{if(button){button.classList.remove('recording');button.textContent='🎙'}};
+if(button){button.classList.add('recording');button.textContent='●';}
+try{recognition.start()}catch(error){if(button){button.classList.remove('recording');button.textContent='🎙'};if(onError)onError(error.message)}
+return recognition;
 }
+
+function startDictation(){
+createDictationRecognition(transcript=>{$('voiceInput').value=transcript},message=>{$('voiceResult').textContent=message});
+}
+
+function startChatDictation(){
+const button=$('chatMicBtn');
+createDictationRecognition(transcript=>{
+const input=$('question');
+input.value=(input.value?input.value+' ':'')+transcript;
+input.focus();
+input.style.height='auto';
+input.style.height=Math.min(input.scrollHeight,180)+'px';
+},message=>{$('chatStatus').textContent=message;},button);
+}
+
 function speakLast(){
 if(!lastAnswer){alert('There is no answer to read yet.');return}
 speakText(lastAnswer);
 }
+
 function openPro(){$('proModal').classList.add('show')}
 function closePro(){$('proModal').classList.remove('show')}
+
 async function subscribePro(){
 const email=$('proEmail').value.trim(),button=document.querySelector('.pro-subscribe'),status=$('paymentStatus');
 if(!email||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){status.textContent='Please enter a valid email address.';status.style.color='#ff7777';return}
-button.disabled=true;button.textContent='Connecting to Paystack...';status.textContent='Preparing your secure payment...';status.style.color='#aaa';
+button.disabled=true;button.textContent='Connecting to Paystack…';status.textContent='Preparing your secure payment…';status.style.color='#aaa';
+
 try{
 const response=await fetch('/api/paystack/initialize',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email})});
 const data=await response.json();if(!response.ok)throw new Error(data.error||'Payment could not be started.');
@@ -406,13 +768,16 @@ if(!data.authorization_url)throw new Error('Paystack did not return a checkout l
 window.location.href=data.authorization_url;
 }catch(error){status.textContent=error.message;status.style.color='#ff7777';button.disabled=false;button.textContent='Get Petrux Pro'}
 }
+
 async function verifyReturnedPayment(){
 const params=new URLSearchParams(window.location.search),reference=params.get('reference');
 if(!reference)return;
+
 const status=$('paymentStatus');
 $('proModal').classList.add('show');
-status.textContent='Verifying your payment...';
+status.textContent='Verifying your payment…';
 status.style.color='#aaa';
+
 try{
 const response=await fetch('/api/paystack/verify',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({reference})});
 const data=await response.json();
@@ -424,15 +789,26 @@ status.style.color='#10a37f';
 }catch(error){status.textContent=error.message;status.style.color='#ff7777'}
 finally{window.history.replaceState({},document.title,window.location.pathname)}
 }
+
 $('question').addEventListener('input',function(){this.style.height='auto';this.style.height=Math.min(this.scrollHeight,180)+'px'});
 $('question').addEventListener('keydown',function(event){if(event.key==='Enter'&&!event.shiftKey){event.preventDefault();sendMessage()}});
-renderChats();checkStatus();verifyReturnedPayment();setInterval(checkStatus,30000);
+
+initialiseSpeechLanguage();
+renderChats();
+checkStatus();
+verifyReturnedPayment();
+setInterval(checkStatus,30000);
+
 async function checkStatus(){
 try{
 const response=await fetch('/api/status');
 const data=await response.json();
 if(data.online){$('dot').classList.add('on');$('statusText').textContent='Online'}
-}catch(error){$('dot').classList.remove('on');$('statusText').textContent='Offline'}
+else{$('dot').classList.remove('on');$('statusText').textContent='Offline'}
+}catch(error){
+$('dot').classList.remove('on');
+$('statusText').textContent='Offline';
+}
 }
 </script>
 </body>
