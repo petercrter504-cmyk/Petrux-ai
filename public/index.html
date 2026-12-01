@@ -591,6 +591,11 @@ background:#333;
 color:white;
 }
 
+.copy-answer:disabled{
+opacity:.45;
+cursor:not-allowed;
+}
+
 .sources-box{
 margin-top:14px;
 padding:12px;
@@ -1076,6 +1081,7 @@ margin:25px auto;
 }
 
 /* Keep the composer at the bottom of the chat page */
+
 .page.active#chat{
 display:flex;
 flex:1 1 0%;
@@ -1663,6 +1669,8 @@ return box;
 
 }
 
+/* Add a message and keep its copy text synchronized */
+
 function addMessage(role,text,sources=[]){
 
 $('welcome').style.display='none';
@@ -1672,6 +1680,9 @@ row.className='message '+role;
 
 const bubble=document.createElement('div');
 bubble.className='bubble';
+
+/* Store the actual text separately from the rendered HTML */
+bubble.dataset.copyText=String(text??'');
 
 if(role==='assistant'){
 
@@ -1705,15 +1716,26 @@ const copyButton=document.createElement('button');
 copyButton.className='copy-answer';
 copyButton.textContent='📋 Copy';
 
+/* Do not allow copying the temporary Thinking message */
+copyButton.disabled=String(text).trim()==='Thinking...';
+
 copyButton.onclick=async()=>{
+
+/* Read the latest answer from the bubble, not the original function argument */
+const answerToCopy=bubble.dataset.copyText||'';
+
+if(!answerToCopy||answerToCopy.trim()==='Thinking...'){
+return;
+}
 
 try{
 
-await copyText(text);
+await copyText(answerToCopy);
 copyButton.textContent='✓ Copied!';
 
 }catch(error){
 
+console.error('Copy error:',error);
 copyButton.textContent='Copy failed';
 
 }
@@ -1755,6 +1777,13 @@ box,
 answerBox.querySelector('.copy-answer')
 );
 
+/* Keep the answer copy button attached to the latest answer */
+const copyButton=answerBox.querySelector('.copy-answer');
+
+if(copyButton){
+copyButton.disabled=false;
+}
+
 }
 
 /* Chat request with timeout and clear errors */
@@ -1778,6 +1807,9 @@ content:text
 addMessage('user',text);
 
 const bubble=addMessage('assistant','Thinking...');
+
+/* Empty until the real answer arrives */
+bubble.dataset.copyText='';
 
 busy=true;
 
@@ -1811,7 +1843,17 @@ research:$('research').checked
 
 });
 
-const data=await response.json();
+let data;
+
+try{
+
+data=await response.json();
+
+}catch(parseError){
+
+throw new Error('The server returned an invalid response. Please try again.');
+
+}
 
 if(!response.ok){
 
@@ -1823,7 +1865,17 @@ const answer=data.answer||'Sorry, no answer was returned.';
 
 const sources=Array.isArray(data.sources)?data.sources:[];
 
+/* IMPORTANT: Update the copy text before rendering the answer */
+bubble.dataset.copyText=answer;
+
 renderMarkdown(bubble,answer);
+
+/* Enable copying now that the real answer exists */
+const answerCopyButton=bubble.parentElement.querySelector('.copy-answer');
+
+if(answerCopyButton){
+answerCopyButton.disabled=false;
+}
 
 addSourcesToBubble(bubble,sources);
 
@@ -1857,14 +1909,26 @@ saveChats();
 
 console.error('Petrux chat error:',error);
 
+let errorMessage;
+
 if(error.name==='AbortError'){
 
-bubble.textContent='Petrux is taking too long to respond. Please try again.';
+errorMessage='Petrux is taking too long to respond. Please try again.';
 
 }else{
 
-bubble.textContent='Sorry, there was a problem: '+error.message;
+errorMessage='Sorry, there was a problem: '+error.message;
 
+}
+
+/* Display the error and synchronize the copy button */
+bubble.textContent=errorMessage;
+bubble.dataset.copyText=errorMessage;
+
+const answerCopyButton=bubble.parentElement.querySelector('.copy-answer');
+
+if(answerCopyButton){
+answerCopyButton.disabled=false;
 }
 
 $('chatStatus').textContent='Connection error';
