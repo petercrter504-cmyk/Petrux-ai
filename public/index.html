@@ -2,12 +2,11 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#212121">
 <link rel="manifest" href="/manifest.json">
 <title>Petrux AI</title>
 
-<!-- Markdown, syntax highlighting and safe HTML rendering -->
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/github-dark.min.css">
 <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"></script>
@@ -21,7 +20,7 @@
 --line:#3d3d3d;
 --text:#ececec;
 --muted:#a1a1aa;
---green:#10a37f
+--green:#10a37f;
 }
 
 *{
@@ -34,7 +33,7 @@ width:100%;
 max-width:100%;
 height:100%;
 margin:0;
-overflow-x:hidden;
+overflow:hidden;
 }
 
 body{
@@ -53,7 +52,9 @@ color:inherit;
 }
 
 .app{
+height:100vh;
 height:100dvh;
+min-height:0;
 display:flex;
 overflow:hidden;
 width:100%;
@@ -190,11 +191,13 @@ color:#999;
 
 .main{
 min-width:0;
+min-height:0;
 flex:1;
 display:flex;
 flex-direction:column;
 position:relative;
 overflow:hidden;
+height:100%;
 }
 
 .topbar{
@@ -236,10 +239,10 @@ display:none;
 
 .page{
 display:none;
-flex:1;
+flex:1 1 0%;
 min-height:0;
 min-width:0;
-overflow:auto;
+overflow:hidden;
 max-width:100%;
 }
 
@@ -249,12 +252,14 @@ flex-direction:column;
 }
 
 .chatarea{
-flex:1;
+flex:1 1 0%;
 min-height:0;
 min-width:0;
 width:100%;
 overflow-y:auto;
 overflow-x:hidden;
+overscroll-behavior:contain;
+-webkit-overflow-scrolling:touch;
 padding:20px 20px 30px;
 }
 
@@ -373,21 +378,10 @@ max-width:100%;
 overflow-wrap:anywhere;
 }
 
-.markdown-body h1{
-font-size:1.65em;
-}
-
-.markdown-body h2{
-font-size:1.4em;
-}
-
-.markdown-body h3{
-font-size:1.18em;
-}
-
-.markdown-body h4{
-font-size:1.05em;
-}
+.markdown-body h1{font-size:1.65em;}
+.markdown-body h2{font-size:1.4em;}
+.markdown-body h3{font-size:1.18em;}
+.markdown-body h4{font-size:1.05em;}
 
 .markdown-body ul,
 .markdown-body ol{
@@ -634,11 +628,14 @@ text-decoration:underline;
 color:white;
 }
 
+/* Composer */
+
 .composerwrap{
 width:min(790px,calc(100% - 30px));
 min-width:0;
 max-width:100%;
 margin:0 auto 16px;
+flex:0 0 auto;
 }
 
 .composer{
@@ -711,6 +708,7 @@ text-align:right;
 }
 
 .disclaimer{
+flex:0 0 auto;
 text-align:center;
 color:#888;
 font-size:11px;
@@ -939,9 +937,7 @@ overflow-wrap:anywhere;
 display:none;
 }
 
-/* =========================================
-   MOBILE RESPONSIVE IMPROVEMENTS
-   ========================================= */
+/* Mobile layout */
 
 @media(max-width:700px){
 
@@ -1029,13 +1025,8 @@ line-height:1.7;
 overflow-wrap:anywhere;
 }
 
-.markdown-body h1{
-font-size:1.5em;
-}
-
-.markdown-body h2{
-font-size:1.3em;
-}
+.markdown-body h1{font-size:1.5em;}
+.markdown-body h2{font-size:1.3em;}
 
 .code-shell{
 width:100%;
@@ -1084,9 +1075,42 @@ width:calc(100% - 28px);
 margin:25px auto;
 }
 
+/* Keep the composer at the bottom of the chat page */
+.page.active#chat{
+display:flex;
+flex:1 1 0%;
+flex-direction:column;
+min-height:0;
+height:auto;
+overflow:hidden;
+}
+
+#chat .chatarea{
+flex:1 1 0%;
+min-height:0;
+overflow-y:auto;
+overscroll-behavior:contain;
+-webkit-overflow-scrolling:touch;
+}
+
+#chat .composerwrap{
+flex:0 0 auto;
+width:calc(100% - 20px);
+margin:0 auto;
+padding-top:8px;
+padding-bottom:max(10px,env(safe-area-inset-bottom));
+background:var(--bg);
+}
+
+#chat .disclaimer{
+flex:0 0 auto;
+padding:0 10px 8px;
+}
+
 }
 
 /* Extra-small phones */
+
 @media(max-width:380px){
 
 .chatarea{
@@ -1126,9 +1150,14 @@ height:34px;
 flex-basis:34px;
 }
 
+#chat .composerwrap{
+width:calc(100% - 14px);
+}
+
 }
 
 /* Prevent accidental whole-page horizontal scrolling */
+
 html,body{
 overflow-x:hidden;
 }
@@ -1728,6 +1757,8 @@ answerBox.querySelector('.copy-answer')
 
 }
 
+/* Chat request with timeout and clear errors */
+
 async function sendMessage(){
 
 const input=$('question');
@@ -1753,6 +1784,12 @@ busy=true;
 $('sendBtn').disabled=true;
 $('chatStatus').textContent='Petrux is thinking...';
 
+const controller=new AbortController();
+
+const timeout=setTimeout(()=>{
+controller.abort();
+},45000);
+
 try{
 
 const response=await fetch('/api/chat',{
@@ -1762,6 +1799,8 @@ method:'POST',
 headers:{
 'Content-Type':'application/json'
 },
+
+signal:controller.signal,
 
 body:JSON.stringify({
 
@@ -1816,19 +1855,27 @@ saveChats();
 
 }catch(error){
 
-console.error(error);
+console.error('Petrux chat error:',error);
+
+if(error.name==='AbortError'){
+
+bubble.textContent='Petrux is taking too long to respond. Please try again.';
+
+}else{
 
 bubble.textContent='Sorry, there was a problem: '+error.message;
+
+}
 
 $('chatStatus').textContent='Connection error';
 
 }finally{
 
+clearTimeout(timeout);
+
 busy=false;
 
 $('sendBtn').disabled=false;
-
-input.focus();
 
 }
 
@@ -2327,6 +2374,22 @@ sendMessage();
 }
 
 });
+
+/* Keep chat composer visible when mobile keyboard opens */
+
+if(window.visualViewport){
+
+window.visualViewport.addEventListener('resize',()=>{
+
+if($('chat').classList.contains('active')){
+
+$('chatarea').scrollTop=$('chatarea').scrollHeight;
+
+}
+
+});
+
+}
 
 /* Start application */
 
