@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Petrux Ai - Isoko</title>
+<style>
+body{font-family:Arial;background:#0f172a;color:white;padding:20px;text-align:center}
+h1{color:#facc15} input{width:90%;padding:14px;border-radius:10px;border:none;font-size:16px}
+button{padding:14px 20px;border:none;border-radius:10px;background:#facc15;font-weight:bold;margin-top:10px}
+#box{background:#1e293b;padding:15px;border-radius:12px;margin-top:20px;text-align:left;min-height:80px}
+</style>
+</head>
+<body>
+<h1>Petrux Ai 🇳🇬</h1>
+<p>Ask me anything for Isoko</p>
+<input id="q" placeholder="Type Migwo, Good morning, Thank you...">
+<br><button onclick="ask()">Ask Petrux</button>
+<div id="box">Type Migwo and press Ask...</div>
+<script>
+let data=[];
+fetch('isoko.csv').then(r=>r.text()).then(t=>{
+  let lines=t.split('\n'); for(let i=1;i<lines.length;i++){
+    let p=lines[i].split(','); if(p.length>=3) data.push({q:p[1].toLowerCase(),a:p[2]});
+  }
+});
+function ask(){
+  let q=document.getElementById('q').value.toLowerCase().trim();
+  let box=document.getElementById('box');
+  if(!q){box.innerHTML='Abeg type something';return}
+  let found=data.find(d=>d.q.includes(q)||q.includes(d.q));
+  if(found){box.innerHTML='<b>You:</b> '+q+'<br><br><b>Petrux:</b> '+found.a}
+  else{box.innerHTML='<b>Petrux:</b> I never sabi that one yet for Isoko. Try: Migwo, Good morning, Thank you, God, Food, Water'}
+}
+</script>
+</body>
+</html>
