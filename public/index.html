@@ -1,5 +1,4 @@
 <!doctype html>
-
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -7,217 +6,1135 @@
 <meta name="theme-color" content="#212121">
 <link rel="manifest" href="/manifest.json">
 <title>Petrux AI</title>
+
+<!-- Markdown, syntax highlighting and safe HTML rendering -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/github-dark.min.css">
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.2.6/purify.min.js"></script>
+
 <style>
 :root{--bg:#212121;--side:#171717;--panel:#2f2f2f;--line:#3d3d3d;--text:#ececec;--muted:#a1a1aa;--green:#10a37f}
-*{box-sizing:border-box}html,body{height:100%;margin:0}body{background:var(--bg);color:var(--text);font:15px/1.55 system-ui,sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer;color:inherit}
-.app{height:100dvh;display:flex;overflow:hidden}.sidebar{width:260px;flex:0 0 260px;background:var(--side);display:flex;flex-direction:column;padding:12px;transition:transform .2s}
-.brandrow{display:flex;align-items:center;justify-content:space-between;padding:5px 4px 18px}.brand{font-weight:750;font-size:19px}.brand span{color:#aaa}
-.iconbtn{border:0;background:transparent;border-radius:9px;padding:9px;color:#c7c7c7}.iconbtn:hover,.sidebtn:hover{background:#292929}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--text);font:15px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+button,input,textarea,select{font:inherit}
+button{cursor:pointer;color:inherit}
+
+.app{height:100dvh;display:flex;overflow:hidden}
+.sidebar{width:260px;flex:0 0 260px;background:var(--side);display:flex;flex-direction:column;padding:12px;transition:transform .2s}
+.brandrow{display:flex;align-items:center;justify-content:space-between;padding:5px 4px 18px}
+.brand{font-weight:750;font-size:19px}
+.brand span{color:#aaa}
+.iconbtn{border:0;background:transparent;border-radius:9px;padding:9px;color:#c7c7c7}
+.iconbtn:hover,.sidebtn:hover{background:#292929}
 .sidebtn{display:flex;align-items:center;gap:11px;width:100%;padding:11px 12px;border:0;border-radius:9px;background:transparent;text-align:left;color:#e6e6e6;font-size:14px}
 .upgrade-btn{margin:14px 0;width:100%;padding:12px;border:1px solid #7050c9;border-radius:12px;background:linear-gradient(110deg,#253b68,#56328c,#743da5);font-weight:750}
-.sideheading{font-size:12px;color:#888;padding:15px 10px 8px}.chatlist{overflow:auto;flex:1}.chatitem{display:block;width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:left;padding:9px 11px;border:0;border-radius:8px;background:transparent;color:#c8c8c8;font-size:13px}.chatitem:hover,.chatitem.active{background:#292929;color:white}
-.profile{display:flex;align-items:center;gap:10px;border-top:1px solid #303030;padding:13px 5px 4px;margin-top:10px;font-size:13px}.avatar{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#356b60;color:white;font-weight:700;flex-shrink:0}.profile-info{min-width:0}.profile-name{font-weight:700}.profile-status{font-size:11px;color:#999}
-.main{min-width:0;flex:1;display:flex;flex-direction:column;position:relative}.topbar{height:58px;flex:0 0 58px;display:flex;align-items:center;justify-content:space-between;padding:0 20px}.modelname{font-weight:650;font-size:16px}.status{font-size:12px;color:#aaa}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#b28b4d;margin-right:5px}.dot.on{background:#10a37f}.mobilemenu{display:none}
-.page{display:none;flex:1;min-height:0;overflow:auto}.page.active{display:flex;flex-direction:column}.chatarea{flex:1;overflow:auto;padding:20px 20px 30px}.welcome{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px}.welcome h1{font-size:30px;font-weight:600;margin:0 0 15px}.welcome p{color:#aaa;max-width:500px;margin:0}.messages{max-width:790px;margin:0 auto;display:flex;flex-direction:column;gap:24px}.message{display:flex;gap:13px;align-items:flex-start}.message.user{justify-content:flex-end}.bubble{max-width:min(100%,690px);white-space:pre-wrap;overflow-wrap:anywhere}.message.user .bubble{background:#303030;border-radius:20px;padding:11px 17px}.message.assistant .bubble{padding:4px 0;line-height:1.75}.message.assistant .avatar{background:#10a37f}
-.copy-answer{margin-top:8px;padding:6px 10px;border:1px solid #4a4a4a;border-radius:8px;background:transparent;color:#aaa;font-size:12px}.copy-answer:hover{background:#333;color:white}
-.sources-box{margin-top:14px;padding:12px;border:1px solid #444;border-radius:12px;background:#292929;max-width:690px}.sources-title{font-size:12px;font-weight:700;color:#aaa;margin-bottom:8px}.source-link{display:block;color:#7dd3fc;font-size:13px;padding:7px 0;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.source-link:hover{text-decoration:underline;color:white}
-.composerwrap{width:min(790px,calc(100% - 30px));margin:0 auto 16px}.composer{background:#303030;border:1px solid #454545;border-radius:26px;padding:10px 12px;display:flex;align-items:flex-end;gap:9px}#question{flex:1;resize:none;max-height:180px;min-height:34px;border:0;outline:0;background:transparent;color:white;padding:7px 4px;font-size:15px}.round{width:38px;height:38px;flex:0 0 38px;border:0;border-radius:50%;display:grid;place-items:center;background:#555}.round.send{background:#f4f4f4;color:#171717;font-size:20px;font-weight:700}.round:disabled{opacity:.5}.toolsrow{display:flex;align-items:center;justify-content:space-between;padding:8px 8px 0;color:#999;font-size:11px}.toolsrow label{display:flex;align-items:center;gap:6px}.disclaimer{text-align:center;color:#888;font-size:11px;padding:0 10px 12px}
-.pageinner{width:min(790px,calc(100% - 32px));margin:35px auto}.pageinner h1{font-size:27px}.muted{color:#aaa}.field{margin:18px 0}.field label{display:block;font-size:13px;margin-bottom:8px}.field textarea,.field select{width:100%;background:#303030;border:1px solid #484848;border-radius:13px;padding:13px;color:white;outline:0}.primary{background:#10a37f;border:0;color:white;border-radius:12px;padding:11px 17px;font-weight:650}.secondary{background:#333;border:1px solid #555;border-radius:12px;padding:10px 15px}.result{margin-top:18px;padding:16px;background:#2b2b2b;border:1px solid #414141;border-radius:13px;white-space:pre-wrap;overflow-wrap:anywhere}
+.sideheading{font-size:12px;color:#888;padding:15px 10px 8px}
+.chatlist{overflow:auto;flex:1}
+.chatitem{display:block;width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:left;padding:9px 11px;border:0;border-radius:8px;background:transparent;color:#c8c8c8;font-size:13px}
+.chatitem:hover,.chatitem.active{background:#292929;color:white}
+.profile{display:flex;align-items:center;gap:10px;border-top:1px solid #303030;padding:13px 5px 4px;margin-top:10px;font-size:13px}
+.avatar{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#356b60;color:white;font-weight:700;flex-shrink:0}
+.profile-info{min-width:0}
+.profile-name{font-weight:700}
+.profile-status{font-size:11px;color:#999}
+
+.main{min-width:0;flex:1;display:flex;flex-direction:column;position:relative}
+.topbar{height:58px;flex:0 0 58px;display:flex;align-items:center;justify-content:space-between;padding:0 20px}
+.modelname{font-weight:650;font-size:16px}
+.status{font-size:12px;color:#aaa}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#b28b4d;margin-right:5px}
+.dot.on{background:#10a37f}
+.mobilemenu{display:none}
+
+.page{display:none;flex:1;min-height:0;overflow:auto}
+.page.active{display:flex;flex-direction:column}
+.chatarea{flex:1;overflow:auto;padding:20px 20px 30px}
+.welcome{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px}
+.welcome h1{font-size:30px;font-weight:600;margin:0 0 15px}
+.welcome p{color:#aaa;max-width:500px;margin:0}
+
+.messages{max-width:790px;margin:0 auto;display:flex;flex-direction:column;gap:28px}
+.message{display:flex;gap:13px;align-items:flex-start}
+.message.user{justify-content:flex-end}
+.bubble{max-width:min(100%,690px);overflow-wrap:anywhere;min-width:0}
+.message.user .bubble{background:#303030;border-radius:20px;padding:11px 17px;white-space:pre-wrap}
+.message.assistant .bubble{padding:2px 0;line-height:1.75;width:100%}
+.message.assistant .avatar{background:#10a37f}
+
+.answer-content{min-width:0;max-width:100%}
+.markdown-body{font-size:15.5px;line-height:1.75;overflow-wrap:anywhere}
+.markdown-body>*:first-child{margin-top:0}
+.markdown-body>*:last-child{margin-bottom:0}
+.markdown-body p{margin:0 0 16px}
+.markdown-body h1,.markdown-body h2,.markdown-body h3,.markdown-body h4{font-weight:650;line-height:1.3;margin:25px 0 12px;letter-spacing:-.02em}
+.markdown-body h1{font-size:1.65em}
+.markdown-body h2{font-size:1.4em}
+.markdown-body h3{font-size:1.18em}
+.markdown-body h4{font-size:1.05em}
+.markdown-body ul,.markdown-body ol{padding-left:26px;margin:8px 0 18px}
+.markdown-body li{padding-left:3px;margin:5px 0}
+.markdown-body li>ul,.markdown-body li>ol{margin:5px 0}
+.markdown-body blockquote{margin:16px 0;padding:3px 0 3px 16px;border-left:3px solid #777;color:#c7c7c7}
+.markdown-body hr{border:0;border-top:1px solid #444;margin:24px 0}
+.markdown-body a{color:#8ecbff;text-decoration:underline;text-underline-offset:3px}
+.markdown-body a:hover{color:#c4e5ff}
+.markdown-body strong{font-weight:700;color:#fff}
+.markdown-body em{color:#ddd}
+.markdown-body img{max-width:100%;height:auto;border-radius:10px}
+.markdown-body table{display:block;width:100%;max-width:100%;overflow-x:auto;border-collapse:collapse;margin:16px 0 22px;font-size:14px;white-space:normal}
+.markdown-body th,.markdown-body td{border:1px solid #4a4a4a;padding:9px 12px;text-align:left;min-width:100px}
+.markdown-body th{background:#303030;font-weight:700}
+.markdown-body tr:nth-child(even){background:#292929}
+.markdown-body code:not(pre code){background:#343434;border:1px solid #454545;border-radius:5px;padding:2px 6px;font:.88em ui-monospace,SFMono-Regular,Consolas,monospace;color:#f0c674;overflow-wrap:anywhere}
+
+.code-shell{position:relative;margin:17px 0 21px;border:1px solid #414141;border-radius:12px;background:#0d0d0d;overflow:hidden;max-width:100%}
+.code-top{height:42px;display:flex;align-items:center;justify-content:space-between;padding:0 12px;background:#252525;border-bottom:1px solid #3b3b3b;color:#c7c7c7;font-size:12px}
+.code-language{font-weight:650;text-transform:uppercase;letter-spacing:.04em}
+.code-copy{border:1px solid #505050;background:#303030;color:#eee;border-radius:7px;padding:5px 10px;font-size:12px}
+.code-copy:hover{background:#454545}
+.code-shell pre{margin:0;padding:16px;overflow-x:auto;tab-size:2;-webkit-overflow-scrolling:touch}
+.code-shell pre code{display:block;background:transparent!important;padding:0!important;border:0!important;border-radius:0!important;font:13px/1.65 ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;white-space:pre;overflow-wrap:normal;color:#e6e6e6}
+.markdown-body pre:not(.code-shell pre){overflow-x:auto}
+.copy-answer{margin-top:13px;padding:6px 10px;border:1px solid #4a4a4a;border-radius:8px;background:transparent;color:#aaa;font-size:12px}
+.copy-answer:hover{background:#333;color:white}
+
+.sources-box{margin-top:14px;padding:12px;border:1px solid #444;border-radius:12px;background:#292929;max-width:690px}
+.sources-title{font-size:12px;font-weight:700;color:#aaa;margin-bottom:8px}
+.source-link{display:block;color:#7dd3fc;font-size:13px;padding:7px 0;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.source-link:hover{text-decoration:underline;color:white}
+
+.composerwrap{width:min(790px,calc(100% - 30px));margin:0 auto 16px}
+.composer{background:#303030;border:1px solid #454545;border-radius:26px;padding:10px 12px;display:flex;align-items:flex-end;gap:9px}
+#question{flex:1;resize:none;max-height:180px;min-height:34px;border:0;outline:0;background:transparent;color:white;padding:7px 4px;font-size:15px}
+.round{width:38px;height:38px;flex:0 0 38px;border:0;border-radius:50%;display:grid;place-items:center;background:#555}
+.round.send{background:#f4f4f4;color:#171717;font-size:20px;font-weight:700}
+.round:disabled{opacity:.5}
+.toolsrow{display:flex;align-items:center;justify-content:space-between;padding:8px 8px 0;color:#999;font-size:11px}
+.toolsrow label{display:flex;align-items:center;gap:6px}
+.disclaimer{text-align:center;color:#888;font-size:11px;padding:0 10px 12px}
+
+.pageinner{width:min(790px,calc(100% - 32px));margin:35px auto}
+.pageinner h1{font-size:27px}
+.muted{color:#aaa}
+.field{margin:18px 0}
+.field label{display:block;font-size:13px;margin-bottom:8px}
+.field textarea,.field select{width:100%;background:#303030;border:1px solid #484848;border-radius:13px;padding:13px;color:white;outline:0}
+.primary{background:#10a37f;border:0;color:white;border-radius:12px;padding:11px 17px;font-weight:650}
+.secondary{background:#333;border:1px solid #555;border-radius:12px;padding:10px 15px}
+.result{margin-top:18px;padding:16px;background:#2b2b2b;border:1px solid #414141;border-radius:13px;white-space:pre-wrap;overflow-wrap:anywhere}
+
 .generated-image{display:block;width:100%;height:auto;max-height:700px;object-fit:contain;border-radius:12px;margin-top:12px;background:#171717}
 .image-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
 .image-actions a{display:inline-block;text-decoration:none;background:#10a37f;color:white;padding:10px 15px;border-radius:10px;font-weight:650}
 .image-limit{font-size:13px;color:#aaa;margin-top:10px}
+
 .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
-.modal{display:none;position:fixed;inset:0;z-index:100;background:#000b;align-items:center;justify-content:center;padding:18px;overflow-y:auto}.modal.show{display:flex}.pro-card{width:min(440px,100%);max-height:95vh;overflow-y:auto;background:linear-gradient(145deg,#242438,#171725);border:1px solid #6550a5;border-radius:23px;padding:25px;position:relative;box-shadow:0 0 45px #7655ff35}.close-modal{position:absolute;right:16px;top:13px;border:0;background:#333;border-radius:50%;width:30px;height:30px}.pro-logo{font-size:40px;text-align:center}.pro-title{text-align:center;font-size:27px;font-weight:850;color:#b985ff}.pro-description{text-align:center;color:#aaa}.pro-price{text-align:center;font-size:30px;font-weight:800;margin:15px}.pro-benefits{list-style:none;padding:0}.pro-benefits li{padding:9px 0;border-bottom:1px solid #ffffff12}.pro-subscribe{width:100%;padding:14px;border:0;border-radius:12px;font-weight:800;background:linear-gradient(100deg,#398cff,#9a55ed);color:white}.pro-subscribe:disabled{opacity:.6;cursor:wait}.pro-email{width:100%;padding:13px;background:#303030;color:white;border:1px solid #555;border-radius:12px;outline:0}.payment-status{text-align:center;margin:12px 0;color:#aaa;font-size:13px;overflow-wrap:anywhere}.mobilebackdrop{display:none}
-@media(max-width:700px){.sidebar{position:fixed;z-index:20;inset:0 auto 0 0;transform:translateX(-105%);box-shadow:10px 0 40px #0008}.sidebar.open{transform:translateX(0)}.mobilebackdrop.show{display:block;position:fixed;inset:0;background:#0008;z-index:19}.mobilemenu{display:inline-block}.topbar{padding:0 12px}.status{display:none}.chatarea{padding:12px 14px 20px}.composerwrap{width:calc(100% - 20px)}}
+
+.modal{display:none;position:fixed;inset:0;z-index:100;background:#000b;align-items:center;justify-content:center;padding:18px;overflow-y:auto}
+.modal.show{display:flex}
+.pro-card{width:min(440px,100%);max-height:95vh;overflow-y:auto;background:linear-gradient(145deg,#242438,#171725);border:1px solid #6550a5;border-radius:23px;padding:25px;position:relative;box-shadow:0 0 45px #7655ff35}
+.close-modal{position:absolute;right:16px;top:13px;border:0;background:#333;border-radius:50%;width:30px;height:30px}
+.pro-logo{font-size:40px;text-align:center}
+.pro-title{text-align:center;font-size:27px;font-weight:850;color:#b985ff}
+.pro-description{text-align:center;color:#aaa}
+.pro-price{text-align:center;font-size:30px;font-weight:800;margin:15px}
+.pro-benefits{list-style:none;padding:0}
+.pro-benefits li{padding:9px 0;border-bottom:1px solid #ffffff12}
+.pro-subscribe{width:100%;padding:14px;border:0;border-radius:12px;font-weight:800;background:linear-gradient(100deg,#398cff,#9a55ed);color:white}
+.pro-subscribe:disabled{opacity:.6;cursor:wait}
+.pro-email{width:100%;padding:13px;background:#303030;color:white;border:1px solid #555;border-radius:12px;outline:0}
+.payment-status{text-align:center;margin:12px 0;color:#aaa;font-size:13px;overflow-wrap:anywhere}
+.mobilebackdrop{display:none}
+
+@media(max-width:700px){
+.sidebar{position:fixed;z-index:20;inset:0 auto 0 0;transform:translateX(-105%);box-shadow:10px 0 40px #0008}
+.sidebar.open{transform:translateX(0)}
+.mobilebackdrop.show{display:block;position:fixed;inset:0;background:#0008;z-index:19}
+.mobilemenu{display:inline-block}
+.topbar{padding:0 12px}
+.status{display:none}
+.chatarea{padding:12px 14px 20px}
+.composerwrap{width:calc(100% - 20px)}
+.messages{gap:24px}
+.message{gap:9px}
+.message.assistant .avatar{width:29px;height:29px;font-size:13px}
+.markdown-body{font-size:15px}
+.markdown-body h1{font-size:1.5em}
+.markdown-body h2{font-size:1.3em}
+.code-shell pre{padding:12px}
+.code-shell pre code{font-size:12px}
+.toolsrow{gap:8px}
+.toolsrow #chatStatus{max-width:60%;text-align:right}
+}
 </style>
 </head>
+
 <body>
 <div class="mobilebackdrop" id="backdrop"></div>
+
 <div class="app">
+
 <aside class="sidebar" id="sidebar">
-<div class="brandrow"><div class="brand">Petrux <span>AI</span></div><button class="iconbtn" onclick="toggleSidebar(false)">✕</button></div>
+<div class="brandrow">
+<div class="brand">Petrux <span>AI</span></div>
+<button class="iconbtn" onclick="toggleSidebar(false)">✕</button>
+</div>
+
 <button class="sidebtn" onclick="newChat()">＋ New chat</button>
 <button class="sidebtn" onclick="showPage('images')">▧ Create image</button>
 <button class="sidebtn" onclick="showPage('songs')">♫ Song Lab</button>
 <button class="sidebtn" onclick="showPage('voice')">🎙 Voice Studio</button>
+
 <button class="upgrade-btn" onclick="openPro()">💎 Upgrade to Petrux Pro</button>
-<div class="sideheading">Recent chats</div><div class="chatlist" id="chatlist"></div>
-<div class="profile"><div class="avatar">P</div><div class="profile-info"><div class="profile-name">Petrux AI</div><div class="profile-status">Created by Peter Oriorowho</div></div></div>
+
+<div class="sideheading">Recent chats</div>
+<div class="chatlist" id="chatlist"></div>
+
+<div class="profile">
+<div class="avatar">P</div>
+<div class="profile-info">
+<div class="profile-name">Petrux AI</div>
+<div class="profile-status">Created by Peter Oriorowho</div>
+</div>
+</div>
 </aside>
+
 <main class="main">
-<header class="topbar"><div class="row"><button class="iconbtn mobilemenu" onclick="toggleSidebar(true)">☰</button><div class="modelname" onclick="showPage('chat')">Petrux AI</div></div><div class="status"><i class="dot" id="dot"></i><span id="statusText">Connecting...</span></div></header>
-<section class="page active" id="chat"><div class="chatarea" id="chatarea"><div class="welcome" id="welcome"><h1>What can I help with?</h1><p>Ask Petrux anything. Get help with ideas, writing, learning and more.</p></div><div class="messages" id="messages"></div></div><div class="composerwrap"><div class="composer"><button class="round" onclick="showPage('images')">＋</button><textarea id="question" rows="1" placeholder="Message Petrux AI..."></textarea><button class="round send" id="sendBtn" onclick="sendMessage()">↑</button></div><div class="toolsrow"><label><input type="checkbox" id="research">Search the web</label><span id="chatStatus">Petrux can make mistakes. Check important information.</span></div></div><div class="disclaimer">AI-generated responses may be inaccurate. Verify important information.</div></section>
-<section class="page" id="images"><div class="pageinner"><h1>Create an image</h1><p class="muted">Describe the image you want Petrux AI to create.</p><p class="image-limit" id="imageLimitInfo">Free users can create up to 3 images per day. Pro users get higher limits.</p><div class="field"><textarea id="imagePrompt" rows="5" placeholder="A beautiful cinematic view of Lagos at sunset..."></textarea></div><button class="primary" id="imageBtn" onclick="createImage()">Generate image</button><div class="result" id="imageResult" style="display:none"></div></div></section>
-<section class="page" id="songs"><div class="pageinner"><h1>Song Lab</h1><p class="muted">Create original lyrics and music ideas.</p><div class="field"><label>Song idea</label><textarea id="songIdea" rows="4" placeholder="A motivational Afrobeats song about rising from nothing..."></textarea></div><div class="row"><div class="field" style="flex:1"><label>Genre</label><select id="genre"><option>Afrobeats</option><option>Afro-fusion</option><option>Hip-hop</option><option>Afro-R&B</option><option>Pop</option><option>Dancehall</option></select></div><div class="field" style="flex:1"><label>Mood</label><select id="mood"><option>Confident</option><option>Emotional</option><option>Romantic</option><option>Motivational</option><option>Joyful</option></select></div></div><button class="primary" id="songBtn" onclick="writeSong()">Write lyrics</button><div class="result" id="songResult" style="display:none"></div></div></section>
-<section class="page" id="voice"><div class="pageinner"><h1>Voice Studio</h1><p class="muted">Speak your message or listen to Petrux read a reply.</p><div class="field"><textarea id="voiceInput" rows="4" placeholder="Type or dictate your message..."></textarea></div><div class="row"><button class="primary" onclick="askVoice()">Ask Petrux</button><button class="secondary" onclick="startDictation()">🎙 Dictate</button><button class="secondary" onclick="speakLast()">🔊 Read answer</button></div><div class="result" id="voiceResult">Your answer will appear here.</div></div></section>
-</main></div>
-<div class="modal" id="proModal"><div class="pro-card"><button class="close-modal" onclick="closePro()">✕</button><div class="pro-logo">💎</div><div class="pro-title">PETRUX PRO</div><p class="pro-description">Unlock a more powerful Petrux AI experience.</p><div class="pro-price">₦1,200 <small>/ 7 days</small></div><div class="field"><label for="proEmail">Your email address</label><input class="pro-email" id="proEmail" type="email" placeholder="Enter your email address" autocomplete="email"></div><ul class="pro-benefits"><li>✨ Higher AI conversation limits</li><li>🌐 Extended research features</li><li>🎨 Higher image-generation limits</li><li>⚡ Priority response experience</li><li>🎵 Extended Song Lab features</li><li>💎 Exclusive Pro experience</li></ul><div id="paymentStatus" class="payment-status"></div><button class="pro-subscribe" onclick="subscribePro()">Get Petrux Pro</button></div></div>
+
+<header class="topbar">
+<div class="row">
+<button class="iconbtn mobilemenu" onclick="toggleSidebar(true)">☰</button>
+<div class="modelname" onclick="showPage('chat')">Petrux AI</div>
+</div>
+<div class="status">
+<i class="dot" id="dot"></i>
+<span id="statusText">Connecting...</span>
+</div>
+</header>
+
+<section class="page active" id="chat">
+
+<div class="chatarea" id="chatarea">
+
+<div class="welcome" id="welcome">
+<h1>What can I help with?</h1>
+<p>Ask Petrux anything. Get help with ideas, writing, learning and more.</p>
+</div>
+
+<div class="messages" id="messages"></div>
+</div>
+
+<div class="composerwrap">
+<div class="composer">
+<button class="round" onclick="showPage('images')">＋</button>
+<textarea id="question" rows="1" placeholder="Message Petrux AI..."></textarea>
+<button class="round send" id="sendBtn" onclick="sendMessage()">↑</button>
+</div>
+
+<div class="toolsrow">
+<label><input type="checkbox" id="research">Search the web</label>
+<span id="chatStatus">Petrux can make mistakes. Check important information.</span>
+</div>
+</div>
+
+<div class="disclaimer">AI-generated responses may be inaccurate. Verify important information.</div>
+</section>
+
+<section class="page" id="images">
+<div class="pageinner">
+<h1>Create an image</h1>
+<p class="muted">Describe the image you want Petrux AI to create.</p>
+<p class="image-limit" id="imageLimitInfo">Free users can create up to 3 images per day. Pro users get higher limits.</p>
+<div class="field">
+<textarea id="imagePrompt" rows="5" placeholder="A beautiful cinematic view of Lagos at sunset..."></textarea>
+</div>
+<button class="primary" id="imageBtn" onclick="createImage()">Generate image</button>
+<div class="result" id="imageResult" style="display:none"></div>
+</div>
+</section>
+
+<section class="page" id="songs">
+<div class="pageinner">
+<h1>Song Lab</h1>
+<p class="muted">Create original lyrics and music ideas.</p>
+
+<div class="field">
+<label>Song idea</label>
+<textarea id="songIdea" rows="4" placeholder="A motivational Afrobeats song about rising from nothing..."></textarea>
+</div>
+
+<div class="row">
+<div class="field" style="flex:1">
+<label>Genre</label>
+<select id="genre">
+<option>Afrobeats</option>
+<option>Afro-fusion</option>
+<option>Hip-hop</option>
+<option>Afro-R&B</option>
+<option>Pop</option>
+<option>Dancehall</option>
+</select>
+</div>
+
+<div class="field" style="flex:1">
+<label>Mood</label>
+<select id="mood">
+<option>Confident</option>
+<option>Emotional</option>
+<option>Romantic</option>
+<option>Motivational</option>
+<option>Joyful</option>
+</select>
+</div>
+</div>
+
+<button class="primary" id="songBtn" onclick="writeSong()">Write lyrics</button>
+<div class="result" id="songResult" style="display:none"></div>
+</div>
+</section>
+
+<section class="page" id="voice">
+<div class="pageinner">
+<h1>Voice Studio</h1>
+<p class="muted">Speak your message or listen to Petrux read a reply.</p>
+
+<div class="field">
+<textarea id="voiceInput" rows="4" placeholder="Type or dictate your message..."></textarea>
+</div>
+
+<div class="row">
+<button class="primary" onclick="askVoice()">Ask Petrux</button>
+<button class="secondary" onclick="startDictation()">🎙 Dictate</button>
+<button class="secondary" onclick="speakLast()">🔊 Read answer</button>
+</div>
+
+<div class="result" id="voiceResult">Your answer will appear here.</div>
+</div>
+</section>
+
+</main>
+</div>
+
+<div class="modal" id="proModal">
+<div class="pro-card">
+<button class="close-modal" onclick="closePro()">✕</button>
+<div class="pro-logo">💎</div>
+<div class="pro-title">PETRUX PRO</div>
+<p class="pro-description">Unlock a more powerful Petrux AI experience.</p>
+<div class="pro-price">₦1,200 <small>/ 7 days</small></div>
+
+<div class="field">
+<label for="proEmail">Your email address</label>
+<input class="pro-email" id="proEmail" type="email" placeholder="Enter your email address" autocomplete="email">
+</div>
+
+<ul class="pro-benefits">
+<li>✨ Higher AI conversation limits</li>
+<li>🌐 Extended research features</li>
+<li>🎨 Higher image-generation limits</li>
+<li>⚡ Priority response experience</li>
+<li>🎵 Extended Song Lab features</li>
+<li>💎 Exclusive Pro experience</li>
+</ul>
+
+<div id="paymentStatus" class="payment-status"></div>
+<button class="pro-subscribe" onclick="subscribePro()">Get Petrux Pro</button>
+</div>
+</div>
+
 <script>
 const $=id=>document.getElementById(id);
+
 let history=[],busy=false,lastAnswer='';
+
 let chats=JSON.parse(localStorage.getItem('petrux_chats')||'[]');
 let currentChat=Date.now().toString();
-function toggleSidebar(open){$('sidebar').classList.toggle('open',open);$('backdrop').classList.toggle('show',open)}
+
+function toggleSidebar(open){
+$('sidebar').classList.toggle('open',open);
+$('backdrop').classList.toggle('show',open);
+}
+
 $('backdrop').onclick=()=>toggleSidebar(false);
-function showPage(id){document.querySelectorAll('.page').forEach(page=>page.classList.toggle('active',page.id===id));toggleSidebar(false)}
-function saveChats(){localStorage.setItem('petrux_chats',JSON.stringify(chats.slice(-30)));renderChats()}
-function renderChats(){$('chatlist').innerHTML='';chats.slice().reverse().forEach(chat=>{const button=document.createElement('button');button.className='chatitem'+(chat.id===currentChat?' active':'');button.textContent=chat.title||'New chat';button.onclick=()=>loadChat(chat.id);$('chatlist').append(button)})}
-function newChat(){history=[];currentChat=Date.now().toString();$('messages').innerHTML='';$('welcome').style.display='flex';$('chatStatus').textContent='New conversation';renderChats();showPage('chat')}
-function loadChat(id){const chat=chats.find(item=>item.id===id);if(!chat)return;history=chat.messages||[];currentChat=id;$('messages').innerHTML='';$('welcome').style.display=history.length?'none':'flex';history.forEach(message=>addMessage(message.role,message.content,message.sources||[]));renderChats();showPage('chat')}
-function createSourcesBox(sources){
-if(!Array.isArray(sources)||!sources.length)return null;
-const unique=[],seen=new Set();
-sources.forEach(source=>{if(!source||!source.url||seen.has(source.url))return;seen.add(source.url);unique.push(source)});
-if(!unique.length)return null;
-const box=document.createElement('div');box.className='sources-box';
-const title=document.createElement('div');title.className='sources-title';title.textContent='Sources';box.append(title);
-unique.slice(0,8).forEach(source=>{const link=document.createElement('a');link.className='source-link';link.href=source.url;link.target='_blank';link.rel='noopener noreferrer';link.textContent=source.title||source.url;box.append(link)});
-return box;
+
+function showPage(id){
+document.querySelectorAll('.page').forEach(page=>page.classList.toggle('active',page.id===id));
+toggleSidebar(false);
 }
-function addMessage(role,text,sources=[]){
-$('welcome').style.display='none';
-const row=document.createElement('div');row.className='message '+role;
-const bubble=document.createElement('div');bubble.className='bubble';bubble.textContent=text;
-if(role==='assistant'){
-const avatar=document.createElement('div');avatar.className='avatar';avatar.textContent='P';
-const answerBox=document.createElement('div');answerBox.append(bubble);
-const sourcesBox=createSourcesBox(sources);if(sourcesBox)answerBox.append(sourcesBox);
-const copyButton=document.createElement('button');copyButton.className='copy-answer';copyButton.textContent='📋 Copy';
-copyButton.onclick=async()=>{try{await navigator.clipboard.writeText(bubble.textContent);copyButton.textContent='✓ Copied!';setTimeout(()=>copyButton.textContent='📋 Copy',1500)}catch(error){copyButton.textContent='Copy failed';setTimeout(()=>copyButton.textContent='📋 Copy',1500)}};
-answerBox.append(copyButton);row.append(avatar,answerBox);
-}else row.append(bubble);
-$('messages').append(row);$('chatarea').scrollTop=$('chatarea').scrollHeight;return bubble;
+
+function saveChats(){
+localStorage.setItem('petrux_chats',JSON.stringify(chats.slice(-30)));
+renderChats();
 }
-function addSourcesToBubble(bubble,sources){
-const answerBox=bubble.parentElement;const old=answerBox.querySelector('.sources-box');if(old)old.remove();
-const box=createSourcesBox(sources);if(box)answerBox.insertBefore(box,answerBox.querySelector('.copy-answer'));
+
+function renderChats(){
+$('chatlist').innerHTML='';
+chats.slice().reverse().forEach(chat=>{
+const button=document.createElement('button');
+button.className='chatitem'+(chat.id===currentChat?' active':'');
+button.textContent=chat.title||'New chat';
+button.onclick=()=>loadChat(chat.id);
+$('chatlist').append(button);
+});
 }
-async function sendMessage(){
-const input=$('question'),text=input.value.trim();if(!text||busy)return;
-input.value='';input.style.height='auto';history.push({role:'user',content:text});addMessage('user',text);
-const bubble=addMessage('assistant','Thinking...');busy=true;$('sendBtn').disabled=true;$('chatStatus').textContent='Petrux is thinking...';
+
+function newChat(){
+history=[];
+currentChat=Date.now().toString();
+$('messages').innerHTML='';
+$('welcome').style.display='flex';
+$('chatStatus').textContent='New conversation';
+renderChats();
+showPage('chat');
+}
+
+function loadChat(id){
+const chat=chats.find(item=>item.id===id);
+if(!chat)return;
+
+history=chat.messages||[];
+currentChat=id;
+$('messages').innerHTML='';
+$('welcome').style.display=history.length?'none':'flex';
+
+history.forEach(message=>addMessage(message.role,message.content,message.sources||[]));
+
+renderChats();
+showPage('chat');
+}
+
+/* Render Markdown safely, then add copy controls and syntax highlighting. */
+function renderMarkdown(target,rawText){
+
+const source=String(rawText??'');
+
+if(!window.marked||!window.DOMPurify){
+target.textContent=source;
+target.style.whiteSpace='pre-wrap';
+return;
+}
+
 try{
-const response=await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({messages:history,research:$('research').checked})});
-const data=await response.json();if(!response.ok)throw new Error(data.error||'Could not connect to Petrux AI.');
+
+const parsed=window.marked.parse(source,{gfm:true,breaks:false});
+
+target.innerHTML=window.DOMPurify.sanitize(parsed,{
+USE_PROFILES:{html:true},
+ADD_ATTR:['target','rel','class','aria-label']
+});
+
+target.classList.add('markdown-body');
+
+target.querySelectorAll('a').forEach(link=>{
+link.target='_blank';
+link.rel='noopener noreferrer';
+});
+
+target.querySelectorAll('pre').forEach(pre=>{
+
+const code=pre.querySelector('code');
+if(!code)return;
+
+const languageClass=[...code.classList].find(name=>name.startsWith('language-'));
+const language=languageClass?languageClass.replace('language-',''):'code';
+
+if(window.hljs){
+
+if(language!=='code'&&window.hljs.getLanguage(language)){
+code.innerHTML=window.hljs.highlight(code.textContent,{language,ignoreIllegals:true}).value;
+}else{
+code.innerHTML=window.hljs.highlightAuto(code.textContent).value;
+}
+
+}
+
+const shell=document.createElement('div');
+shell.className='code-shell';
+
+const top=document.createElement('div');
+top.className='code-top';
+
+const label=document.createElement('span');
+label.className='code-language';
+label.textContent=language==='code'?'Code':language;
+
+const copy=document.createElement('button');
+copy.type='button';
+copy.className='code-copy';
+copy.textContent='Copy code';
+copy.setAttribute('aria-label','Copy code block');
+
+copy.addEventListener('click',async()=>{
+
+const raw=code.textContent;
+
+try{
+await copyText(raw);
+copy.textContent='Copied!';
+}catch(error){
+copy.textContent='Copy failed';
+}
+
+setTimeout(()=>copy.textContent='Copy code',1400);
+
+});
+
+top.append(label,copy);
+
+pre.parentNode.insertBefore(shell,pre);
+shell.append(top,pre);
+
+});
+
+}catch(error){
+
+console.error('Markdown rendering error:',error);
+target.textContent=source;
+target.style.whiteSpace='pre-wrap';
+
+}
+
+}
+
+async function copyText(text){
+
+if(navigator.clipboard&&window.isSecureContext){
+return navigator.clipboard.writeText(text);
+}
+
+const area=document.createElement('textarea');
+area.value=text;
+area.style.position='fixed';
+area.style.opacity='0';
+
+document.body.append(area);
+area.select();
+
+const ok=document.execCommand('copy');
+area.remove();
+
+if(!ok)throw new Error('Copy failed');
+
+}
+
+function createSourcesBox(sources){
+
+if(!Array.isArray(sources)||!sources.length)return null;
+
+const unique=[],seen=new Set();
+
+sources.forEach(source=>{
+if(!source||!source.url||seen.has(source.url))return;
+seen.add(source.url);
+unique.push(source);
+});
+
+if(!unique.length)return null;
+
+const box=document.createElement('div');
+box.className='sources-box';
+
+const title=document.createElement('div');
+title.className='sources-title';
+title.textContent='Sources';
+
+box.append(title);
+
+unique.slice(0,8).forEach(source=>{
+
+const link=document.createElement('a');
+link.className='source-link';
+link.href=source.url;
+link.target='_blank';
+link.rel='noopener noreferrer';
+link.textContent=source.title||source.url;
+
+box.append(link);
+
+});
+
+return box;
+
+}
+
+function addMessage(role,text,sources=[]){
+
+$('welcome').style.display='none';
+
+const row=document.createElement('div');
+row.className='message '+role;
+
+const bubble=document.createElement('div');
+bubble.className='bubble';
+
+if(role==='assistant'){
+renderMarkdown(bubble,text);
+}else{
+bubble.textContent=text;
+bubble.style.whiteSpace='pre-wrap';
+}
+
+if(role==='assistant'){
+
+const avatar=document.createElement('div');
+avatar.className='avatar';
+avatar.textContent='P';
+
+const answerBox=document.createElement('div');
+answerBox.className='answer-content';
+answerBox.append(bubble);
+
+const sourcesBox=createSourcesBox(sources);
+if(sourcesBox)answerBox.append(sourcesBox);
+
+const copyButton=document.createElement('button');
+copyButton.className='copy-answer';
+copyButton.textContent='📋 Copy';
+
+copyButton.onclick=async()=>{
+
+try{
+await copyText(text);
+copyButton.textContent='✓ Copied!';
+setTimeout(()=>copyButton.textContent='📋 Copy',1500);
+}catch(error){
+copyButton.textContent='Copy failed';
+setTimeout(()=>copyButton.textContent='📋 Copy',1500);
+}
+
+};
+
+answerBox.append(copyButton);
+row.append(avatar,answerBox);
+
+}else{
+
+row.append(bubble);
+
+}
+
+$('messages').append(row);
+$('chatarea').scrollTop=$('chatarea').scrollHeight;
+
+return bubble;
+
+}
+
+function addSourcesToBubble(bubble,sources){
+
+const answerBox=bubble.parentElement;
+const old=answerBox.querySelector('.sources-box');
+
+if(old)old.remove();
+
+const box=createSourcesBox(sources);
+
+if(box)answerBox.insertBefore(box,answerBox.querySelector('.copy-answer'));
+
+}
+
+async function sendMessage(){
+
+const input=$('question');
+const text=input.value.trim();
+
+if(!text||busy)return;
+
+input.value='';
+input.style.height='auto';
+
+history.push({role:'user',content:text});
+
+addMessage('user',text);
+
+const bubble=addMessage('assistant','Thinking...');
+
+busy=true;
+$('sendBtn').disabled=true;
+$('chatStatus').textContent='Petrux is thinking...';
+
+try{
+
+const response=await fetch('/api/chat',{
+method:'POST',
+headers:{'Content-Type':'application/json'},
+body:JSON.stringify({
+messages:history,
+research:$('research').checked
+})
+});
+
+const data=await response.json();
+
+if(!response.ok)throw new Error(data.error||'Could not connect to Petrux AI.');
+
 const answer=data.answer||'Sorry, no answer was returned.';
+
 const sources=Array.isArray(data.sources)?data.sources:[];
-bubble.textContent=answer;addSourcesToBubble(bubble,sources);
-history.push({role:'assistant',content:answer,sources:sources});lastAnswer=answer;$('chatStatus').textContent='Ready';
-chats=chats.filter(chat=>chat.id!==currentChat);chats.push({id:currentChat,title:history.find(message=>message.role==='user')?.content.slice(0,36)||'New chat',messages:[...history]});saveChats();
-}catch(error){console.error(error);bubble.textContent='Sorry, there was a problem: '+error.message;$('chatStatus').textContent='Connection error'}
-finally{busy=false;$('sendBtn').disabled=false;input.focus()}
+
+renderMarkdown(bubble,answer);
+addSourcesToBubble(bubble,sources);
+
+history.push({
+role:'assistant',
+content:answer,
+sources:sources
+});
+
+lastAnswer=answer;
+$('chatStatus').textContent='Ready';
+
+chats=chats.filter(chat=>chat.id!==currentChat);
+
+chats.push({
+id:currentChat,
+title:history.find(message=>message.role==='user')?.content.slice(0,36)||'New chat',
+messages:[...history]
+});
+
+saveChats();
+
+}catch(error){
+
+console.error(error);
+
+bubble.textContent='Sorry, there was a problem: '+error.message;
+
+$('chatStatus').textContent='Connection error';
+
+}finally{
+
+busy=false;
+$('sendBtn').disabled=false;
+input.focus();
+
 }
-async function writeSong(){const idea=$('songIdea').value.trim();if(!idea){alert('Please enter a song idea.');return}const result=$('songResult'),button=$('songBtn');result.style.display='block';result.textContent='Petrux is writing your song...';button.disabled=true;try{const response=await fetch('/api/song',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({idea,genre:$('genre').value,mood:$('mood').value})});const data=await response.json();if(!response.ok)throw new Error(data.error||'Song generation failed.');result.textContent=data.lyrics}catch(error){result.textContent='Error: '+error.message}finally{button.disabled=false}}
+
+}
+
+async function writeSong(){
+
+const idea=$('songIdea').value.trim();
+
+if(!idea){
+alert('Please enter a song idea.');
+return;
+}
+
+const result=$('songResult');
+const button=$('songBtn');
+
+result.style.display='block';
+result.textContent='Petrux is writing your song...';
+button.disabled=true;
+
+try{
+
+const response=await fetch('/api/song',{
+method:'POST',
+headers:{'Content-Type':'application/json'},
+body:JSON.stringify({
+idea,
+genre:$('genre').value,
+mood:$('mood').value
+})
+});
+
+const data=await response.json();
+
+if(!response.ok)throw new Error(data.error||'Song generation failed.');
+
+result.textContent=data.lyrics;
+
+}catch(error){
+
+result.textContent='Error: '+error.message;
+
+}finally{
+
+button.disabled=false;
+
+}
+
+}
+
 function updateImageLimit(data){
+
 if(!data||typeof data!=='object')return;
+
 const info=$('imageLimitInfo');
+
 if(Number.isFinite(data.remaining)){
+
 info.textContent='You have '+data.remaining+' free image generation'+(data.remaining===1?'':'s')+' remaining today.';
+
 }else if(Number.isFinite(data.imagesRemaining)){
+
 info.textContent='You have '+data.imagesRemaining+' free image generation'+(data.imagesRemaining===1?'':'s')+' remaining today.';
+
 }else if(data.isPro||data.pro){
+
 info.textContent='💎 Petrux Pro image generation is active.';
+
 }
+
 }
+
 async function createImage(){
+
 const prompt=$('imagePrompt').value.trim();
-if(!prompt){alert('Please describe the image you want.');return}
+
+if(!prompt){
+alert('Please describe the image you want.');
+return;
+}
+
 const result=$('imageResult');
 const button=$('imageBtn');
 const token=localStorage.getItem('petrux_pro_token');
+
 result.style.display='block';
 result.innerHTML='';
+
 const loading=document.createElement('p');
 loading.textContent='🎨 Petrux AI is creating your image. This may take a little while...';
+
 result.append(loading);
+
 button.disabled=true;
 button.textContent='Generating...';
+
 try{
+
 const headers={'Content-Type':'application/json'};
+
 if(token)headers.Authorization='Bearer '+token;
+
 const response=await fetch('/api/image',{
 method:'POST',
 headers,
 body:JSON.stringify({prompt})
 });
+
 const data=await response.json();
+
 updateImageLimit(data);
+
 if(!response.ok){
+
 if(response.status===429){
+
 result.textContent='🎨 You have used your 3 free images for today. Upgrade to Petrux Pro for higher image-generation limits.';
+
 openPro();
 return;
+
 }
+
 throw new Error(data.error||'Image generation failed.');
+
 }
+
 const imageUrl=data.image;
-if(!imageUrl||typeof imageUrl!=='string')throw new Error('The image service did not return an image. Please try again.');
+
+if(!imageUrl||typeof imageUrl!=='string'){
+throw new Error('The image service did not return an image. Please try again.');
+}
+
 result.innerHTML='';
+
 const heading=document.createElement('p');
 heading.textContent='✨ Your image is ready!';
+
 result.append(heading);
+
 const image=document.createElement('img');
+
 image.className='generated-image';
 image.alt=prompt;
 image.src=imageUrl;
-image.onerror=()=>{image.remove();const error=document.createElement('p');error.textContent='The generated image could not be displayed. Please try again.';result.append(error)};
+
+image.onerror=()=>{
+
+image.remove();
+
+const error=document.createElement('p');
+error.textContent='The generated image could not be displayed. Please try again.';
+
+result.append(error);
+
+};
+
 result.append(image);
+
 const actions=document.createElement('div');
 actions.className='image-actions';
+
 const download=document.createElement('a');
+
 download.href=imageUrl;
 download.download='petrux-ai-image.jpg';
 download.textContent='⬇ Download image';
+
 actions.append(download);
 result.append(actions);
+
 }catch(error){
+
 console.error('Image generation error:',error);
+
 result.textContent='🎨 '+error.message;
+
 if(responseIsProError(error.message))openPro();
+
 }finally{
+
 button.disabled=false;
 button.textContent='Generate image';
+
 }
+
 }
+
 function responseIsProError(message){
+
 return /pro required|subscription required|unauthorized|access denied/i.test(message);
+
 }
-async function askVoice(){const text=$('voiceInput').value.trim();if(!text){alert('Please enter a message.');return}const result=$('voiceResult');result.textContent='Petrux is thinking...';try{const response=await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:text})});const data=await response.json();if(!response.ok)throw new Error(data.error||'Could not get a response.');lastAnswer=data.answer;result.textContent=lastAnswer}catch(error){result.textContent='Error: '+error.message}}
-function startDictation(){const Recognition=window.SpeechRecognition||window.webkitSpeechRecognition;if(!Recognition){alert('Voice dictation is not supported by this browser.');return}const recognition=new Recognition();recognition.lang='en-US';recognition.onresult=event=>{$('voiceInput').value=event.results[0][0].transcript};recognition.start()}
-function speakLast(){if(!lastAnswer){alert('There is no answer to read yet.');return}speechSynthesis.cancel();const speech=new SpeechSynthesisUtterance(lastAnswer);speech.rate=1;speechSynthesis.speak(speech)}
-function openPro(){$('proModal').classList.add('show')}function closePro(){$('proModal').classList.remove('show')}
-async function subscribePro(){const email=$('proEmail').value.trim(),button=document.querySelector('.pro-subscribe'),status=$('paymentStatus');if(!email||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){status.textContent='Please enter a valid email address.';status.style.color='#ff7777';return}button.disabled=true;button.textContent='Connecting to Paystack...';status.textContent='Preparing your secure payment...';status.style.color='#aaa';try{const response=await fetch('/api/paystack/initialize',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email})});const data=await response.json();if(!response.ok)throw new Error(data.error||'Payment could not be started.');if(!data.authorization_url)throw new Error('Paystack did not return a checkout link.');window.location.href=data.authorization_url}catch(error){status.textContent=error.message;status.style.color='#ff7777';button.disabled=false;button.textContent='Get Petrux Pro'}}
-async function verifyReturnedPayment(){
-const params=new URLSearchParams(window.location.search),reference=params.get('reference');
-if(!reference)return;
-const status=$('paymentStatus');
+
+async function askVoice(){
+
+const text=$('voiceInput').value.trim();
+
+if(!text){
+alert('Please enter a message.');
+return;
+}
+
+const result=$('voiceResult');
+
+result.textContent='Petrux is thinking...';
+
+try{
+
+const response=await fetch('/api/chat',{
+method:'POST',
+headers:{'Content-Type':'application/json'},
+body:JSON.stringify({message:text})
+});
+
+const data=await response.json();
+
+if(!response.ok)throw new Error(data.error||'Could not get a response.');
+
+lastAnswer=data.answer;
+result.textContent=lastAnswer;
+
+}catch(error){
+
+result.textContent='Error: '+error.message;
+
+}
+
+}
+
+function startDictation(){
+
+const Recognition=window.SpeechRecognition||window.webkitSpeechRecognition;
+
+if(!Recognition){
+alert('Voice dictation is not supported by this browser.');
+return;
+}
+
+const recognition=new Recognition();
+
+recognition.lang='en-US';
+
+recognition.onresult=event=>{
+$('voiceInput').value=event.results[0][0].transcript;
+};
+
+recognition.start();
+
+}
+
+function speakLast(){
+
+if(!lastAnswer){
+alert('There is no answer to read yet.');
+return;
+}
+
+speechSynthesis.cancel();
+
+const speech=new SpeechSynthesisUtterance(lastAnswer);
+
+speech.rate=1;
+
+speechSynthesis.speak(speech);
+
+}
+
+function openPro(){
 $('proModal').classList.add('show');
+}
+
+function closePro(){
+$('proModal').classList.remove('show');
+}
+
+async function subscribePro(){
+
+const email=$('proEmail').value.trim();
+const button=document.querySelector('.pro-subscribe');
+const status=$('paymentStatus');
+
+if(!email||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+
+status.textContent='Please enter a valid email address.';
+status.style.color='#ff7777';
+
+return;
+
+}
+
+button.disabled=true;
+button.textContent='Connecting to Paystack...';
+
+status.textContent='Preparing your secure payment...';
+status.style.color='#aaa';
+
+try{
+
+const response=await fetch('/api/paystack/initialize',{
+method:'POST',
+headers:{'Content-Type':'application/json'},
+body:JSON.stringify({email})
+});
+
+const data=await response.json();
+
+if(!response.ok)throw new Error(data.error||'Payment could not be started.');
+
+if(!data.authorization_url)throw new Error('Paystack did not return a checkout link.');
+
+window.location.href=data.authorization_url;
+
+}catch(error){
+
+status.textContent=error.message;
+status.style.color='#ff7777';
+
+button.disabled=false;
+button.textContent='Get Petrux Pro';
+
+}
+
+}
+
+async function verifyReturnedPayment(){
+
+const params=new URLSearchParams(window.location.search);
+const reference=params.get('reference');
+
+if(!reference)return;
+
+const status=$('paymentStatus');
+
+$('proModal').classList.add('show');
+
 status.textContent='Verifying your payment...';
 status.style.color='#aaa';
+
 try{
+
 const response=await fetch('/api/paystack/verify',{
 method:'POST',
 headers:{'Content-Type':'application/json'},
 body:JSON.stringify({reference})
 });
+
 const data=await response.json();
-if(!response.ok||!data.verified)throw new Error(data.error||'Payment could not be verified.');
+
+if(!response.ok||!data.verified){
+throw new Error(data.error||'Payment could not be verified.');
+}
+
 const proToken=data.token||data.proToken||data.pro_token;
+
 if(proToken)localStorage.setItem('petrux_pro_token',proToken);
+
 status.textContent='Payment successful! Your Petrux Pro payment has been verified.';
 status.style.color='#10a37f';
+
 }catch(error){
+
 status.textContent=error.message;
 status.style.color='#ff7777';
+
 }finally{
+
 window.history.replaceState({},document.title,window.location.pathname);
+
 }
+
 }
-$('question').addEventListener('input',function(){this.style.height='auto';this.style.height=Math.min(this.scrollHeight,180)+'px'});
-$('question').addEventListener('keydown',function(event){if(event.key==='Enter'&&!event.shiftKey){event.preventDefault();sendMessage()}});
-renderChats();checkStatus();verifyReturnedPayment();setInterval(checkStatus,30000);
-async function checkStatus(){try{const response=await fetch('/api/status');const data=await response.json();if(data.online){$('dot').classList.add('on');$('statusText').textContent='Online'}}catch(error){$('dot').classList.remove('on');$('statusText').textContent='Offline'}}
+
+$('question').addEventListener('input',function(){
+
+this.style.height='auto';
+this.style.height=Math.min(this.scrollHeight,180)+'px';
+
+});
+
+$('question').addEventListener('keydown',function(event){
+
+if(event.key==='Enter'&&!event.shiftKey){
+
+event.preventDefault();
+sendMessage();
+
+}
+
+});
+
+renderChats();
+checkStatus();
+verifyReturnedPayment();
+
+setInterval(checkStatus,30000);
+
+async function checkStatus(){
+
+try{
+
+const response=await fetch('/api/status');
+const data=await response.json();
+
+if(data.online){
+
+$('dot').classList.add('on');
+$('statusText').textContent='Online';
+
+}else{
+
+$('dot').classList.remove('on');
+$('statusText').textContent='Offline';
+
+}
+
+}catch(error){
+
+$('dot').classList.remove('on');
+$('statusText').textContent='Offline';
+
+}
+
+}
+
 </script>
 </body>
 </html>
