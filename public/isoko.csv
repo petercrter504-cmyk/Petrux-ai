@@ -1,15 +1,2446 @@
 Language,Question,Answer
-Isoko,Migwo,Migwo - How are you? I dey fine
-Isoko,Good morning,Migwo - Good morning, how you dey?
-Isoko,Thank you,Uese - Thank you well well
-Isoko,God,Oghene - God
-Isoko,Food,Emu - Food
-Isoko,What is your name,Oko re? - What is your name?
-Isoko,Where are you from,Obo re? - Where are you from?
-Isoko,I love you,Me yove re - I love you
-Isoko,How are you,Migwo - How are you?
-Isoko,Good afternoon,Migwo - Good afternoon
-Isoko,Good evening,Migwo - Good evening
-Isoko,Welcome,Koyo - Welcome
-Isoko,Yes,Ee - Yes
-Isoko,No,Ohoo - No
+Isoko,Migwo,Brendo
+Isoko,What is your name for Isoko?,Oni ẹre?
+Isoko,Migwo my brother,Brendo my brother how body?
+Isoko,My name is for Isoko?,Oni mẹ ẹre
+Isoko,Brendo,Brendo I dey fine
+Isoko,Where are you from for Isoko?,Kọ ẹre you vre?
+Isoko,How are you for Isoko?,Migwo
+Isoko,I am from Isoko for Isoko?,Me vre Isoko
+Isoko,Thank you for Isoko?,Ufuoma
+Isoko,I am from Oleh for Isoko?,Me vre Oleh
+Isoko,I love you for Isoko?,Me guọ you
+Isoko,I am from Ozoro for Isoko?,Me vre Ozoro
+Isoko,Good morning for Isoko?,Migwo
+Isoko,I am from Ughelli for Isoko?,Me vre Ughelli
+Isoko,Good afternoon for Isoko?,Migwo
+Isoko,I am from Aviara for Isoko?,Me vre Aviara
+Isoko,Good evening for Isoko?,Migwo
+Isoko,I am from Uzere for Isoko?,Me vre Uzere
+Isoko,Good night for Isoko?,Re do re
+Isoko,I am from Emede for Isoko?,Me vre Emede
+Isoko,Welcome for Isoko?,Migwo re
+Isoko,I am from Owhe for Isoko?,Me vre Owhe
+Isoko,How is your family for Isoko?,Ivie ru kẹ?
+Isoko,I am from Okpe for Isoko?,Me vre Okpe
+Isoko,Where are you going for Isoko?,Kọ bọ rẹ ẹre?
+Isoko,I am from Irri for Isoko?,Me vre Irri
+Isoko,Where are you from for Isoko?,Kọ bọ rẹ ẹre nẹ?
+Isoko,I am from Iyede for Isoko?,Me vre Iyede
+Isoko,What is your name for Isoko?,Kọ odẹ yọ rẹ ẹre?
+Isoko,I am from Olomoro for Isoko?,Me vre Olomoro
+Isoko,My name is for Isoko?,Odẹ mẹ ẹre
+Isoko,I am from Emevor for Isoko?,Me vre Emevor
+Isoko,How much for Isoko?,E vbe ẹre?
+Isoko,I am from Ellu for Isoko?,Me vre Ellu
+Isoko,Come here for Isoko?,Vre re
+Isoko,I am from Aradhe for Isoko?,Me vre Aradhe
+Isoko,Go there for Isoko?,Yẹ re
+Isoko,I am from Ovrode for Isoko?,Me vre Ovrode
+Isoko,Sit down for Isoko?,Dẹ re
+Isoko,I am from Ofagbe for Isoko?,Me vre Ofagbe
+Isoko,Stand up for Isoko?,Vbe rẹ
+Isoko,I am from Igbide for Isoko?,Me vre Igbide
+Isoko,Eat for Isoko?,Re
+Isoko,I am from Enhwe for Isoko?,Me vre Enhwe
+Isoko,Drink for Isoko?,Vwẹ
+Isoko,I am from Umeh for Isoko?,Me vre Umeh
+Isoko,Sleep for Isoko?,Re do
+Isoko,I am from Okpolo for Isoko?,Me vre Okpolo
+Isoko,Wake up for Isoko?,Vbe
+Isoko,How old are you for Isoko?,E vbe ẹre you?
+Isoko,Run for Isoko?,Dha
+Isoko,I am 10 years for Isoko?,Me vbe 10
+Isoko,Walk for Isoko?,Kẹ
+Isoko,I am 15 years for Isoko?,Me vbe 15
+Isoko,Talk for Isoko?,Ta
+Isoko,I am 20 years for Isoko?,Me vbe 20
+Isoko,Listen for Isoko?,Yẹ
+Isoko,I am 25 years for Isoko?,Me vbe 25
+Isoko,Look for Isoko?,Rie
+Isoko,I am 30 years for Isoko?,Me vbe 30
+Isoko,See for Isoko?,Rie
+Isoko,Where is your house for Isoko?,Kọ uwẹ you re?
+Isoko,Cry for Isoko?,Vie
+Isoko,My house is here for Isoko?,Uwẹ mẹ re ẹre
+Isoko,Laugh for Isoko?,Ghe
+Isoko,Where is your village for Isoko?,Kọ ẹvẹ you re?
+Isoko,Smile for Isoko?,Ghe
+Isoko,My village is Oleh for Isoko?,Ẹvẹ mẹ ẹre Oleh
+Isoko,Pray for Isoko?,Vwẹ ẹrẹ
+Isoko,Where is your mother for Isoko?,Kọ ọni you re?
+Isoko,God for Isoko?,Oghene
+Isoko,My mother is at home for Isoko?,Ọni mẹ re uwẹ
+Isoko,God bless you for Isoko?,Oghene vbe guọ you
+Isoko,Where is your father for Isoko?,Kọ ọsẹ you re?
+Isoko,Thank God for Isoko?,Ufuoma Oghene
+Isoko,My father is at work for Isoko?,Ọsẹ mẹ re irọ
+Isoko,My father for Isoko?,Ọsẹ mẹ
+Isoko,Where is your brother for Isoko?,Kọ ọmọ ọsẹ you re?
+Isoko,My mother for Isoko?,Ọni mẹ
+Isoko,My brother is at school for Isoko?,Ọmọ ọsẹ mẹ re uwẹ ẹwẹ
+Isoko,My brother for Isoko?,Ọmọ ọsẹ mẹ
+Isoko,Where is your sister for Isoko?,Kọ ọmọ ọni you re?
+Isoko,My sister for Isoko?,Ọmọ ọni mẹ
+Isoko,My sister is at market for Isoko?,Ọmọ ọni mẹ re eki
+Isoko,My child for Isoko?,Ọmọ mẹ
+Isoko,Where is your friend for Isoko?,Kọ ọgba you re?
+Isoko,My friend for Isoko?,Ọgba mẹ
+Isoko,My friend is here for Isoko?,Ọgba mẹ re ẹre
+Isoko,My house for Isoko?,Uwẹ mẹ
+Isoko,Where is your phone for Isoko?,Kọ foni you re?
+Isoko,My money for Isoko?,Eghọ mẹ
+Isoko,My phone is here for Isoko?,Foni mẹ re ẹre
+Isoko,My food for Isoko?,Emu mẹ
+Isoko,Where is your money for Isoko?,Kọ eghọ you re?
+Isoko,My water for Isoko?,Ame mẹ
+Isoko,My money is inside for Isoko?,Eghọ mẹ re ẹre
+Isoko,Water for Isoko?,Ame
+Isoko,Where is your bag for Isoko?,Kọ agba you re?
+Isoko,Food for Isoko?,Emu
+Isoko,My bag is here for Isoko?,Agba mẹ re ẹre
+Isoko,Rice for Isoko?,Emu
+Isoko,Where is your key for Isoko?,Kọ urẹ you re?
+Isoko,Banga soup for Isoko?,Emu banga
+Isoko,My key is here for Isoko?,Urẹ mẹ re ẹre
+Isoko,Starch for Isoko?,Usi
+Isoko,Where is your cloth for Isoko?,Kọ iwu you re?
+Isoko,Pepper soup for Isoko?,Emu ọbẹ
+Isoko,My cloth is here for Isoko?,Iwu mẹ re ẹre
+Isoko,Meat for Isoko?,Eran
+Isoko,Where is your shoe for Isoko?,Kọ sapa you re?
+Isoko,Fish for Isoko?,Eja
+Isoko,My shoe is here for Isoko?,Sapa mẹ re ẹre
+Isoko,Chicken for Isoko?,Ọkọkọ
+Isoko,Where is your car for Isoko?,Kọ mọto you re?
+Isoko,Egg for Isoko?,Ẹzi
+Isoko,My car is outside for Isoko?,Mọto mẹ re ẹre
+Isoko,Bread for Isoko?,Bredi
+Isoko,Where is your school for Isoko?,Kọ uwẹ ẹwẹ you re?
+Isoko,Yam for Isoko?,Udu
+Isoko,My school is far for Isoko?,Uwẹ ẹwẹ mẹ re ẹre
+Isoko,Cassava for Isoko?,Ebi
+Isoko,Where is your church for Isoko?,Kọ uwẹ Oghene you re?
+Isoko,Plantain for Isoko?,Ogẹdẹ
+Isoko,My church is near for Isoko?,Uwẹ Oghene mẹ re ẹre
+Isoko,House for Isoko?,Uwẹ
+Isoko,I want rest for Isoko?,Me guọ re do
+Isoko,Door for Isoko?,Urẹ
+Isoko,I want sleep for Isoko?,Me guọ re do
+Isoko,Window for Isoko?,Urẹ ame
+Isoko,I want go for Isoko?,Me guọ yẹ
+Isoko,Bed for Isoko?,Idẹ
+Isoko,I want come for Isoko?,Me guọ vre
+Isoko,Chair for Isoko?,Agba
+Isoko,I want stay for Isoko?,Me guọ dẹ re
+Isoko,Table for Isoko?,Tebu
+Isoko,I want talk for Isoko?,Me guọ ta
+Isoko,Cloth for Isoko?,Iwu
+Isoko,I want gist for Isoko?,Me guọ ta
+Isoko,Shoe for Isoko?,Sapa
+Isoko,I want play for Isoko?,Me guọ ghe
+Isoko,Phone for Isoko?,Foni
+Isoko,I want dance for Isoko?,Me guọ ghe
+Isoko,Car for Isoko?,Mọto
+Isoko,I want sing for Isoko?,Me guọ kẹ
+Isoko,Road for Isoko?,Edẹ
+Isoko,I want pray for Isoko?,Me guọ vwẹ ẹrẹ
+Isoko,Church for Isoko?,Uwẹ Oghene
+Isoko,I want work for Isoko?,Me guọ irọ
+Isoko,School for Isoko?,Uwẹ ẹwẹ
+Isoko,I want learn for Isoko?,Me guọ yẹ
+Isoko,Work for Isoko?,Irọ
+Isoko,I want teach for Isoko?,Me guọ fẹ
+Isoko,Farm for Isoko?,Ugbẹ
+Isoko,I want buy for Isoko?,Me guọ dẹ
+Isoko,River for Isoko?,Urhie
+Isoko,I want sell for Isoko?,Me guọ vbe
+Isoko,Sun for Isoko?,Ọrẹ
+Isoko,I want eat for Isoko?,Me guọ re emu
+Isoko,Moon for Isoko?,Ọvẹ
+Isoko,I want drink for Isoko?,Me guọ vwẹ ame
+Isoko,Star for Isoko?,Isi
+Isoko,I want bath for Isoko?,Me guọ vwẹ ame
+Isoko,Sky for Isoko?,Eru
+Isoko,I want dress for Isoko?,Me guọ vbe iwu
+Isoko,Rain for Isoko?,Ovi
+Isoko,I want travel for Isoko?,Me guọ kẹ
+Isoko,Fire for Isoko?,Erẹ
+Isoko,I want marry for Isoko?,Me guọ vbe
+Isoko,Wind for Isoko?,Ofẹ
+Isoko,I want baby for Isoko?,Me guọ ọmọ
+Isoko,Day for Isoko?,Ọdẹ
+Isoko,I want house for Isoko?,Me guọ uwẹ
+Isoko,Night for Isoko?,Asa
+Isoko,I want car for Isoko?,Me guọ mọto
+Isoko,Morning for Isoko?,Owhere
+Isoko,I want phone for Isoko?,Me guọ foni
+Isoko,Evening for Isoko?,Ọvẹ
+Isoko,I want cloth for Isoko?,Me guọ iwu
+Isoko,Today for Isoko?,Ẹnẹ
+Isoko,I want shoe for Isoko?,Me guọ sapa
+Isoko,Tomorrow for Isoko?,Ọkọ
+Isoko,I want bag for Isoko?,Me guọ agba
+Isoko,Yesterday for Isoko?,Ọdẹ ọsọ
+Isoko,I want school for Isoko?,Me guọ uwẹ ẹwẹ
+Isoko,One for Isoko?,Ovo
+Isoko,I want job for Isoko?,Me guọ irọ
+Isoko,Two for Isoko?,Ivie
+Isoko,I want business for Isoko?,Me guọ irọ
+Isoko,Three for Isoko?,Erha
+Isoko,I want God for Isoko?,Me guọ Oghene
+Isoko,Four for Isoko?,Ene
+Isoko,What do you need for Isoko?,Kọ wo guọ?
+Isoko,Five for Isoko?,Isẹn
+Isoko,I need food for Isoko?,Me guọ emu
+Isoko,Six for Isoko?,Esan
+Isoko,I need water for Isoko?,Me guọ ame
+Isoko,Seven for Isoko?,Esa
+Isoko,I need money for Isoko?,Me guọ eghọ
+Isoko,Eight for Isoko?,Ere
+Isoko,I need help for Isoko?,Me guọ fẹ mẹ
+Isoko,Nine for Isoko?,Isiẹ
+Isoko,I need time for Isoko?,Me guọ ẹre
+Isoko,Ten for Isoko?,Ihie
+Isoko,I need rest for Isoko?,Me guọ re do
+Isoko,Yes for Isoko?,Ehen
+Isoko,I need sleep for Isoko?,Me guọ re do
+Isoko,No for Isoko?,Ejo
+Isoko,I need love for Isoko?,Me guọ guọ
+Isoko,Please for Isoko?,Biko
+Isoko,I need peace for Isoko?,Me guọ ọ vbe
+Isoko,Sorry for Isoko?,Nwẹ
+Isoko,I need God for Isoko?,Me guọ Oghene
+Isoko,Forgive me for Isoko?,Vwẹ mẹ ẹrẹ
+Isoko,What do you like for Isoko?,Kọ wo guọ?
+Isoko,I am fine for Isoko?,Me re vbe
+Isoko,I like food for Isoko?,Me guọ emu
+Isoko,I am hungry for Isoko?,Ohọ guọ mẹ
+Isoko,I like rice for Isoko?,Me guọ emu
+Isoko,I am thirsty for Isoko?,Urhie guọ mẹ
+Isoko,I like banga for Isoko?,Me guọ banga
+Isoko,I am tired for Isoko?,Me muẹ
+Isoko,I like starch for Isoko?,Me guọ starch
+Isoko,I am sick for Isoko?,Me mọ ẹmẹ
+Isoko,I like yam for Isoko?,Me guọ udi
+Isoko,I am happy for Isoko?,Evu mẹ gha
+Isoko,I like plantain for Isoko?,Me guọ ogede
+Isoko,I am sad for Isoko?,Evu mẹ vwẹ
+Isoko,I like fish for Isoko?,Me guọ inji
+Isoko,Help me for Isoko?,Fẹ mẹ
+Isoko,I like meat for Isoko?,Me guọ inji
+Isoko,Come for Isoko?,Vre
+Isoko,I like chicken for Isoko?,Me guọ okoko
+Isoko,Go for Isoko?,Yẹ
+Isoko,I like egg for Isoko?,Me guọ ezi
+Isoko,Wait for Isoko?,Kẹ
+Isoko,I like bread for Isoko?,Me guọ bredi
+Isoko,Stop for Isoko?,Mu
+Isoko,I like music for Isoko?,Me guọ kẹ
+Isoko,I like dance for Isoko?,Me guọ ghe
+Isoko,Quick for Isoko?,Kpakam
+Isoko,I like football for Isoko?,Me guọ ghe
+Isoko,Slow for Isoko?,Vbe vbe
+Isoko,I like movie for Isoko?,Me guọ riẹ
+Isoko,Big for Isoko?,Ọvwẹ
+Isoko,I like gist for Isoko?,Me guọ ta
+Isoko,Small for Isoko?,Ọmọ
+Isoko,I like Isoko for Isoko?,Me guọ Isoko
+Isoko,Good for Isoko?,Ọ vbe
+Isoko,I like Delta for Isoko?,Me guọ Delta
+Isoko,Bad for Isoko?,Ọ yẹ
+Isoko,I like Warri for Isoko?,Me guọ Warri
+Isoko,Beautiful for Isoko?,Ọ mọ
+Isoko,I like Lagos for Isoko?,Me guọ Lagos
+Isoko,Strong for Isoko?,Ọ vbe
+Isoko,I like Nigeria for Isoko?,Me guọ Nigeria
+Isoko,Weak for Isoko?,Ọ muẹ
+Isoko,I like you for Isoko?,Me guọ you
+Isoko,Hot for Isoko?,Ọ vwẹ
+Isoko,Cold for Isoko?,Ọ kẹ
+Isoko,I miss you for Isoko?,Me guọ you
+Isoko,New for Isoko?,Ọkọ
+Isoko,I need you for Isoko?,Me guọ you
+Isoko,Old for Isoko?,Ọdẹ
+Isoko,I want you for Isoko?,Me guọ you
+Isoko,Man for Isoko?,Ọmọhare
+Isoko,I like mama for Isoko?,Me guọ ọni
+Isoko,Woman for Isoko?,Aye
+Isoko,I like papa for Isoko?,Me guọ ọsẹ
+Isoko,Boy for Isoko?,Ọmọhare ọmọ
+Isoko,I like pikin for Isoko?,Me guọ ọmọ
+Isoko,Girl for Isoko?,Aye ọmọ
+Isoko,I like friend for Isoko?,Me guọ ọgba
+Isoko,Baby for Isoko?,Ọmọ ọmọ
+Isoko,What is food for Isoko?,Kọ ẹre emu?
+Isoko,King for Isoko?,Ovye
+Isoko,Food is life for Isoko?,Emu ẹre re
+Isoko,Chief for Isoko?,Ovye
+Isoko,Rice is food for Isoko?,Emu ẹre emu
+Isoko,Elder for Isoko?,Ọdẹ
+Isoko,Banga is soup for Isoko?,Banga ẹre emu
+Isoko,Warri for Isoko?,Warri
+Isoko,Starch is food for Isoko?,Starch ẹre emu
+Isoko,Delta for Isoko?,Delta
+Isoko,Yam is food for Isoko?,Udi ẹre emu
+Isoko,Oleh for Isoko?,Oleh
+Isoko,Plantain is food for Isoko?,Ogede ẹre emu
+Isoko,Ozoro for Isoko?,Ozoro
+Isoko,Fish is food for Isoko?,Inji ẹre emu
+Isoko,Ughelli for Isoko?,Ughelli
+Isoko,Meat is food for Isoko?,Inji ẹre emu
+Isoko,Sapele for Isoko?,Sapele
+Isoko,Chicken is food for Isoko?,Okoko ẹre emu
+Isoko,Asaba for Isoko?,Asaba
+Isoko,Egg is food for Isoko?,Ezi ẹre emu
+Isoko,Lagos for Isoko?,Lagos
+Isoko,Bread is food for Isoko?,Bredi ẹre emu
+Isoko,Abuja for Isoko?,Abuja
+Isoko,Water is life for Isoko?,Ame ẹre re
+Isoko,I am Isoko for Isoko?,Me ẹre Isoko
+Isoko,Drink water for Isoko?,Vwẹ ame
+Isoko,Isoko no dey carry last,Isoko no dey carry last
+Isoko,Eat food for Isoko?,Re emu
+Urhobo,Migwo,Brendo
+Isoko,Cook food for Isoko?,Vbe emu
+Urhobo,Good morning for Urhobo?,Migwo
+Isoko,Buy food for Isoko?,Dẹ emu
+Urhobo,Thank you for Urhobo?,Ufuoma
+Isoko,Sell food for Isoko?,Vbe emu
+Urhobo,How are you for Urhobo?,Migwo
+Isoko,Share food for Isoko?,Vbe emu
+Urhobo,My name for Urhobo?,Odẹ mẹ
+Isoko,Give food for Isoko?,Vbe emu
+Urhobo,God for Urhobo?,Oghene
+Isoko,Taste food for Isoko?,Yẹ emu
+Urhobo,Water for Urhobo?,Ame
+Isoko,Smell food for Isoko?,Yẹ emu
+Urhobo,Food for Urhobo?,Emu
+Isoko,Food sweet for Isoko?,Emu mọ
+Urhobo,House for Urhobo?,Uwẹ
+Isoko,Food hot for Isoko?,Emu vwẹ
+Urhobo,Money for Urhobo?,Eghọ
+Isoko,Food cold for Isoko?,Emu kẹ
+Urhobo,Market for Urhobo?,Eki
+Isoko,Food ready for Isoko?,Emu re vbe
+Urhobo,Come for Urhobo?,Vre
+Isoko,Food done for Isoko?,Emu re vbe
+Urhobo,Go for Urhobo?,Yẹ
+Isoko,Come and eat for Isoko?,Vre re emu
+Urhobo,Eat for Urhobo?,Re
+Isoko,Have you eaten for Isoko?,Wo re emu?
+Urhobo,Drink for Urhobo?,Vwẹ
+Isoko,I have eaten for Isoko?,Me re emu
+Urhobo,Sleep for Urhobo?,Re do
+Isoko,I have not eaten for Isoko?,Me re emu ejo
+Urhobo,I love you for Urhobo?,Me guọ you
+Urhobo,My brother for Urhobo?,Ọmọ ọsẹ mẹ
+Urhobo,My sister for Urhobo?,Ọmọ ọni mẹ
+Isoko,I am full for Isoko?,Me re vbe
+Urhobo,My father for Urhobo?,Ọsẹ mẹ
+Isoko,Give me food for Isoko?,Vbe mẹ emu
+Urhobo,My mother for Urhobo?,Ọni mẹ
+Isoko,Give me water for Isoko?,Vbe mẹ ame
+Urhobo,My friend for Urhobo?,Ọgba mẹ
+Isoko,Give me rice for Isoko?,Vbe mẹ emu
+Urhobo,Warri no dey carry last,Warri no dey carry last
+Isoko,Give me banga for Isoko?,Vbe mẹ banga
+Urhobo,Delta boy na correct boy,Delta boy sabi hustle
+Isoko,Give me yam for Isoko?,Vbe mẹ udi
+Ijaw,How are you for Ijaw?,Timi?
+Isoko,Give me fish for Isoko?,Vbe mẹ inji
+Ijaw,Thank you for Ijaw?,Tua bo
+Isoko,Give me meat for Isoko?,Vbe mẹ inji
+Ijaw,Water for Ijaw?,Beni
+Isoko,Give me money for Isoko?,Vbe mẹ eghọ
+Ijaw,Food for Ijaw?,Fini
+Isoko,Give me time for Isoko?,Vbe mẹ ẹre
+Ijaw,God for Ijaw?,Tamara
+Isoko,What is water for Isoko?,Kọ ẹre ame?
+Ijaw,My name for Ijaw?,Indi yemi
+Isoko,Water is cold for Isoko?,Ame kẹ
+Itsekiri,How are you for Itsekiri?,Uwe re?
+Isoko,Water is hot for Isoko?,Ame vwẹ
+Itsekiri,Thank you for Itsekiri?,Ose
+Isoko,Water is clean for Isoko?,Ame vbe
+Itsekiri,Water for Itsekiri?,Omi
+Isoko,Water is dirty for Isoko?,Ame yẹ
+Itsekiri,Food for Itsekiri?,Ounje
+Itsekiri,God for Itsekiri?,Olorun
+Isoko,Bath with water for Isoko?,Vwẹ ame
+Isoko,Wash with water for Isoko?,Vwẹ ame
+Isoko,What is this for Isoko?,Kọ nẹ ẹre?
+Isoko,Cook with water for Isoko?,Vbe emu ame
+Isoko,What is that for Isoko?,Kọ nẹ ẹre?
+Isoko,Fetch water for Isoko?,Mu ame
+Isoko,Who is this for Isoko?,Kọ nẹ ẹre?
+Isoko,Carry water for Isoko?,Mu ame
+Isoko,Where is it for Isoko?,Kọ ẹre?
+Isoko,Pour water for Isoko?,Vwẹ ame
+Isoko,When for Isoko?,Kọ ẹre?
+Isoko,Boil water for Isoko?,Vbe ame
+Isoko,Why for Isoko?,Kọ ẹre?
+Isoko,What is money for Isoko?,Kọ ẹre eghọ?
+Isoko,How for Isoko?,Kọ ẹre?
+Isoko,Money is good for Isoko?,Eghọ vbe
+Isoko,Which one for Isoko?,Kọ nẹ?
+Isoko,Money is power for Isoko?,Eghọ vbe
+Isoko,How many for Isoko?,E vbe ẹre?
+Isoko,Money is life for Isoko?,Eghọ re re
+Isoko,Money is sweet for Isoko?,Eghọ mọ
+Isoko,Is it good for Isoko?,Ọ vbe?
+Isoko,Money no dey for Isoko?,Eghọ yẹ
+Isoko,Is it bad for Isoko?,Ọ yẹ?
+Isoko,Money don finish for Isoko?,Eghọ yẹ
+Isoko,Is it true for Isoko?,Ọ vbe?
+Isoko,Is it lie for Isoko?,Ọ yẹ?
+Isoko,Lend me money for Isoko?,Vbe mẹ eghọ
+Isoko,Do you understand for Isoko?,Wo yẹ?
+Isoko,Borrow me money for Isoko?,Vbe mẹ eghọ
+Isoko,I understand for Isoko?,Me yẹ
+Isoko,Pay me my money for Isoko?,Vbe mẹ eghọ
+Isoko,I don't understand for Isoko?,Me yẹ ejo
+Isoko,I no get money for Isoko?,Me yẹ eghọ
+Isoko,Speak slowly for Isoko?,Ta vbe vbe
+Isoko,I get money for Isoko?,Me vbe eghọ
+Isoko,Speak loud for Isoko?,Ta vbe
+Isoko,Money go come for Isoko?,Eghọ go vre
+Isoko,Repeat for Isoko?,Ta rẹ
+Isoko,Hustle for money for Isoko?,Irọ for eghọ
+Isoko,Teach me for Isoko?,Fẹ mẹ
+Isoko,Work for money for Isoko?,Irọ for eghọ
+Isoko,Learn for Isoko?,Yẹ
+Isoko,Save money for Isoko?,Mu eghọ
+Isoko,Know for Isoko?,Riẹ
+Isoko,Spend money for Isoko?,Vbe eghọ
+Isoko,Think for Isoko?,Roro
+Isoko,Count money for Isoko?,Yẹ eghọ
+Isoko,Remember for Isoko?,Riẹ
+Isoko,Send money for Isoko?,Vbe eghọ
+Isoko,Forget for Isoko?,Yẹ ejo
+Isoko,Collect money for Isoko?,Mu eghọ
+Isoko,Watch for Isoko?,Riẹ
+Isoko,What is house for Isoko?,Kọ ẹre uwẹ?
+Isoko,Hear for Isoko?,Yẹ
+Isoko,House is big for Isoko?,Uwẹ ovwe
+Isoko,Smell for Isoko?,Yẹ
+Isoko,House is small for Isoko?,Uwẹ omo
+Isoko,Taste for Isoko?,Yẹ
+Isoko,House is fine for Isoko?,Uwẹ mọ
+Isoko,Touch for Isoko?,Mu
+Isoko,House is new for Isoko?,Uwẹ oko
+Isoko,Feel for Isoko?,Yẹ
+Isoko,House is old for Isoko?,Uwẹ ọdẹ
+Isoko,See for Isoko?,Riẹ
+Isoko,Look for Isoko?,Riẹ
+Isoko,Your house for Isoko?,Uwẹ you
+Isoko,Find for Isoko?,Riẹ
+Isoko,Our house for Isoko?,Uwẹ wa
+Isoko,Search for Isoko?,Riẹ
+Isoko,Enter house for Isoko?,Vbe uwẹ
+Isoko,Lose for Isoko?,Yẹ
+Isoko,Leave house for Isoko?,Yẹ uwẹ
+Isoko,Win for Isoko?,Vbe
+Isoko,Lock house for Isoko?,Mu uwẹ
+Isoko,Lose game for Isoko?,Yẹ
+Isoko,Open house for Isoko?,Vbe uwẹ
+Isoko,Play for Isoko?,Ghe
+Isoko,Clean house for Isoko?,Vbe uwẹ
+Isoko,Dance for Isoko?,Ghe
+Isoko,Sweep house for Isoko?,Vbe uwẹ
+Isoko,Sing for Isoko?,Kẹ
+Isoko,Build house for Isoko?,Vbe uwẹ
+Isoko,Buy house for Isoko?,Dẹ uwẹ
+Isoko,Rent house for Isoko?,Dẹ uwẹ
+Isoko,What is school for Isoko?,Kọ ẹre uwẹ ẹwẹ?
+Isoko,Shout for Isoko?,Kẹ
+Isoko,School is good for Isoko?,Uwẹ ẹwẹ vbe
+Isoko,Whisper for Isoko?,Ta vbe vbe
+Isoko,School is far for Isoko?,Uwẹ ẹwẹ re ẹre
+Isoko,School is near for Isoko?,Uwẹ ẹwẹ re ẹre
+Isoko,Chat for Isoko?,Ta
+Isoko,My school for Isoko?,Uwẹ ẹwẹ mẹ
+Isoko,Gist for Isoko?,Ta
+Isoko,Go to school for Isoko?,Kẹ uwẹ ẹwẹ
+Isoko,Call for Isoko?,Kẹ
+Isoko,Come from school for Isoko?,Vre uwẹ ẹwẹ
+Isoko,Text for Isoko?,Ta
+Isoko,Study for Isoko?,Yẹ
+Isoko,Write for Isoko?,Vbe
+Isoko,Read book for Isoko?,Yẹ ẹwẹ
+Isoko,Read for Isoko?,Yẹ
+Isoko,Write book for Isoko?,Vbe ẹwẹ
+Isoko,Teach for Isoko?,Fẹ
+Isoko,Ask for Isoko?,Kẹ
+Isoko,Pass exam for Isoko?,Vbe ẹwẹ
+Isoko,Answer for Isoko?,Ta
+Isoko,Fail exam for Isoko?,Yẹ ẹwẹ
+Isoko,Beg for Isoko?,Kẹ
+Isoko,Teacher is good for Isoko?,Ọsẹ ẹwẹ vbe
+Isoko,Thank for Isoko?,Ufuoma
+Isoko,Student is good for Isoko?,Ọmọ ẹwẹ vbe
+Isoko,Apologize for Isoko?,Nwẹ
+Isoko,What is church for Isoko?,Kọ ẹre uwẹ Oghene?
+Isoko,Forgive for Isoko?,Vwẹ ẹrẹ
+Isoko,Church is good for Isoko?,Uwẹ Oghene vbe
+Isoko,Promise for Isoko?,Ta
+Isoko,Go to church for Isoko?,Kẹ uwẹ Oghene
+Isoko,Lie for Isoko?,Ta yẹ
+Isoko,Come from church for Isoko?,Vre uwẹ Oghene
+Isoko,Cheat for Isoko?,Ta yẹ
+Isoko,Pray in church for Isoko?,Vwẹ ẹrẹ uwẹ Oghene
+Isoko,Steal for Isoko?,Dẹ
+Isoko,Sing in church for Isoko?,Kẹ uwẹ Oghene
+Isoko,Hide for Isoko?,Mu
+Isoko,Dance in church for Isoko?,Ghe uwẹ Oghene
+Isoko,Seek for Isoko?,Riẹ
+Isoko,Preach in church for Isoko?,Ta Oghene
+Isoko,Find am for Isoko?,Riẹ
+Isoko,What is market for Isoko?,Kọ ẹre eki?
+Isoko,Open for Isoko?,Vbe
+Isoko,Market is big for Isoko?,Eki ovwe
+Isoko,Close for Isoko?,Mu
+Isoko,Market is small for Isoko?,Eki omo
+Isoko,Lock for Isoko?,Mu
+Isoko,Market is far for Isoko?,Eki re ẹre
+Isoko,Unlock for Isoko?,Vbe
+Isoko,Market is near for Isoko?,Eki re ẹre
+Isoko,Come from market for Isoko?,Vre eki
+Isoko,Pay for Isoko?,Vbe
+Isoko,Buy for market for Isoko?,Dẹ eki
+Isoko,Collect for Isoko?,Mu
+Isoko,Sell for market for Isoko?,Vbe eki
+Isoko,Give for Isoko?,Vbe
+Isoko,What is work for Isoko?,Kọ ẹre irọ?
+Isoko,Take for Isoko?,Mu
+Isoko,Work is good for Isoko?,Irọ vbe
+Isoko,Hold for Isoko?,Mu
+Isoko,Work is hard for Isoko?,Irọ irọ
+Isoko,Drop for Isoko?,Mu
+Isoko,My work for Isoko?,Irọ mẹ
+Isoko,Pick for Isoko?,Mu
+Isoko,Go to work for Isoko?,Kẹ irọ
+Isoko,Throw for Isoko?,Dha
+Isoko,Come from work for Isoko?,Vre irọ
+Isoko,Catch for Isoko?,Mu
+Isoko,Hustle for Isoko?,Irọ
+Isoko,Kick for Isoko?,Dha
+Isoko,Grind for Isoko?,Irọ
+Isoko,Jump for Isoko?,Dha
+Isoko,Push for Isoko?,Irọ
+Isoko,Climb for Isoko?,Kẹ
+Isoko,Try for Isoko?,Irọ
+Isoko,Fall for Isoko?,Dha
+Isoko,What is farm for Isoko?,Kọ ẹre ugbẹ?
+Isoko,Rise for Isoko?,Vbe
+Isoko,Farm is big for Isoko?,Ugbẹ ovwe
+Isoko,Stand for Isoko?,Vbe rẹ
+Isoko,Farm is far for Isoko?,Ugbẹ re ẹre
+Isoko,Sit for Isoko?,Dẹ re
+Isoko,Go to farm for Isoko?,Kẹ ugbẹ
+Isoko,Lie down for Isoko?,Re do
+Isoko,Come from farm for Isoko?,Vre ugbẹ
+Isoko,Work for farm for Isoko?,Irọ ugbẹ
+Isoko,Wake for Isoko?,Vbe
+Isoko,Plant for farm for Isoko?,Vbe ugbẹ
+Isoko,Bath for Isoko?,Vwẹ ame
+Isoko,Harvest for farm for Isoko?,Mu ugbẹ
+Isoko,Dress for Isoko?,Vbe iwu
+Isoko,What is river for Isoko?,Kọ ẹre urhie?
+Isoko,Eat for Isoko?,Re emu
+Isoko,River is big for Isoko?,Urhie ovwe
+Isoko,Drink for Isoko?,Vwẹ ame
+Isoko,River is deep for Isoko?,Urhie ovwe
+Isoko,Cook for Isoko?,Vbe emu
+Isoko,Go to river for Isoko?,Kẹ urhie
+Isoko,Wash for Isoko?,Vwẹ
+Isoko,Swim for river for Isoko?,Vwẹ urhie
+Isoko,Clean for Isoko?,Vbe
+Isoko,Fish for river for Isoko?,Mu inji urhie
+Isoko,Fetch water for river for Isoko?,Mu ame urhie
+Isoko,What is road for Isoko?,Kọ ẹre edẹ?
+Isoko,Road is good for Isoko?,Edẹ vbe
+Isoko,Fast for Isoko?,Vwẹ ẹrẹ
+Isoko,Road is bad for Isoko?,Edẹ yẹ
+Isoko,Worship for Isoko?,Vwẹ ẹrẹ
+Isoko,Road is long for Isoko?,Edẹ ovwe
+Isoko,Praise for Isoko?,Kẹ Oghene
+Isoko,Road is short for Isoko?,Edẹ omo
+Isoko,Go for road for Isoko?,Kẹ edẹ
+Isoko,Bless for Isoko?,Oghene vbe guọ you
+Isoko,Walk for road for Isoko?,Kẹ edẹ
+Isoko,Curse for Isoko?,Ta yẹ
+Isoko,Run for road for Isoko?,Dha edẹ
+Isoko,Love for Isoko?,Guọ
+Isoko,Drive for road for Isoko?,Kẹ mọto edẹ
+Isoko,Hate for Isoko?,Ta yẹ
+Isoko,What is car for Isoko?,Kọ ẹre mọto?
+Isoko,Miss for Isoko?,Guọ
+Isoko,Car is good for Isoko?,Mọto vbe
+Isoko,Remember you for Isoko?,Me riẹ you
+Isoko,Car is new for Isoko?,Mọto oko
+Isoko,Forget you for Isoko?,Me yẹ ejo you
+Isoko,Car is old for Isoko?,Mọto ọdẹ
+Isoko,Come home for Isoko?,Vre uwẹ
+Isoko,My car for Isoko?,Mọto mẹ
+Isoko,Go home for Isoko?,Yẹ uwẹ
+Isoko,Enter car for Isoko?,Vbe mọto
+Isoko,Return for Isoko?,Vre
+Isoko,Drive car for Isoko?,Kẹ mọto
+Isoko,Leave for Isoko?,Yẹ
+Isoko,Buy car for Isoko?,Dẹ mọto
+Isoko,Enter for Isoko?,Vbe
+Isoko,Sell car for Isoko?,Vbe mọto
+Isoko,Exit for Isoko?,Yẹ
+Isoko,What is phone for Isoko?,Kọ ẹre foni?
+Isoko,Travel for Isoko?,Kẹ
+Isoko,Phone is good for Isoko?,Foni vbe
+Isoko,Phone is new for Isoko?,Foni oko
+Isoko,My phone for Isoko?,Foni mẹ
+Isoko,Trek for Isoko?,Kẹ
+Isoko,Call me for Isoko?,Kẹ mẹ
+Isoko,Drive for Isoko?,Kẹ mọto
+Isoko,Text me for Isoko?,Ta mẹ
+Isoko,Ride for Isoko?,Kẹ
+Isoko,Charge phone for Isoko?,Vbe foni
+Isoko,Fly for Isoko?,Kẹ
+Isoko,Buy phone for Isoko?,Dẹ foni
+Isoko,Swim for Isoko?,Vwẹ urhie
+Isoko,What is cloth for Isoko?,Kọ ẹre iwu?
+Isoko,Climb tree for Isoko?,Kẹ udi
+Isoko,Cloth is fine for Isoko?,Iwu mọ
+Isoko,Jump fence for Isoko?,Dha urẹ
+Isoko,Cloth is new for Isoko?,Iwu oko
+Isoko,Fall down for Isoko?,Dha
+Isoko,Cloth is old for Isoko?,Iwu ọdẹ
+Isoko,My cloth for Isoko?,Iwu mẹ
+Isoko,Wear cloth for Isoko?,Vbe iwu
+Isoko,Wash cloth for Isoko?,Vwẹ iwu
+Isoko,Get up for Isoko?,Vbe
+Isoko,Iron cloth for Isoko?,Vbe iwu
+Isoko,Buy cloth for Isoko?,Dẹ iwu
+Isoko,What is shoe for Isoko?,Kọ ẹre sapa?
+Isoko,Shoe is fine for Isoko?,Sapa mọ
+Isoko,Shoe is new for Isoko?,Sapa oko
+Isoko,My shoe for Isoko?,Sapa mẹ
+Isoko,Wear shoe for Isoko?,Vbe sapa
+Isoko,Go to Lagos for Isoko?,Kẹ Lagos
+Isoko,Buy shoe for Isoko?,Dẹ sapa
+Isoko,Go to Warri for Isoko?,Kẹ Warri
+Isoko,What is bag for Isoko?,Kọ ẹre agba?
+Isoko,Go to Delta for Isoko?,Kẹ Delta
+Isoko,Bag is big for Isoko?,Agba ovwe
+Isoko,Go to Abuja for Isoko?,Kẹ Abuja
+Isoko,Bag is small for Isoko?,Agba omo
+Isoko,Go to village for Isoko?,Kẹ ẹvẹ
+Isoko,My bag for Isoko?,Agba mẹ
+Isoko,Come from village for Isoko?,Vre ẹvẹ
+Isoko,Carry bag for Isoko?,Mu agba
+Isoko,Open bag for Isoko?,Vbe agba
+Isoko,Close bag for Isoko?,Mu agba
+Isoko,What is key for Isoko?,Kọ ẹre urẹ?
+Isoko,Key is small for Isoko?,Urẹ omo
+Isoko,My key for Isoko?,Urẹ mẹ
+Isoko,Come from Lagos for Isoko?,Vre Lagos
+Isoko,Carry key for Isoko?,Mu urẹ
+Isoko,Come from Warri for Isoko?,Vre Warri
+Isoko,Lock door for Isoko?,Mu urẹ
+Isoko,My village for Isoko?,Ẹvẹ mẹ
+Isoko,Open door for Isoko?,Vbe urẹ
+Isoko,My town for Isoko?,Ẹvẹ mẹ
+Isoko,What is door for Isoko?,Kọ ẹre urẹ?
+Isoko,My country for Isoko?,Ẹvẹ mẹ
+Isoko,Door is big for Isoko?,Urẹ ovwe
+Isoko,My land for Isoko?,Ẹvẹ mẹ
+Isoko,Door is small for Isoko?,Urẹ omo
+Isoko,My people for Isoko?,Ivie mẹ
+Isoko,My family for Isoko?,Ivie mẹ
+Isoko,Close door for Isoko?,Mu urẹ
+Isoko,Knock door for Isoko?,Kẹ urẹ
+Isoko,What is window for Isoko?,Kọ ẹre urẹ ame?
+Isoko,My grandfather for Isoko?,Ọsẹ ọdẹ
+Isoko,Window is big for Isoko?,Urẹ ame ovwe
+Isoko,My grandmother for Isoko?,Ọni ọdẹ
+Isoko,Open window for Isoko?,Vbe urẹ ame
+Isoko,My uncle for Isoko?,Ọmọ ọsẹ mẹ
+Isoko,Close window for Isoko?,Mu urẹ ame
+Isoko,My aunty for Isoko?,Ọmọ ọni mẹ
+Isoko,What is bed for Isoko?,Kọ ẹre ide?
+Isoko,My cousin for Isoko?,Ọmọ ọsẹ mẹ
+Isoko,Bed is big for Isoko?,Ide ovwe
+Isoko,My nephew for Isoko?,Ọmọ mẹ
+Isoko,Bed is soft for Isoko?,Ide vbe
+Isoko,My niece for Isoko?,Ọmọ mẹ
+Isoko,My bed for Isoko?,Ide mẹ
+Isoko,My husband for Isoko?,Ọmọhare mẹ
+Isoko,Sleep for bed for Isoko?,Re do ide
+Isoko,My wife for Isoko?,Aye mẹ
+Isoko,Lie for bed for Isoko?,Re do ide
+Isoko,My boyfriend for Isoko?,Ọmọhare mẹ
+Isoko,What is chair for Isoko?,Kọ ẹre agba?
+Isoko,My girlfriend for Isoko?,Aye mẹ
+Isoko,Chair is big for Isoko?,Agba ovwe
+Isoko,My crush for Isoko?,Aye mẹ
+Isoko,Sit for chair for Isoko?,Dẹ re agba
+Isoko,My lover for Isoko?,Ọmọhare mẹ
+Isoko,Stand for chair for Isoko?,Vbe rẹ agba
+Isoko,My enemy for Isoko?,Ọmọ yẹ
+Isoko,What is table for Isoko?,Kọ ẹre agba?
+Isoko,My neighbour for Isoko?,Ọgba mẹ
+Isoko,Table is big for Isoko?,Agba ovwe
+Isoko,My landlord for Isoko?,Ọsẹ uwẹ
+Isoko,Put for table for Isoko?,Mu agba
+Isoko,My tenant for Isoko?,Ọmọ uwẹ
+Isoko,Eat for table for Isoko?,Re emu agba
+Isoko,My boss for Isoko?,Ọsẹ irọ
+Isoko,What is sun for Isoko?,Kọ ẹre ọrẹ?
+Isoko,My worker for Isoko?,Ọmọ irọ
+Isoko,Sun is hot for Isoko?,Ọrẹ vwẹ
+Isoko,My teacher for Isoko?,Ọsẹ ẹwẹ
+Isoko,Sun is bright for Isoko?,Ọrẹ vbe
+Isoko,My student for Isoko?,Ọmọ ẹwẹ
+Isoko,Sun is up for Isoko?,Ọrẹ vbe
+Isoko,My doctor for Isoko?,Ọsẹ ẹmẹ
+Isoko,What is moon for Isoko?,Kọ ẹre ọvẹ?
+Isoko,My pastor for Isoko?,Ọsẹ Oghene
+Isoko,Moon is bright for Isoko?,Ọvẹ vbe
+Isoko,Moon is fine for Isoko?,Ọvẹ mọ
+Isoko,My best friend for Isoko?,Ọgba mẹ vbe
+Isoko,What is star for Isoko?,Kọ ẹre isi?
+Isoko,Star is bright for Isoko?,Isi vbe
+Isoko,Star is fine for Isoko?,Isi mọ
+Isoko,What is sky for Isoko?,Kọ ẹre ẹru?
+Isoko,My baby for Isoko?,Ọmọ ọmọ mẹ
+Isoko,Sky is blue for Isoko?,Ẹru vbe
+Isoko,My son for Isoko?,Ọmọhare mẹ
+Isoko,Sky is big for Isoko?,Ẹru ovwe
+Isoko,My daughter for Isoko?,Aye mẹ
+Isoko,What is rain for Isoko?,Kọ ẹre ovi?
+Isoko,My king for Isoko?,Ovye mẹ
+Isoko,Rain is falling for Isoko?,Ovi vwẹ
+Isoko,My chief for Isoko?,Ovye mẹ
+Isoko,Rain is heavy for Isoko?,Ovi ovwe
+Isoko,My elder for Isoko?,Ọdẹ mẹ
+Isoko,Rain is small for Isoko?,Ovi omo
+Isoko,My youth for Isoko?,Ọmọhare mẹ
+Isoko,What is fire for Isoko?,Kọ ẹre ẹre?
+Isoko,My pikin for Isoko?,Ọmọ mẹ
+Isoko,Fire is hot for Isoko?,Ẹre vwẹ
+Isoko,Food is ready for Isoko?,Emu re vbe
+Isoko,Fire is bright for Isoko?,Ẹre vbe
+Isoko,Light fire for Isoko?,Vbe ẹre
+Isoko,Quench fire for Isoko?,Mu ẹre
+Isoko,What is wind for Isoko?,Kọ ẹre ofe?
+Isoko,Wind is blowing for Isoko?,Ofe kẹ
+Isoko,Wind is cold for Isoko?,Ofe kẹ
+Isoko,Wind is strong for Isoko?,Ofe vbe
+Isoko,What is day for Isoko?,Kọ ẹre ọdẹ?
+Isoko,Day is good for Isoko?,Ọdẹ vbe
+Isoko,Day is bright for Isoko?,Ọdẹ vbe
+Isoko,Today is good for Isoko?,Ene vbe
+Isoko,Give me help for Isoko?,Fẹ mẹ
+Isoko,What is night for Isoko?,Kọ ẹre asa?
+Isoko,Night is dark for Isoko?,Asa yẹ
+Isoko,Please help me for Isoko?,Biko fẹ mẹ
+Isoko,Night is cold for Isoko?,Asa kẹ
+Isoko,Thank you for helping for Isoko?,Ufuoma
+Isoko,Night is quiet for Isoko?,Asa vbe
+Isoko,What is morning for Isoko?,Kọ ẹre owhere?
+Isoko,Morning is good for Isoko?,Owhere vbe
+Isoko,Welcome home for Isoko?,Migwo re uwẹ
+Isoko,Morning is bright for Isoko?,Owhere vbe
+Isoko,Welcome back for Isoko?,Migwo re
+Isoko,Good morning for Isoko?,Migwo owhere
+Isoko,Long time for Isoko?,E don tey
+Isoko,What is evening for Isoko?,Kọ ẹre ọvẹ?
+Isoko,Evening is good for Isoko?,Ọvẹ vbe
+Isoko,How is body for Isoko?,Migwo
+Isoko,Good evening for Isoko?,Migwo ọvẹ
+Isoko,How is family for Isoko?,Ivie ru kẹ?
+Isoko,What is today for Isoko?,Kọ ẹre ene?
+Isoko,How is mama for Isoko?,Ọni ru kẹ?
+Isoko,Today is Sunday for Isoko?,Ene ẹre Sunday
+Isoko,How is papa for Isoko?,Ọsẹ ru kẹ?
+Isoko,Today is Monday for Isoko?,Ene ẹre Monday
+Isoko,How is pikin for Isoko?,Ọmọ ru kẹ?
+Isoko,How is work for Isoko?,Irọ ru kẹ?
+Isoko,What is tomorrow for Isoko?,Kọ ẹre ọkọ?
+Isoko,How is business for Isoko?,Irọ ru kẹ?
+Isoko,Tomorrow is good for Isoko?,Ọkọ vbe
+Isoko,How is school for Isoko?,Ẹwẹ ru kẹ?
+Isoko,Tomorrow I go come for Isoko?,Ọkọ me go vre
+Isoko,How is market for Isoko?,Eki ru kẹ?
+Isoko,What is yesterday for Isoko?,Kọ ẹre ọdẹ oso?
+Isoko,How is road for Isoko?,Edẹ ru kẹ?
+Isoko,Yesterday is gone for Isoko?,Ọdẹ oso yẹ
+Isoko,How is weather for Isoko?,Ọrẹ ru kẹ?
+Isoko,Yesterday I come for Isoko?,Ọdẹ oso me vre
+Isoko,How is night for Isoko?,Asa ru kẹ?
+Isoko,What is one for Isoko?,Kọ ẹre ovo?
+Isoko,How is morning for Isoko?,Owhere ru kẹ?
+Isoko,Did you sleep well for Isoko?,Wo re do vbe?
+Isoko,I slept well for Isoko?,Me re do vbe
+Isoko,Did you wake well for Isoko?,Wo vbe vbe?
+Isoko,I woke well for Isoko?,Me vbe vbe
+Isoko,Five for Isoko?,Isen
+Isoko,Good afternoon for Isoko?,Migwo ọdẹ
+Isoko,Nine for Isoko?,Isie
+Isoko,Sleep well for Isoko?,Re do vbe
+Isoko,Dream well for Isoko?,Re do vbe
+Isoko,Eleven for Isoko?,Ihie ovo
+Isoko,Wake up early for Isoko?,Vbe owhere
+Isoko,Twelve for Isoko?,Ihie ivie
+Isoko,Pray first for Isoko?,Vwẹ ẹrẹ
+Isoko,Twenty for Isoko?,Uje
+Isoko,Thirty for Isoko?,Uje ihie
+Isoko,Brush teeth for Isoko?,Vwẹ ẹzi
+Isoko,Forty for Isoko?,Erha uje
+Isoko,Fifty for Isoko?,Isen uje
+Isoko,Comb hair for Isoko?,Vbe udi
+Isoko,Hundred for Isoko?,Ogban
+Isoko,Thousand for Isoko?,Ogban ihie
+Isoko,What is yes for Isoko?,Kọ ẹre ehen?
+Isoko,Carry phone for Isoko?,Mu foni
+Isoko,Carry money for Isoko?,Mu eghọ
+Isoko,What is no for Isoko?,Kọ ẹre ejo?
+Isoko,What is please for Isoko?,Kọ ẹre biko?
+Isoko,Please come for Isoko?,Biko vre
+Isoko,Please go for Isoko?,Biko yẹ
+Isoko,Please wait for Isoko?,Biko kẹ
+Isoko,Please sit for Isoko?,Biko dẹ re
+Isoko,Please eat for Isoko?,Biko re emu
+Isoko,Please drink for Isoko?,Biko vwẹ ame
+Isoko,Enter bus for Isoko?,Vbe mọto
+Isoko,What is sorry for Isoko?,Kọ ẹre nwẹ?
+Isoko,Enter keke for Isoko?,Vbe keke
+Isoko,Enter bike for Isoko?,Vbe bike
+Isoko,Sorry oh for Isoko?,Nwẹ oh
+Isoko,Enter taxi for Isoko?,Vbe taxi
+Isoko,Forgive me for Isoko?,Vwẹ ẹrẹ mẹ
+Isoko,Driver move for Isoko?,Kẹ
+Isoko,I am sorry for Isoko?,Nwẹ mẹ
+Isoko,Bus stop for Isoko?,Mu
+Isoko,What is thank you for Isoko?,Kọ ẹre ufuoma?
+Isoko,I have reached for Isoko?,Me vbe
+Isoko,Open gate for Isoko?,Vbe urẹ
+Isoko,Thank you very much for Isoko?,Ufuoma vbe
+Isoko,Thank you for food for Isoko?,Ufuoma for emu
+Isoko,Thank you for money for Isoko?,Ufuoma for eghọ
+Isoko,Thank you for help for Isoko?,Ufuoma for fẹ mẹ
+Isoko,Rest for Isoko?,Re do
+Isoko,Thank you for love for Isoko?,Ufuoma for guọ
+Isoko,Relax for Isoko?,Re do
+Isoko,Chill for Isoko?,Re do
+Isoko,What is welcome for Isoko?,Kọ ẹre migwo?
+Isoko,Vibe for Isoko?,Ghe
+Isoko,Cruise for Isoko?,Ghe
+Isoko,Jolly for Isoko?,Ghe
+Isoko,Party for Isoko?,Ghe
+Isoko,What is good morning for Isoko?,Kọ ẹre migwo owhere?
+Isoko,Rap for Isoko?,Kẹ
+Isoko,Act for Isoko?,Ghe
+Isoko,Preach for Isoko?,Ta Oghene
+Isoko,Wake well for Isoko?,Vbe vbe
+Isoko,Happy birthday for Isoko?,Migwo ọdẹ yọ
+Isoko,Happy new year for Isoko?,Migwo ọdẹ ọkọ
+Isoko,Merry Christmas for Isoko?,Migwo Christmas
+Isoko,Happy Sunday for Isoko?,Migwo Sunday
+Isoko,Happy weekend for Isoko?,Migwo weekend
+Isoko,What is man for Isoko?,Kọ ẹre ọmọhare?
+Isoko,Fail for Isoko?,Yẹ
+Isoko,Man is strong for Isoko?,Ọmọhare vbe
+Isoko,Pass for Isoko?,Vbe
+Isoko,Man is good for Isoko?,Ọmọhare vbe
+Isoko,Succeed for Isoko?,Vbe
+Isoko,What is woman for Isoko?,Kọ ẹre aye?
+Isoko,Hammer for Isoko?,Vbe
+Isoko,Woman is strong for Isoko?,Aye vbe
+Isoko,Blow for Isoko?,Vbe
+Isoko,Woman is good for Isoko?,Aye vbe
+Isoko,Shine for Isoko?,Vbe
+Isoko,What is boy for Isoko?,Kọ ẹre ọmọhare ọmọ?
+Isoko,Glow for Isoko?,Vbe
+Isoko,Boy is small for Isoko?,Ọmọhare ọmọ omo
+Isoko,What is girl for Isoko?,Kọ ẹre aye ọmọ?
+Isoko,Girl is fine for Isoko?,Aye ọmọ mọ
+Isoko,Fight for Isoko?,Irọ
+Isoko,What is baby for Isoko?,Kọ ẹre ọmọ ọmọ?
+Isoko,Struggle for Isoko?,Irọ
+Isoko,Baby is small for Isoko?,Ọmọ ọmọ omo
+Isoko,Suffer for Isoko?,Irọ
+Isoko,Baby is fine for Isoko?,Ọmọ ọmọ mọ
+Isoko,Enjoy for Isoko?,Ghe
+Isoko,What is king for Isoko?,Kọ ẹre ovye?
+Isoko,Live for Isoko?,Re
+Isoko,King is great for Isoko?,Ovye ovwe
+Isoko,Die for Isoko?,Vwẹ
+Isoko,King is good for Isoko?,Ovye vbe
+Isoko,Survive for Isoko?,Re
+Isoko,What is chief for Isoko?,Kọ ẹre ovye?
+Isoko,Thrive for Isoko?,Re vbe
+Isoko,Chief is great for Isoko?,Ovye ovwe
+Isoko,Grow for Isoko?,Vbe
+Isoko,What is elder for Isoko?,Kọ ẹre ọdẹ?
+Isoko,Develop for Isoko?,Vbe
+Isoko,Elder is wise for Isoko?,Ọdẹ riẹ
+Isoko,Improve for Isoko?,Vbe
+Isoko,Elder is good for Isoko?,Ọdẹ vbe
+Isoko,Progress for Isoko?,Vbe
+Isoko,What is friend for Isoko?,Kọ ẹre ọgba?
+Isoko,Move for Isoko?,Kẹ
+Isoko,Friend is good for Isoko?,Ọgba vbe
+Isoko,Go up for Isoko?,Kẹ
+Isoko,Friend is true for Isoko?,Ọgba vbe
+Isoko,Best friend for Isoko?,Ọgba mẹ vbe
+Isoko,Stand gidigba for Isoko?,Vbe rẹ
+Isoko,What is enemy for Isoko?,Kọ ẹre ọmọ yẹ?
+Isoko,Enemy is bad for Isoko?,Ọmọ yẹ yẹ
+Isoko,What is neighbour for Isoko?,Kọ ẹre ọgba?
+Isoko,Neighbour is good for Isoko?,Ọgba vbe
+Isoko,Dream for Isoko?,Re do
+Isoko,What is teacher for Isoko?,Kọ ẹre ọsẹ ẹwẹ?
+Isoko,Yawn for Isoko?,Vbe
+Isoko,What is doctor for Isoko?,Kọ ẹre ọsẹ ẹmẹ?
+Isoko,Snore for Isoko?,Re do
+Isoko,Doctor is good for Isoko?,Ọsẹ ẹmẹ vbe
+Isoko,What is pastor for Isoko?,Kọ ẹre ọsẹ Oghene?
+Isoko,Pastor is good for Isoko?,Ọsẹ Oghene vbe
+Isoko,Chew for Isoko?,Re
+Isoko,What is God for Isoko?,Kọ ẹre Oghene?
+Isoko,Lick for Isoko?,Re
+Isoko,God is good for Isoko?,Oghene vbe
+Isoko,Suck for Isoko?,Re
+Isoko,God is great for Isoko?,Oghene ovwe
+Isoko,Bite for Isoko?,Re
+Isoko,God is love for Isoko?,Oghene guọ
+Isoko,Swallow for Isoko?,Re
+Isoko,God is faithful for Isoko?,Oghene vbe
+Isoko,God is merciful for Isoko?,Oghene vbe
+Isoko,God is powerful for Isoko?,Oghene vbe
+Isoko,God is everywhere for Isoko?,Oghene re ẹre
+Isoko,God sees all for Isoko?,Oghene riẹ all
+Isoko,Kiss for Isoko?,Guọ
+Isoko,God hears all for Isoko?,Oghene yẹ all
+Isoko,Hug for Isoko?,Guọ
+Isoko,God knows all for Isoko?,Oghene riẹ all
+Isoko,God loves you for Isoko?,Oghene guọ you
+Isoko,Carry for Isoko?,Mu
+Isoko,Lift for Isoko?,Mu
+Isoko,God guide you for Isoko?,Oghene vbe guọ you
+Isoko,Push for Isoko?,Dha
+Isoko,God protect you for Isoko?,Oghene mu you
+Isoko,Pull for Isoko?,Mu
+Isoko,God provide for you for Isoko?,Oghene vbe you
+Isoko,Drag for Isoko?,Mu
+Isoko,God heal you for Isoko?,Oghene vbe guọ you
+Isoko,God forgive you for Isoko?,Oghene vwẹ ẹrẹ you
+Isoko,God answer prayer for Isoko?,Oghene yẹ
+Isoko,God open door for Isoko?,Oghene vbe urẹ
+Isoko,Bounce for Isoko?,Dha
+Isoko,God make way for Isoko?,Oghene vbe edẹ
+Isoko,Dribble for Isoko?,Ghe
+Isoko,God do am for Isoko?,Oghene vbe
+Isoko,Score for Isoko?,Vbe
+Isoko,God go do am for Isoko?,Oghene go vbe
+Isoko,Goal for Isoko?,Vbe
+Isoko,God no go shame you for Isoko?,Oghene no go shame you
+Isoko,Win game for Isoko?,Vbe
+Isoko,God go lift you for Isoko?,Oghene go lift you
+Isoko,Celebrate for Isoko?,Ghe
+Isoko,God go bless hustle for Isoko?,Oghene go bless irọ
+Isoko,Jubilate for Isoko?,Ghe
+Isoko,Amen for Isoko?,Amen
+Isoko,Hallelujah for Isoko?,Hallelujah
+Isoko,Scream for Isoko?,Kẹ
+Isoko,Jesus for Isoko?,Jesus
+Isoko,Jesus loves you for Isoko?,Jesus guọ you
+Isoko,Jesus saves for Isoko?,Jesus vbe
+Isoko,Holy Spirit for Isoko?,Holy Spirit
+Isoko,Praise God for Isoko?,Kẹ Oghene
+Isoko,Worship God for Isoko?,Vwẹ ẹrẹ Oghene
+Isoko,Pray to God for Isoko?,Vwẹ ẹrẹ Oghene
+Isoko,Fast for God for Isoko?,Vwẹ ẹrẹ Oghene
+Isoko,Help for Isoko?,Fẹ
+Isoko,Trust God for Isoko?,Yẹ Oghene
+Isoko,Support for Isoko?,Fẹ
+Isoko,Believe God for Isoko?,Yẹ Oghene
+Isoko,Encourage for Isoko?,Fẹ
+Isoko,Obey God for Isoko?,Yẹ Oghene
+Isoko,Motivate for Isoko?,Fẹ
+Isoko,Follow God for Isoko?,Kẹ Oghene
+Isoko,Inspire for Isoko?,Fẹ
+Isoko,Serve God for Isoko?,Irọ Oghene
+Isoko,Love God for Isoko?,Guọ Oghene
+Isoko,Care for Isoko?,Guọ
+Isoko,Fear God for Isoko?,Yẹ Oghene
+Isoko,Share for Isoko?,Vbe
+Isoko,Blessed for Isoko?,Oghene vbe guọ you
+Isoko,Divide for Isoko?,Vbe
+Isoko,Grace for Isoko?,Oghene vbe
+Isoko,Unite for Isoko?,Vbe
+Isoko,Faith for Isoko?,Yẹ Oghene
+Isoko,Join for Isoko?,Vbe
+Isoko,Hope for Isoko?,Yẹ
+Isoko,Separate for Isoko?,Yẹ
+Isoko,Break for Isoko?,Dha
+Isoko,Peace for Isoko?,Ọ vbe
+Isoko,Fix for Isoko?,Vbe
+Isoko,Unity for Isoko?,Vbe
+Isoko,Solve for Isoko?,Vbe
+Isoko,Joy for Isoko?,Ghe
+Isoko,Settle for Isoko?,Vbe
+Isoko,Happiness for Isoko?,Ghe
+Isoko,Make peace for Isoko?,Vbe
+Isoko,Kindness for Isoko?,Vbe
+Isoko,Keep peace for Isoko?,Vbe
+Isoko,Goodness for Isoko?,Vbe
+Isoko,Protect for Isoko?,Mu
+Isoko,Patience for Isoko?,Kẹ
+Isoko,Defend for Isoko?,Mu
+Isoko,Humility for Isoko?,Vbe
+Isoko,Attack for Isoko?,Dha
+Isoko,Wisdom for Isoko?,Riẹ
+Isoko,Knowledge for Isoko?,Riẹ
+Isoko,War for Isoko?,Irọ
+Isoko,Understanding for Isoko?,Yẹ
+Isoko,Strength for Isoko?,Vbe
+Isoko,Courage for Isoko?,Vbe
+Isoko,Love Nigeria for Isoko?,Me guọ Nigeria
+Isoko,Success for Isoko?,Vbe
+Isoko,Love Delta for Isoko?,Me guọ Delta
+Isoko,Love Isoko for Isoko?,Me guọ Isoko
+Isoko,Victory for Isoko?,Vbe
+Isoko,Love Warri for Isoko?,Me guọ Warri
+Isoko,Breakthrough for Isoko?,Vbe
+Isoko,Love Lagos for Isoko?,Me guọ Lagos
+Isoko,Blessing for Isoko?,Oghene vbe guọ you
+Isoko,Love Abuja for Isoko?,Me guọ Abuja
+Isoko,Miracle for Isoko?,Oghene vbe
+Isoko,Love Africa for Isoko?,Me guọ Africa
+Isoko,Testimony for Isoko?,Oghene vbe
+Isoko,Love world for Isoko?,Me guọ world
+Isoko,Nigeria go better for Isoko?,Nigeria go vbe
+Isoko,Love God for Isoko?,Me guọ Oghene
+Isoko,Delta go better for Isoko?,Delta go vbe
+Isoko,God love you for Isoko?,Oghene guọ you
+Isoko,Isoko go better for Isoko?,Isoko go vbe
+Isoko,Warri go better for Isoko?,Warri go vbe
+Isoko,Oleh go better for Isoko?,Oleh go vbe
+Isoko,Ozoro go better for Isoko?,Ozoro go vbe
+Isoko,God provide for Isoko?,Oghene vbe
+Isoko,Africa go better for Isoko?,Africa go vbe
+Isoko,World go better for Isoko?,World go vbe
+Isoko,God forgive for Isoko?,Oghene vwẹ ẹrẹ
+Isoko,Future go bright for Isoko?,Ọkọ go vbe
+Isoko,Dream big for Isoko?,Roro vbe
+Isoko,Goal for Isoko?,Irọ
+Isoko,Failure for Isoko?,Yẹ
+Isoko,Isoko people sabi hustle,Isoko people sabi hustle pass
+Isoko,Isoko food sweet,Isoko food sweet die
+Isoko,Isoko culture fine,Isoko culture fine die
+Isoko,Isoko language sweet,Isoko language sweet die
+Isoko,Allah for Isoko?,Allah
+Isoko,Isoko people fine,Isoko people fine die
+Isoko,Isoko women fine,Isoko women fine die
+Isoko,Isoko men strong,Isoko men strong die
+Isoko,Isoko children smart,Isoko children smart die
+Isoko,Oleh na Isoko land,Oleh na Isoko land
+Isoko,Ozoro na Isoko land,Ozoro na Isoko land
+Isoko,Ughelli na Isoko land,Ughelli na Isoko land
+Isoko,Aviara na Isoko land,Aviara na Isoko land
+Isoko,Uzere na Isoko land,Uzere na Isoko land
+Isoko,Delta na our state,Delta na our state
+Isoko,Warri na our city,Warri na our city
+Isoko,Sapele na our town,Sapele na our town
+Isoko,Asaba na capital,Asaba na capital
+Isoko,Banga soup na Isoko soup,Banga soup na Isoko soup
+Isoko,Starch and banga na heaven,Starch and banga na heaven
+Isoko,Oghene na God,Oghene na God
+Isoko,Oghene bless you,Oghene bless you
+Isoko,Isoko go shine,Isoko go shine
+Isoko,Isoko go blow,Isoko go blow
+Urhobo,What is this for Urhobo?,Kọ nẹ ẹre?
+Isoko,Isoko go hammer,Isoko go hammer
+Urhobo,What is that for Urhobo?,Kọ nẹ ẹre?
+Isoko,Isoko go succeed,Isoko go succeed
+Urhobo,Who is this for Urhobo?,Kọ nẹ ẹre?
+Urhobo,Where is it for Urhobo?,Kọ ẹre?
+Isoko,What is this again for Isoko?,Kọ nẹ ẹre?
+Urhobo,When for Urhobo?,Kọ ẹre?
+Isoko,What is that again for Isoko?,Kọ nẹ ẹre?
+Urhobo,Why for Urhobo?,Kọ ẹre?
+Isoko,Who be this for Isoko?,Kọ nẹ ẹre?
+Urhobo,How for Urhobo?,Kọ ẹre?
+Isoko,Who be that for Isoko?,Kọ nẹ ẹre?
+Urhobo,Which one for Urhobo?,Kọ nẹ?
+Isoko,Where e dey for Isoko?,Kọ ẹre?
+Urhobo,How many for Urhobo?,E vbe ẹre?
+Isoko,When e go happen for Isoko?,Kọ ẹre?
+Urhobo,How much for Urhobo?,E vbe ẹre?
+Isoko,Why e happen for Isoko?,Kọ ẹre?
+Urhobo,Is it good for Urhobo?,Ọ vbe?
+Isoko,How e take happen for Isoko?,Kọ ẹre?
+Urhobo,Is it bad for Urhobo?,Ọ yẹ?
+Isoko,Which one you want for Isoko?,Kọ nẹ wo guọ?
+Urhobo,Do you understand for Urhobo?,Wo yẹ?
+Isoko,Which one you like for Isoko?,Kọ nẹ wo guọ?
+Urhobo,I understand for Urhobo?,Me yẹ
+Isoko,How many you want for Isoko?,E vbe ẹre wo guọ?
+Urhobo,Speak slowly for Urhobo?,Ta vbe vbe
+Isoko,How much e be for Isoko?,E vbe ẹre?
+Urhobo,Repeat for Urhobo?,Ta rẹ
+Isoko,E sweet for Isoko?,Ọ mọ?
+Urhobo,Teach me for Urhobo?,Fẹ mẹ
+Isoko,E bitter for Isoko?,Ọ yẹ?
+Urhobo,Learn for Urhobo?,Yẹ
+Isoko,E hot for Isoko?,Ọ vwẹ?
+Urhobo,Know for Urhobo?,Riẹ
+Isoko,E cold for Isoko?,Ọ kẹ?
+Urhobo,Think for Urhobo?,Roro
+Isoko,E big for Isoko?,Ọ ovwe?
+Urhobo,Remember for Urhobo?,Riẹ
+Isoko,E small for Isoko?,Ọ omo?
+Urhobo,Forget for Urhobo?,Yẹ ejo
+Isoko,E new for Isoko?,Ọ oko?
+Urhobo,Watch for Urhobo?,Riẹ
+Isoko,E old for Isoko?,Ọ ọdẹ?
+Urhobo,Hear for Urhobo?,Yẹ
+Isoko,E good for Isoko?,Ọ vbe?
+Urhobo,See for Urhobo?,Riẹ
+Isoko,E bad for Isoko?,Ọ yẹ?
+Urhobo,Look for Urhobo?,Riẹ
+Isoko,E true for Isoko?,Ọ vbe?
+Urhobo,Find for Urhobo?,Riẹ
+Isoko,E lie for Isoko?,Ọ yẹ?
+Urhobo,Search for Urhobo?,Riẹ
+Isoko,You understand for Isoko?,Wo yẹ?
+Urhobo,Lose for Urhobo?,Yẹ
+Urhobo,Win for Urhobo?,Vbe
+Isoko,I no understand for Isoko?,Me yẹ ejo
+Urhobo,Play for Urhobo?,Ghe
+Isoko,Talk slowly for Isoko?,Ta vbe vbe
+Urhobo,Dance for Urhobo?,Ghe
+Isoko,Talk loud for Isoko?,Ta vbe
+Urhobo,Sing for Urhobo?,Kẹ
+Isoko,Talk again for Isoko?,Ta rẹ
+Urhobo,Laugh for Urhobo?,Ghe
+Isoko,Teach me again for Isoko?,Fẹ mẹ rẹ
+Urhobo,Cry for Urhobo?,Vie
+Isoko,Learn am for Isoko?,Yẹ am
+Urhobo,Smile for Urhobo?,Ghe
+Isoko,You sabi am for Isoko?,Wo riẹ am?
+Urhobo,Shout for Urhobo?,Kẹ
+Isoko,I sabi am for Isoko?,Me riẹ am
+Urhobo,Talk for Urhobo?,Ta
+Isoko,I no sabi am for Isoko?,Me riẹ ejo
+Urhobo,Chat for Urhobo?,Ta
+Isoko,Think am for Isoko?,Roro am
+Urhobo,Gist for Urhobo?,Ta
+Isoko,Remember am for Isoko?,Riẹ am
+Urhobo,Call for Urhobo?,Kẹ
+Isoko,Forget am for Isoko?,Yẹ ejo am
+Urhobo,Write for Urhobo?,Vbe
+Isoko,Watch am for Isoko?,Riẹ am
+Urhobo,Read for Urhobo?,Yẹ
+Isoko,Hear am for Isoko?,Yẹ am
+Urhobo,Study for Urhobo?,Yẹ
+Isoko,See am for Isoko?,Riẹ am
+Urhobo,Teach for Urhobo?,Fẹ
+Isoko,Look am for Isoko?,Riẹ am
+Urhobo,Ask for Urhobo?,Kẹ
+Isoko,Find am for Isoko?,Riẹ am
+Urhobo,Answer for Urhobo?,Ta
+Isoko,Search am for Isoko?,Riẹ am
+Urhobo,Beg for Urhobo?,Kẹ
+Isoko,Lose am for Isoko?,Yẹ am
+Urhobo,Thank for Urhobo?,Ufuoma
+Isoko,Win am for Isoko?,Vbe am
+Urhobo,Apologize for Urhobo?,Nwẹ
+Isoko,Play am for Isoko?,Ghe am
+Urhobo,Forgive for Urhobo?,Vwẹ ẹrẹ
+Isoko,Dance am for Isoko?,Ghe am
+Urhobo,Promise for Urhobo?,Ta
+Isoko,Sing am for Isoko?,Kẹ am
+Urhobo,Open for Urhobo?,Vbe
+Isoko,Laugh am for Isoko?,Ghe am
+Urhobo,Close for Urhobo?,Mu
+Isoko,Cry am for Isoko?,Vie am
+Urhobo,Lock for Urhobo?,Mu
+Isoko,Smile am for Isoko?,Ghe am
+Urhobo,Unlock for Urhobo?,Vbe
+Isoko,Shout am for Isoko?,Kẹ am
+Urhobo,Buy for Urhobo?,Dẹ
+Isoko,Whisper am for Isoko?,Ta vbe vbe
+Urhobo,Sell for Urhobo?,Vbe
+Isoko,Talk am for Isoko?,Ta am
+Urhobo,Pay for Urhobo?,Vbe
+Isoko,Chat am for Isoko?,Ta am
+Urhobo,Collect for Urhobo?,Mu
+Isoko,Gist am for Isoko?,Ta am
+Urhobo,Give for Urhobo?,Vbe
+Isoko,Call am for Isoko?,Kẹ am
+Urhobo,Take for Urhobo?,Mu
+Isoko,Text am for Isoko?,Ta am
+Urhobo,Hold for Urhobo?,Mu
+Isoko,Write am for Isoko?,Vbe am
+Urhobo,Drop for Urhobo?,Mu
+Isoko,Read am for Isoko?,Yẹ am
+Urhobo,Pick for Urhobo?,Mu
+Isoko,Study am for Isoko?,Yẹ am
+Urhobo,Throw for Urhobo?,Dha
+Isoko,Teach am for Isoko?,Fẹ am
+Urhobo,Catch for Urhobo?,Mu
+Isoko,Ask am for Isoko?,Kẹ am
+Urhobo,Kick for Urhobo?,Dha
+Isoko,Answer am for Isoko?,Ta am
+Urhobo,Jump for Urhobo?,Dha
+Isoko,Beg am for Isoko?,Kẹ am
+Urhobo,Climb for Urhobo?,Kẹ
+Isoko,Thank am for Isoko?,Ufuoma am
+Urhobo,Fall for Urhobo?,Dha
+Urhobo,Rise for Urhobo?,Vbe
+Isoko,Forgive am for Isoko?,Vwẹ ẹrẹ am
+Urhobo,Stand for Urhobo?,Vbe rẹ
+Isoko,Promise am for Isoko?,Ta am
+Urhobo,Sit for Urhobo?,Dẹ re
+Isoko,Open am for Isoko?,Vbe am
+Urhobo,Lie down for Urhobo?,Re do
+Isoko,Close am for Isoko?,Mu am
+Isoko,Lock am for Isoko?,Mu am
+Urhobo,Wake for Urhobo?,Vbe
+Isoko,Unlock am for Isoko?,Vbe am
+Urhobo,Bath for Urhobo?,Vwẹ ame
+Isoko,Buy am for Isoko?,Dẹ am
+Urhobo,Dress for Urhobo?,Vbe iwu
+Isoko,Sell am for Isoko?,Vbe am
+Urhobo,Eat for Urhobo?,Re emu
+Isoko,Pay am for Isoko?,Vbe am
+Urhobo,Drink for Urhobo?,Vwẹ ame
+Isoko,Collect am for Isoko?,Mu am
+Urhobo,Cook for Urhobo?,Vbe emu
+Isoko,Give am for Isoko?,Vbe am
+Urhobo,Wash for Urhobo?,Vwẹ
+Isoko,Take am for Isoko?,Mu am
+Urhobo,Clean for Urhobo?,Vbe
+Isoko,Hold am for Isoko?,Mu am
+Urhobo,Work for Urhobo?,Irọ
+Isoko,Drop am for Isoko?,Mu am
+Urhobo,Pray for Urhobo?,Vwẹ ẹrẹ
+Isoko,Pick am for Isoko?,Mu am
+Urhobo,Bless for Urhobo?,Oghene vbe guọ you
+Isoko,Throw am for Isoko?,Dha am
+Urhobo,Love for Urhobo?,Guọ
+Isoko,Catch am for Isoko?,Mu am
+Urhobo,Hate for Urhobo?,Ta yẹ
+Isoko,Kick am for Isoko?,Dha am
+Urhobo,Miss for Urhobo?,Guọ
+Isoko,Jump am for Isoko?,Dha am
+Urhobo,Come home for Urhobo?,Vre uwẹ
+Isoko,Climb am for Isoko?,Kẹ am
+Urhobo,Go home for Urhobo?,Yẹ uwẹ
+Isoko,Fall am for Isoko?,Dha am
+Urhobo,Return for Urhobo?,Vre
+Isoko,Rise am for Isoko?,Vbe am
+Urhobo,Leave for Urhobo?,Yẹ
+Isoko,Stand am for Isoko?,Vbe rẹ am
+Urhobo,Enter for Urhobo?,Vbe
+Isoko,Sit am for Isoko?,Dẹ re am
+Urhobo,Exit for Urhobo?,Yẹ
+Urhobo,Travel for Urhobo?,Kẹ
+Isoko,Sleep am for Isoko?,Re do am
+Urhobo,Walk for Urhobo?,Kẹ
+Isoko,Wake am for Isoko?,Vbe am
+Urhobo,Run for Urhobo?,Dha
+Isoko,Bath am for Isoko?,Vwẹ ame am
+Urhobo,Drive for Urhobo?,Kẹ mọto
+Isoko,Dress am for Isoko?,Vbe iwu am
+Urhobo,Swim for Urhobo?,Vwẹ urhie
+Isoko,Eat am for Isoko?,Re emu am
+Urhobo,Go to school for Urhobo?,Kẹ uwẹ ẹwẹ
+Isoko,Drink am for Isoko?,Vwẹ ame am
+Urhobo,Go to church for Urhobo?,Kẹ uwẹ Oghene
+Isoko,Cook am for Isoko?,Vbe emu am
+Urhobo,Go to market for Urhobo?,Kẹ eki
+Isoko,Wash am for Isoko?,Vwẹ am
+Urhobo,Go to farm for Urhobo?,Kẹ ugbẹ
+Isoko,Clean am for Isoko?,Vbe am
+Urhobo,Go to work for Urhobo?,Kẹ irọ
+Isoko,Work am for Isoko?,Irọ am
+Urhobo,Go to Lagos for Urhobo?,Kẹ Lagos
+Isoko,Pray am for Isoko?,Vwẹ ẹrẹ am
+Urhobo,Go to Warri for Urhobo?,Kẹ Warri
+Isoko,Bless am for Isoko?,Oghene vbe guọ am
+Urhobo,My village for Urhobo?,Ẹvẹ mẹ
+Isoko,Love am for Isoko?,Guọ am
+Urhobo,My family for Urhobo?,Ivie mẹ
+Isoko,Hate am for Isoko?,Ta yẹ am
+Isoko,Miss am for Isoko?,Guọ am
+Urhobo,My child for Urhobo?,Ọmọ mẹ
+Isoko,Return home for Isoko?,Vre uwẹ
+Urhobo,My house for Urhobo?,Uwẹ mẹ
+Isoko,Leave home for Isoko?,Yẹ uwẹ
+Urhobo,My money for Urhobo?,Eghọ mẹ
+Urhobo,My food for Urhobo?,Emu mẹ
+Isoko,Exit house for Isoko?,Yẹ uwẹ
+Urhobo,My water for Urhobo?,Ame mẹ
+Isoko,Travel now for Isoko?,Kẹ now
+Urhobo,Food is ready for Urhobo?,Emu re vbe
+Isoko,Walk now for Isoko?,Kẹ now
+Urhobo,Come and eat for Urhobo?,Vre re emu
+Isoko,Run now for Isoko?,Dha now
+Urhobo,Have you eaten for Urhobo?,Wo re emu?
+Isoko,Drive now for Isoko?,Kẹ mọto now
+Urhobo,I have eaten for Urhobo?,Me re emu
+Isoko,Swim now for Isoko?,Vwẹ urhie now
+Urhobo,I am hungry for Urhobo?,Ohọ guọ mẹ
+Isoko,Go to school now for Isoko?,Kẹ uwẹ ẹwẹ now
+Urhobo,I am thirsty for Urhobo?,Urhie guọ mẹ
+Isoko,Go to church now for Isoko?,Kẹ uwẹ Oghene now
+Urhobo,Give me water for Urhobo?,Vbe mẹ ame
+Isoko,Go to market now for Isoko?,Kẹ eki now
+Urhobo,Give me food for Urhobo?,Vbe mẹ emu
+Isoko,Go to farm now for Isoko?,Kẹ ugbẹ now
+Urhobo,Give me money for Urhobo?,Vbe mẹ eghọ
+Isoko,Go to work now for Isoko?,Kẹ irọ now
+Urhobo,Help me for Urhobo?,Fẹ mẹ
+Isoko,Go to Lagos now for Isoko?,Kẹ Lagos now
+Urhobo,Thank you for helping for Urhobo?,Ufuoma
+Isoko,Go to Warri now for Isoko?,Kẹ Warri now
+Urhobo,Welcome for Urhobo?,Migwo re
+Isoko,My village again for Isoko?,Ẹvẹ mẹ rẹ
+Urhobo,Welcome home for Urhobo?,Migwo re uwẹ
+Isoko,My town again for Isoko?,Ẹvẹ mẹ rẹ
+Urhobo,Long time for Urhobo?,E don tey
+Isoko,My people again for Isoko?,Ivie mẹ rẹ
+Isoko,My family again for Isoko?,Ivie mẹ rẹ
+Urhobo,How is family for Urhobo?,Ivie ru kẹ?
+Isoko,My father again for Isoko?,Ọsẹ mẹ rẹ
+Urhobo,How is mama for Urhobo?,Ọni ru kẹ?
+Isoko,My mother again for Isoko?,Ọni mẹ rẹ
+Urhobo,How is papa for Urhobo?,Ọsẹ ru kẹ?
+Isoko,My brother again for Isoko?,Ọmọ ọsẹ mẹ rẹ
+Urhobo,How is work for Urhobo?,Irọ ru kẹ?
+Isoko,My sister again for Isoko?,Ọmọ ọni mẹ rẹ
+Urhobo,How is school for Urhobo?,Ẹwẹ ru kẹ?
+Isoko,My child again for Isoko?,Ọmọ mẹ rẹ
+Urhobo,How is market for Urhobo?,Eki ru kẹ?
+Isoko,My friend again for Isoko?,Ọgba mẹ rẹ
+Urhobo,Did you sleep well for Urhobo?,Wo re do vbe?
+Isoko,My house again for Isoko?,Uwẹ mẹ rẹ
+Urhobo,I slept well for Urhobo?,Me re do vbe
+Isoko,My money again for Isoko?,Eghọ mẹ rẹ
+Urhobo,Good morning for Urhobo?,Migwo owhere
+Isoko,My food again for Isoko?,Emu mẹ rẹ
+Urhobo,Good afternoon for Urhobo?,Migwo ọdẹ
+Isoko,My water again for Isoko?,Ame mẹ rẹ
+Urhobo,Good evening for Urhobo?,Migwo ọvẹ
+Isoko,Food don ready for Isoko?,Emu re vbe
+Urhobo,Good night for Urhobo?,Re do re
+Isoko,Come chop for Isoko?,Vre re emu
+Urhobo,Sleep well for Urhobo?,Re do vbe
+Isoko,You don chop for Isoko?,Wo re emu?
+Urhobo,Wake up early for Urhobo?,Vbe owhere
+Isoko,I don chop for Isoko?,Me re emu
+Urhobo,Pray first for Urhobo?,Vwẹ ẹrẹ
+Isoko,I never chop for Isoko?,Me re emu ejo
+Isoko,I dey hungry for Isoko?,Ohọ guọ mẹ
+Urhobo,Wear cloth for Urhobo?,Vbe iwu
+Isoko,I dey thirsty for Isoko?,Urhie guọ mẹ
+Urhobo,Wear shoe for Urhobo?,Vbe sapa
+Isoko,Give me water again for Isoko?,Vbe mẹ ame rẹ
+Urhobo,Carry bag for Urhobo?,Mu agba
+Isoko,Give me food again for Isoko?,Vbe mẹ emu rẹ
+Urhobo,Carry phone for Urhobo?,Mu foni
+Isoko,Give me money again for Isoko?,Vbe mẹ eghọ rẹ
+Urhobo,Carry money for Urhobo?,Mu eghọ
+Isoko,Help me again for Isoko?,Fẹ mẹ rẹ
+Urhobo,Lock door for Urhobo?,Mu urẹ
+Isoko,Thank you again for Isoko?,Ufuoma rẹ
+Urhobo,Open door for Urhobo?,Vbe urẹ
+Isoko,God bless you again for Isoko?,Oghene vbe guọ you rẹ
+Isoko,Welcome again for Isoko?,Migwo re rẹ
+Urhobo,Enter bus for Urhobo?,Vbe mọto
+Isoko,Welcome home again for Isoko?,Migwo re uwẹ rẹ
+Urhobo,Driver move for Urhobo?,Kẹ
+Isoko,Long time again for Isoko?,E don tey rẹ
+Urhobo,Bus stop for Urhobo?,Mu
+Isoko,How are you again for Isoko?,Migwo rẹ
+Urhobo,I have reached for Urhobo?,Me vbe
+Isoko,How body again for Isoko?,Migwo rẹ
+Urhobo,Enter house for Urhobo?,Vbe uwẹ
+Isoko,How family again for Isoko?,Ivie ru kẹ rẹ?
+Urhobo,Sit down for Urhobo?,Dẹ re
+Isoko,How mama again for Isoko?,Ọni ru kẹ rẹ?
+Urhobo,Rest for Urhobo?,Re do
+Isoko,How papa again for Isoko?,Ọsẹ ru kẹ rẹ?
+Urhobo,Chill for Urhobo?,Re do
+Isoko,How pikin again for Isoko?,Ọmọ ru kẹ rẹ?
+Urhobo,Vibe for Urhobo?,Ghe
+Isoko,How work again for Isoko?,Irọ ru kẹ rẹ?
+Urhobo,Party for Urhobo?,Ghe
+Isoko,How school again for Isoko?,Ẹwẹ ru kẹ rẹ?
+Isoko,How market again for Isoko?,Eki ru kẹ rẹ?
+Isoko,You sleep well for Isoko?,Wo re do vbe?
+Urhobo,Preach for Urhobo?,Ta Oghene
+Isoko,I sleep well for Isoko?,Me re do vbe
+Isoko,You wake well for Isoko?,Wo vbe vbe?
+Isoko,I wake well for Isoko?,Me vbe vbe
+Isoko,Good morning again for Isoko?,Migwo owhere rẹ
+Urhobo,Hustle for Urhobo?,Irọ
+Isoko,Good afternoon again for Isoko?,Migwo ọdẹ rẹ
+Urhobo,Try for Urhobo?,Irọ
+Isoko,Good evening again for Isoko?,Migwo ọvẹ rẹ
+Urhobo,Pass for Urhobo?,Vbe
+Isoko,Good night again for Isoko?,Re do re rẹ
+Urhobo,Succeed for Urhobo?,Vbe
+Isoko,Sleep well again for Isoko?,Re do vbe rẹ
+Urhobo,Hammer for Urhobo?,Vbe
+Isoko,Wake up early again for Isoko?,Vbe owhere rẹ
+Urhobo,Shine for Urhobo?,Vbe
+Isoko,Pray first again for Isoko?,Vwẹ ẹrẹ rẹ
+Isoko,Bath again for Isoko?,Vwẹ ame rẹ
+Urhobo,Fight for Urhobo?,Irọ
+Isoko,Wear cloth again for Isoko?,Vbe iwu rẹ
+Urhobo,Enjoy for Urhobo?,Ghe
+Isoko,Wear shoe again for Isoko?,Vbe sapa rẹ
+Urhobo,Live for Urhobo?,Re
+Isoko,Carry bag again for Isoko?,Mu agba rẹ
+Urhobo,Grow for Urhobo?,Vbe
+Isoko,Carry phone again for Isoko?,Mu foni rẹ
+Urhobo,Move for Urhobo?,Kẹ
+Isoko,Carry money again for Isoko?,Mu eghọ rẹ
+Isoko,Lock door again for Isoko?,Mu urẹ rẹ
+Isoko,Open door again for Isoko?,Vbe urẹ rẹ
+Urhobo,Stand gidigba for Urhobo?,Vbe rẹ
+Isoko,Go to work again for Isoko?,Kẹ irọ rẹ
+Isoko,Enter bus again for Isoko?,Vbe mọto rẹ
+Urhobo,Dream for Urhobo?,Re do
+Isoko,Driver move again for Isoko?,Kẹ rẹ
+Isoko,Bus stop again for Isoko?,Mu rẹ
+Isoko,I don reach for Isoko?,Me vbe
+Isoko,Enter house again for Isoko?,Vbe uwẹ rẹ
+Urhobo,Taste for Urhobo?,Yẹ
+Isoko,Sit down again for Isoko?,Dẹ re rẹ
+Urhobo,Smell for Urhobo?,Yẹ
+Isoko,Rest again for Isoko?,Re do rẹ
+Urhobo,Touch for Urhobo?,Mu
+Isoko,Chill again for Isoko?,Re do rẹ
+Urhobo,Feel for Urhobo?,Yẹ
+Isoko,Vibe again for Isoko?,Ghe rẹ
+Urhobo,Kiss for Urhobo?,Guọ
+Isoko,Party again for Isoko?,Ghe rẹ
+Urhobo,Hug for Urhobo?,Guọ
+Isoko,Dance again for Isoko?,Ghe rẹ
+Isoko,Sing again for Isoko?,Kẹ rẹ
+Urhobo,Carry for Urhobo?,Mu
+Isoko,Preach again for Isoko?,Ta Oghene rẹ
+Urhobo,Push for Urhobo?,Dha
+Isoko,Teach again for Isoko?,Fẹ rẹ
+Urhobo,Pull for Urhobo?,Mu
+Isoko,Learn again for Isoko?,Yẹ rẹ
+Isoko,Hustle again for Isoko?,Irọ rẹ
+Isoko,Try again for Isoko?,Irọ rẹ
+Isoko,Pass again for Isoko?,Vbe rẹ
+Urhobo,Score for Urhobo?,Vbe
+Isoko,Succeed again for Isoko?,Vbe rẹ
+Urhobo,Win game for Urhobo?,Vbe
+Isoko,Hammer again for Isoko?,Vbe rẹ
+Urhobo,Celebrate for Urhobo?,Ghe
+Isoko,Shine again for Isoko?,Vbe rẹ
+Isoko,Win again for Isoko?,Vbe rẹ
+Isoko,Fight again for Isoko?,Irọ rẹ
+Urhobo,Praise for Urhobo?,Kẹ Oghene
+Isoko,Enjoy again for Isoko?,Ghe rẹ
+Urhobo,Worship for Urhobo?,Vwẹ ẹrẹ
+Isoko,Live again for Isoko?,Re rẹ
+Isoko,Grow again for Isoko?,Vbe rẹ
+Isoko,Move again for Isoko?,Kẹ rẹ
+Isoko,Go up again for Isoko?,Kẹ rẹ
+Urhobo,Help for Urhobo?,Fẹ
+Isoko,Rise again for Isoko?,Vbe rẹ
+Urhobo,Support for Urhobo?,Fẹ
+Isoko,Fall again for Isoko?,Dha rẹ
+Isoko,Stand gidigba again for Isoko?,Vbe rẹ gidigba
+Urhobo,Care for Urhobo?,Guọ
+Isoko,God dey for Isoko?,Oghene re
+Urhobo,Share for Urhobo?,Vbe
+Urhobo,Unite for Urhobo?,Vbe
+Isoko,Isoko no dey carry last for Isoko?,Isoko no dey carry last
+Urhobo,Join for Urhobo?,Vbe
+Urhobo,Break for Urhobo?,Dha
+Isoko,Are you sleeping for Isoko?,Wo re do?
+Urhobo,Fix for Urhobo?,Vbe
+Urhobo,Are you sleeping for Urhobo?,Wo re do?
+Urhobo,Solve for Urhobo?,Vbe
+Isoko,Are you eating for Isoko?,Wo re emu?
+Urhobo,Settle for Urhobo?,Vbe
+Urhobo,Are you eating for Urhobo?,Wo re emu?
+Urhobo,Make peace for Urhobo?,Vbe
+Isoko,Are you drinking for Isoko?,Wo vwẹ ame?
+Urhobo,Protect for Urhobo?,Mu
+Urhobo,Are you drinking for Urhobo?,Wo vwẹ ame?
+Urhobo,Defend for Urhobo?,Mu
+Isoko,Are you working for Isoko?,Wo irọ?
+Urhobo,Peace for Urhobo?,Ọ vbe
+Urhobo,Are you working for Urhobo?,Wo irọ?
+Urhobo,Unity for Urhobo?,Vbe
+Isoko,Are you studying for Isoko?,Wo yẹ?
+Urhobo,Love Nigeria for Urhobo?,Me guọ Nigeria
+Urhobo,Are you studying for Urhobo?,Wo yẹ?
+Urhobo,Love Delta for Urhobo?,Me guọ Delta
+Isoko,Are you praying for Isoko?,Wo vwẹ ẹrẹ?
+Urhobo,Love Isoko for Urhobo?,Me guọ Isoko
+Urhobo,Are you praying for Urhobo?,Wo vwẹ ẹrẹ?
+Urhobo,Love Warri for Urhobo?,Me guọ Warri
+Isoko,Are you happy for Isoko?,Evu wo gha?
+Urhobo,Love God for Urhobo?,Me guọ Oghene
+Urhobo,Are you happy for Urhobo?,Evu wo gha?
+Urhobo,God love you for Urhobo?,Oghene guọ you
+Isoko,Are you sad for Isoko?,Evu wo vwẹ?
+Urhobo,God bless you for Urhobo?,Oghene vbe guọ you
+Urhobo,Are you sad for Urhobo?,Evu wo vwẹ?
+Urhobo,God guide you for Urhobo?,Oghene vbe guọ you
+Isoko,Are you angry for Isoko?,Wo vwẹ?
+Urhobo,God protect you for Urhobo?,Oghene mu you
+Urhobo,Are you angry for Urhobo?,Wo vwẹ?
+Urhobo,God provide for Urhobo?,Oghene vbe
+Isoko,Are you tired for Isoko?,Wo muẹ?
+Urhobo,God heal you for Urhobo?,Oghene vbe guọ you
+Urhobo,Are you tired for Urhobo?,Wo muẹ?
+Urhobo,God answer prayer for Urhobo?,Oghene yẹ
+Isoko,Are you sick for Isoko?,Wo mọ ẹmẹ?
+Urhobo,God open door for Urhobo?,Oghene vbe urẹ
+Urhobo,Are you sick for Urhobo?,Wo mọ ẹmẹ?
+Urhobo,God make way for Urhobo?,Oghene vbe edẹ
+Isoko,Are you hungry for Isoko?,Ohọ guọ you?
+Urhobo,Amen for Urhobo?,Amen
+Urhobo,Are you hungry for Urhobo?,Ohọ guọ you?
+Urhobo,Hallelujah for Urhobo?,Hallelujah
+Isoko,Are you thirsty for Isoko?,Urhie guọ you?
+Urhobo,Praise God for Urhobo?,Kẹ Oghene
+Urhobo,Are you thirsty for Urhobo?,Urhie guọ you?
+Urhobo,Thank God for Urhobo?,Ufuoma Oghene
+Isoko,Are you fine for Isoko?,Wo re vbe?
+Urhobo,Blessed for Urhobo?,Oghene vbe guọ you
+Urhobo,Are you fine for Urhobo?,Wo re vbe?
+Urhobo,Faith for Urhobo?,Yẹ Oghene
+Isoko,Are you well for Isoko?,Wo re vbe?
+Urhobo,Hope for Urhobo?,Yẹ
+Urhobo,Are you well for Urhobo?,Wo re vbe?
+Isoko,Are you ready for Isoko?,Wo vbe?
+Urhobo,Are you ready for Urhobo?,Wo vbe?
+Urhobo,Nigeria go better for Urhobo?,Nigeria go vbe
+Isoko,Are you sure for Isoko?,Wo vbe?
+Urhobo,Future go bright for Urhobo?,Ọkọ go vbe
+Urhobo,Are you sure for Urhobo?,Wo vbe?
+Urhobo,Dream big for Urhobo?,Roro vbe
+Isoko,Are you serious for Isoko?,Wo vbe?
+Urhobo,Success for Urhobo?,Vbe
+Urhobo,Are you serious for Urhobo?,Wo vbe?
+Isoko,Are you joking for Isoko?,Wo ghe?
+Urhobo,Are you joking for Urhobo?,Wo ghe?
+Ijaw,What is this for Ijaw?,Kọ nẹ ẹre?
+Isoko,Are you playing for Isoko?,Wo ghe?
+Ijaw,Who is this for Ijaw?,Kọ nẹ ẹre?
+Urhobo,Are you playing for Urhobo?,Wo ghe?
+Ijaw,Where is it for Ijaw?,Kọ ẹre?
+Isoko,Are you crying for Isoko?,Wo vie?
+Urhobo,Are you crying for Urhobo?,Wo vie?
+Isoko,Are you laughing for Isoko?,Wo ghe?
+Ijaw,I love you for Ijaw?,I love you
+Urhobo,Are you laughing for Urhobo?,Wo ghe?
+Ijaw,Good morning for Ijaw?,Timi
+Isoko,Are you smiling for Isoko?,Wo ghe?
+Ijaw,Good night for Ijaw?,Doo
+Urhobo,Are you smiling for Urhobo?,Wo ghe?
+Ijaw,Welcome for Ijaw?,Timi
+Isoko,Are you watching for Isoko?,Wo riẹ?
+Urhobo,Are you watching for Urhobo?,Wo riẹ?
+Ijaw,My father for Ijaw?,Indi baba
+Isoko,Are you listening for Isoko?,Wo yẹ?
+Ijaw,My mother for Ijaw?,Indi mama
+Urhobo,Are you listening for Urhobo?,Wo yẹ?
+Ijaw,My brother for Ijaw?,Indi brother
+Isoko,Are you reading for Isoko?,Wo yẹ?
+Ijaw,My sister for Ijaw?,Indi sister
+Urhobo,Are you reading for Urhobo?,Wo yẹ?
+Ijaw,My child for Ijaw?,Indi pikin
+Isoko,Are you writing for Isoko?,Wo vbe?
+Ijaw,My friend for Ijaw?,Indi friend
+Urhobo,Are you writing for Urhobo?,Wo vbe?
+Ijaw,My house for Ijaw?,Indi warri
+Isoko,Are you cooking for Isoko?,Wo vbe emu?
+Ijaw,My money for Ijaw?,Indi money
+Urhobo,Are you cooking for Urhobo?,Wo vbe emu?
+Ijaw,My food for Ijaw?,Indi fini
+Isoko,Are you washing for Isoko?,Wo vwẹ?
+Ijaw,My water for Ijaw?,Indi beni
+Urhobo,Are you washing for Urhobo?,Wo vwẹ?
+Isoko,Are you cleaning for Isoko?,Wo vbe?
+Urhobo,Are you cleaning for Urhobo?,Wo vbe?
+Ijaw,Rice for Ijaw?,Fini
+Isoko,Are you bathing for Isoko?,Wo vwẹ ame?
+Ijaw,Fish for Ijaw?,Inji
+Urhobo,Are you bathing for Urhobo?,Wo vwẹ ame?
+Ijaw,Meat for Ijaw?,Inji
+Isoko,Are you dressing for Isoko?,Wo vbe iwu?
+Ijaw,Chicken for Ijaw?,Okoko
+Urhobo,Are you dressing for Urhobo?,Wo vbe iwu?
+Ijaw,Egg for Ijaw?,Ezi
+Isoko,Are you running for Isoko?,Wo dha?
+Ijaw,Bread for Ijaw?,Bredi
+Urhobo,Are you running for Urhobo?,Wo dha?
+Ijaw,Yam for Ijaw?,Udu
+Isoko,Are you walking for Isoko?,Wo kẹ?
+Ijaw,Plantain for Ijaw?,Ogede
+Urhobo,Are you walking for Urhobo?,Wo kẹ?
+Ijaw,Market for Ijaw?,Eki
+Isoko,Are you sitting for Isoko?,Wo dẹ re?
+Ijaw,Go to market for Ijaw?,Mu eki
+Urhobo,Are you sitting for Urhobo?,Wo dẹ re?
+Ijaw,Buy for Ijaw?,Dẹ
+Isoko,Are you standing for Isoko?,Wo vbe rẹ?
+Ijaw,Sell for Ijaw?,Vbe
+Urhobo,Are you standing for Urhobo?,Wo vbe rẹ?
+Ijaw,Money for Ijaw?,Eghọ
+Isoko,Are you dancing for Isoko?,Wo ghe?
+Ijaw,House for Ijaw?,Warri
+Urhobo,Are you dancing for Urhobo?,Wo ghe?
+Ijaw,Door for Ijaw?,Ure
+Isoko,Are you singing for Isoko?,Wo kẹ?
+Ijaw,Bed for Ijaw?,Ide
+Urhobo,Are you singing for Urhobo?,Wo kẹ?
+Ijaw,Chair for Ijaw?,Agba
+Isoko,Are you shouting for Isoko?,Wo kẹ?
+Ijaw,Cloth for Ijaw?,Iwu
+Urhobo,Are you shouting for Urhobo?,Wo kẹ?
+Ijaw,Shoe for Ijaw?,Sapa
+Isoko,Are you talking for Isoko?,Wo ta?
+Ijaw,Phone for Ijaw?,Foni
+Urhobo,Are you talking for Urhobo?,Wo ta?
+Ijaw,Car for Ijaw?,Moto
+Isoko,Are you calling for Isoko?,Wo kẹ?
+Ijaw,Road for Ijaw?,Ede
+Urhobo,Are you calling for Urhobo?,Wo kẹ?
+Ijaw,Church for Ijaw?,Warri Tamara
+Isoko,Are you texting for Isoko?,Wo ta?
+Ijaw,School for Ijaw?,Warri ewe
+Urhobo,Are you texting for Urhobo?,Wo ta?
+Ijaw,Work for Ijaw?,Iro
+Isoko,Are you chatting for Isoko?,Wo ta?
+Ijaw,Farm for Ijaw?,Ugbe
+Urhobo,Are you chatting for Urhobo?,Wo ta?
+Ijaw,River for Ijaw?,Beni
+Isoko,Are you posting for Isoko?,Wo vbe?
+Ijaw,Sun for Ijaw?,Ore
+Urhobo,Are you posting for Urhobo?,Wo vbe?
+Ijaw,Moon for Ijaw?,Ove
+Isoko,Are you scrolling for Isoko?,Wo riẹ?
+Ijaw,Star for Ijaw?,Isi
+Urhobo,Are you scrolling for Urhobo?,Wo riẹ?
+Ijaw,Sky for Ijaw?,Eru
+Isoko,Are you gaming for Isoko?,Wo ghe?
+Ijaw,Rain for Ijaw?,Ovi
+Urhobo,Are you gaming for Urhobo?,Wo ghe?
+Ijaw,Fire for Ijaw?,Ere
+Isoko,Are you driving for Isoko?,Wo kẹ mọto?
+Ijaw,Wind for Ijaw?,Ofe
+Urhobo,Are you driving for Urhobo?,Wo kẹ mọto?
+Ijaw,Day for Ijaw?,Ode
+Isoko,Are you travelling for Isoko?,Wo kẹ?
+Ijaw,Night for Ijaw?,Asa
+Urhobo,Are you travelling for Urhobo?,Wo kẹ?
+Ijaw,Morning for Ijaw?,Owhere
+Isoko,Are you coming back for Isoko?,Wo vre?
+Ijaw,Evening for Ijaw?,Ove
+Urhobo,Are you coming back for Urhobo?,Wo vre?
+Ijaw,Today for Ijaw?,Ene
+Isoko,Are you going back for Isoko?,Wo yẹ?
+Ijaw,Tomorrow for Ijaw?,Oko
+Urhobo,Are you going back for Urhobo?,Wo yẹ?
+Ijaw,Yesterday for Ijaw?,Ode oso
+Isoko,Are you returning for Isoko?,Wo vre?
+Ijaw,One for Ijaw?,Ovo
+Urhobo,Are you returning for Urhobo?,Wo vre?
+Ijaw,Two for Ijaw?,Ivie
+Isoko,Are you leaving for Isoko?,Wo yẹ?
+Ijaw,Three for Ijaw?,Erha
+Urhobo,Are you leaving for Urhobo?,Wo yẹ?
+Ijaw,Four for Ijaw?,Ene
+Isoko,Are you entering for Isoko?,Wo vbe?
+Ijaw,Five for Ijaw?,Isen
+Urhobo,Are you entering for Urhobo?,Wo vbe?
+Ijaw,Six for Ijaw?,Esan
+Isoko,Are you exiting for Isoko?,Wo yẹ?
+Ijaw,Seven for Ijaw?,Esa
+Urhobo,Are you exiting for Urhobo?,Wo yẹ?
+Ijaw,Eight for Ijaw?,Ere
+Isoko,Are you opening for Isoko?,Wo vbe?
+Ijaw,Nine for Ijaw?,Isie
+Urhobo,Are you opening for Urhobo?,Wo vbe?
+Ijaw,Ten for Ijaw?,Ihie
+Isoko,Are you closing for Isoko?,Wo mu?
+Ijaw,Yes for Ijaw?,Ehen
+Urhobo,Are you closing for Urhobo?,Wo mu?
+Ijaw,No for Ijaw?,Ejo
+Isoko,Are you locking for Isoko?,Wo mu?
+Ijaw,Please for Ijaw?,Biko
+Urhobo,Are you locking for Urhobo?,Wo mu?
+Ijaw,Sorry for Ijaw?,Nwe
+Isoko,Are you buying for Isoko?,Wo dẹ?
+Ijaw,Forgive me for Ijaw?,Vwe ere
+Urhobo,Are you buying for Urhobo?,Wo dẹ?
+Ijaw,I am fine for Ijaw?,Me re vbe
+Isoko,Are you selling for Isoko?,Wo vbe?
+Ijaw,I am hungry for Ijaw?,Oho guo me
+Urhobo,Are you selling for Urhobo?,Wo vbe?
+Ijaw,I am thirsty for Ijaw?,Beni guo me
+Isoko,Are you paying for Isoko?,Wo vbe?
+Ijaw,I am tired for Ijaw?,Me mue
+Urhobo,Are you paying for Urhobo?,Wo vbe?
+Ijaw,I am sick for Ijaw?,Me mo eme
+Isoko,Are you collecting for Isoko?,Wo mu?
+Ijaw,I am happy for Ijaw?,Evu me gha
+Urhobo,Are you collecting for Urhobo?,Wo mu?
+Ijaw,Help me for Ijaw?,Fe me
+Isoko,Are you giving for Isoko?,Wo vbe?
+Ijaw,Come for Ijaw?,Vre
+Urhobo,Are you giving for Urhobo?,Wo vbe?
+Ijaw,Go for Ijaw?,Ye
+Isoko,Are you taking for Isoko?,Wo mu?
+Ijaw,Wait for Ijaw?,Ke
+Urhobo,Are you taking for Urhobo?,Wo mu?
+Ijaw,Stop for Ijaw?,Mu
+Isoko,Are you holding for Isoko?,Wo mu?
+Ijaw,Run for Ijaw?,Dha
+Urhobo,Are you holding for Urhobo?,Wo mu?
+Ijaw,Quick for Ijaw?,Kpakam
+Isoko,Are you dropping for Isoko?,Wo mu?
+Ijaw,Slow for Ijaw?,Vbe vbe
+Urhobo,Are you dropping for Urhobo?,Wo mu?
+Ijaw,Big for Ijaw?,Ovwe
+Isoko,Are you picking for Isoko?,Wo mu?
+Ijaw,Small for Ijaw?,Omo
+Urhobo,Are you picking for Urhobo?,Wo mu?
+Ijaw,Good for Ijaw?,O vbe
+Isoko,Are you throwing for Isoko?,Wo dha?
+Ijaw,Bad for Ijaw?,O ye
+Urhobo,Are you throwing for Urhobo?,Wo dha?
+Ijaw,Beautiful for Ijaw?,O mo
+Isoko,Are you catching for Isoko?,Wo mu?
+Ijaw,Strong for Ijaw?,O vbe
+Urhobo,Are you catching for Urhobo?,Wo mu?
+Ijaw,Hot for Ijaw?,O vwe
+Isoko,Are you kicking for Isoko?,Wo dha?
+Ijaw,Cold for Ijaw?,O ke
+Urhobo,Are you kicking for Urhobo?,Wo dha?
+Ijaw,New for Ijaw?,Oko
+Isoko,Are you jumping for Isoko?,Wo dha?
+Ijaw,Old for Ijaw?,Ode
+Urhobo,Are you jumping for Urhobo?,Wo dha?
+Ijaw,Man for Ijaw?,Omohare
+Isoko,Are you climbing for Isoko?,Wo kẹ?
+Ijaw,Woman for Ijaw?,Aye
+Urhobo,Are you climbing for Urhobo?,Wo kẹ?
+Ijaw,Boy for Ijaw?,Omohare omo
+Isoko,Are you falling for Isoko?,Wo dha?
+Ijaw,Girl for Ijaw?,Aye omo
+Urhobo,Are you falling for Urhobo?,Wo dha?
+Ijaw,Baby for Ijaw?,Omo omo
+Isoko,Are you rising for Isoko?,Wo vbe?
+Ijaw,King for Ijaw?,Ovye
+Urhobo,Are you rising for Urhobo?,Wo vbe?
+Ijaw,Chief for Ijaw?,Ovye
+Isoko,Are you fighting for Isoko?,Wo irọ?
+Ijaw,Elder for Ijaw?,Ode
+Urhobo,Are you fighting for Urhobo?,Wo irọ?
+Ijaw,Warri for Ijaw?,Warri
+Isoko,Are you loving for Isoko?,Wo guọ?
+Ijaw,Delta for Ijaw?,Delta
+Urhobo,Are you loving for Urhobo?,Wo guọ?
+Ijaw,Bayelsa for Ijaw?,Bayelsa
+Isoko,Are you hating for Isoko?,Wo ta yẹ?
+Ijaw,Port Harcourt for Ijaw?,Port Harcourt
+Urhobo,Are you hating for Urhobo?,Wo ta yẹ?
+Ijaw,Lagos for Ijaw?,Lagos
+Isoko,Are you missing for Isoko?,Wo guọ?
+Ijaw,I am Ijaw for Ijaw?,Me ere Ijaw
+Urhobo,Are you missing for Urhobo?,Wo guọ?
+Ijaw,Ijaw no dey carry last,Ijaw no dey carry last
+Isoko,Are you remembering for Isoko?,Wo riẹ?
+Itsekiri,What is this for Itsekiri?,Kini yi?
+Urhobo,Are you remembering for Urhobo?,Wo riẹ?
+Itsekiri,Who is this for Itsekiri?,Tani yi?
+Isoko,Are you forgetting for Isoko?,Wo yẹ ejo?
+Itsekiri,Where is it for Itsekiri?,Nibo ni?
+Urhobo,Are you forgetting for Urhobo?,Wo yẹ ejo?
+Isoko,Are you learning for Isoko?,Wo yẹ?
+Urhobo,Are you learning for Urhobo?,Wo yẹ?
+Itsekiri,I love you for Itsekiri?,Mo ni fe e
+Isoko,Are you teaching for Isoko?,Wo fẹ?
+Itsekiri,Good morning for Itsekiri?,Uwe re
+Urhobo,Are you teaching for Urhobo?,Wo fẹ?
+Itsekiri,Good night for Itsekiri?,Odaaro
+Isoko,Are you asking for Isoko?,Wo kẹ?
+Itsekiri,Welcome for Itsekiri?,Uwe re
+Urhobo,Are you asking for Urhobo?,Wo kẹ?
+Itsekiri,My name for Itsekiri?,Oruko mi ni
+Isoko,Are you answering for Isoko?,Wo ta?
+Itsekiri,My father for Itsekiri?,Baba mi
+Urhobo,Are you answering for Urhobo?,Wo ta?
+Itsekiri,My mother for Itsekiri?,Iya mi
+Isoko,Are you begging for Isoko?,Wo kẹ?
+Itsekiri,My brother for Itsekiri?,Egbon mi
+Urhobo,Are you begging for Urhobo?,Wo kẹ?
+Itsekiri,My sister for Itsekiri?,Aburo mi
+Isoko,Are you thanking for Isoko?,Wo ufuoma?
+Itsekiri,My child for Itsekiri?,Omo mi
+Urhobo,Are you thanking for Urhobo?,Wo ufuoma?
+Itsekiri,My friend for Itsekiri?,Ore mi
+Isoko,Are you apologizing for Isoko?,Wo nwẹ?
+Itsekiri,My house for Itsekiri?,Ile mi
+Urhobo,Are you apologizing for Urhobo?,Wo nwẹ?
+Itsekiri,My money for Itsekiri?,Owo mi
+Isoko,Are you forgiving for Isoko?,Wo vwẹ ẹrẹ?
+Itsekiri,My food for Itsekiri?,Ounje mi
+Urhobo,Are you forgiving for Urhobo?,Wo vwẹ ẹrẹ?
+Itsekiri,My water for Itsekiri?,Omi mi
+Isoko,Are you promising for Isoko?,Wo ta?
+Urhobo,Are you promising for Urhobo?,Wo ta?
+Isoko,Are you lying for Isoko?,Wo ta yẹ?
+Itsekiri,Rice for Itsekiri?,Iresi
+Urhobo,Are you lying for Urhobo?,Wo ta yẹ?
+Itsekiri,Fish for Itsekiri?,Eja
+Isoko,Are you cheating for Isoko?,Wo ta yẹ?
+Itsekiri,Meat for Itsekiri?,Eran
+Urhobo,Are you cheating for Urhobo?,Wo ta yẹ?
+Itsekiri,Chicken for Itsekiri?,Adiye
+Isoko,Are you stealing for Isoko?,Wo dẹ?
+Itsekiri,Egg for Itsekiri?,Eyin
+Urhobo,Are you stealing for Urhobo?,Wo dẹ?
+Itsekiri,Bread for Itsekiri?,Buredi
+Isoko,Are you hiding for Isoko?,Wo mu?
+Itsekiri,Yam for Itsekiri?,Isu
+Urhobo,Are you hiding for Urhobo?,Wo mu?
+Itsekiri,Plantain for Itsekiri?,Ogede
+Isoko,Are you seeking for Isoko?,Wo riẹ?
+Itsekiri,Market for Itsekiri?,Oja
+Urhobo,Are you seeking for Urhobo?,Wo riẹ?
+Itsekiri,Go to market for Itsekiri?,Lo si oja
+Isoko,Are you searching for Isoko?,Wo riẹ?
+Itsekiri,Buy for Itsekiri?,Ra
+Urhobo,Are you searching for Urhobo?,Wo riẹ?
+Itsekiri,Sell for Itsekiri?,Ta
+Isoko,Are you finding for Isoko?,Wo riẹ?
+Itsekiri,Money for Itsekiri?,Owo
+Urhobo,Are you finding for Urhobo?,Wo riẹ?
+Itsekiri,House for Itsekiri?,Ile
+Isoko,Are you losing for Isoko?,Wo yẹ?
+Itsekiri,Door for Itsekiri?,Ilekun
+Urhobo,Are you losing for Urhobo?,Wo yẹ?
+Itsekiri,Bed for Itsekiri?,Ibusun
+Isoko,Are you winning for Isoko?,Wo vbe?
+Itsekiri,Chair for Itsekiri?,Aga
+Urhobo,Are you winning for Urhobo?,Wo vbe?
+Itsekiri,Cloth for Itsekiri?,Aso
+Isoko,Are you playing game for Isoko?,Wo ghe?
+Itsekiri,Shoe for Itsekiri?,Bata
+Urhobo,Are you playing game for Urhobo?,Wo ghe?
+Itsekiri,Phone for Itsekiri?,Foonu
+Isoko,Are you watching football for Isoko?,Wo riẹ?
+Itsekiri,Car for Itsekiri?,Moto
+Urhobo,Are you watching football for Urhobo?,Wo riẹ?
+Itsekiri,Road for Itsekiri?,Ona
+Isoko,Are you supporting for Isoko?,Wo fẹ?
+Itsekiri,Church for Itsekiri?,Ile Olorun
+Urhobo,Are you supporting for Urhobo?,Wo fẹ?
+Itsekiri,School for Itsekiri?,Ile iwe
+Isoko,Are you cheering for Isoko?,Wo kẹ?
+Itsekiri,Work for Itsekiri?,Ise
+Urhobo,Are you cheering for Urhobo?,Wo kẹ?
+Itsekiri,Farm for Itsekiri?,Oko
+Isoko,Are you celebrating for Isoko?,Wo ghe?
+Itsekiri,River for Itsekiri?,Odo
+Urhobo,Are you celebrating for Urhobo?,Wo ghe?
+Itsekiri,Sun for Itsekiri?,Oorun
+Isoko,Do you like football for Isoko?,Wo guọ?
+Itsekiri,Moon for Itsekiri?,Osupa
+Urhobo,Do you like football for Urhobo?,Wo guọ?
+Itsekiri,Star for Itsekiri?,Irawo
+Isoko,Do you like music for Isoko?,Wo guọ kẹ?
+Itsekiri,Sky for Itsekiri?,Orun
+Urhobo,Do you like music for Urhobo?,Wo guọ kẹ?
+Itsekiri,Rain for Itsekiri?,Ojo
+Isoko,Do you like dance for Isoko?,Wo guọ ghe?
+Itsekiri,Fire for Itsekiri?,Ina
+Urhobo,Do you like dance for Urhobo?,Wo guọ ghe?
+Itsekiri,Wind for Itsekiri?,Afefe
+Isoko,Do you like food for Isoko?,Wo guọ emu?
+Itsekiri,Day for Itsekiri?,Ojo
+Urhobo,Do you like food for Urhobo?,Wo guọ emu?
+Itsekiri,Night for Itsekiri?,Oru
+Isoko,Do you like money for Isoko?,Wo guọ eghọ?
+Itsekiri,Morning for Itsekiri?,Owuro
+Urhobo,Do you like money for Urhobo?,Wo guọ eghọ?
+Itsekiri,Evening for Itsekiri?,Irole
+Isoko,Do you like wahala for Isoko?,Wo guọ irọ?
+Itsekiri,Today for Itsekiri?,Oni
+Urhobo,Do you like wahala for Urhobo?,Wo guọ irọ?
+Itsekiri,Tomorrow for Itsekiri?,Ola
+Isoko,Do you like peace for Isoko?,Wo guọ ọ vbe?
+Itsekiri,Yesterday for Itsekiri?,Ana
+Urhobo,Do you like peace for Urhobo?,Wo guọ ọ vbe?
+Itsekiri,One for Itsekiri?,Okan
+Isoko,Do you like me for Isoko?,Wo guọ mẹ?
+Itsekiri,Two for Itsekiri?,Meji
+Urhobo,Do you like me for Urhobo?,Wo guọ mẹ?
+Itsekiri,Three for Itsekiri?,Meta
+Isoko,Do you love me for Isoko?,Wo guọ mẹ?
+Itsekiri,Four for Itsekiri?,Merin
+Urhobo,Do you love me for Urhobo?,Wo guọ mẹ?
+Itsekiri,Five for Itsekiri?,Marun
+Isoko,Do you want to marry me for Isoko?,Wo guọ vbe mẹ?
+Itsekiri,Six for Itsekiri?,Mefa
+Urhobo,Do you want to marry me for Urhobo?,Wo guọ vbe mẹ?
+Itsekiri,Seven for Itsekiri?,Meje
+Isoko,Do you want chop for Isoko?,Wo guọ re emu?
+Itsekiri,Eight for Itsekiri?,Mejo
+Urhobo,Do you want chop for Urhobo?,Wo guọ re emu?
+Itsekiri,Nine for Itsekiri?,Mesan
+Isoko,Do you want drink for Isoko?,Wo guọ vwẹ ame?
+Itsekiri,Ten for Itsekiri?,Mewa
+Urhobo,Do you want drink for Urhobo?,Wo guọ vwẹ ame?
+Itsekiri,Yes for Itsekiri?,Beni
+Isoko,Do you want sleep for Isoko?,Wo guọ re do?
+Itsekiri,No for Itsekiri?,Beeni
+Urhobo,Do you want sleep for Urhobo?,Wo guọ re do?
+Itsekiri,Please for Itsekiri?,Jowo
+Isoko,Do you want go for Isoko?,Wo guọ yẹ?
+Itsekiri,Sorry for Itsekiri?,E ma binu
+Urhobo,Do you want go for Urhobo?,Wo guọ yẹ?
+Itsekiri,Forgive me for Itsekiri?,Dariji mi
+Isoko,Do you want come for Isoko?,Wo guọ vre?
+Itsekiri,I am fine for Itsekiri?,Mo wa daadaa
+Urhobo,Do you want come for Urhobo?,Wo guọ vre?
+Itsekiri,I am hungry for Itsekiri?,Ebi n pa mi
+Isoko,Do you want stay for Isoko?,Wo guọ dẹ re?
+Itsekiri,I am thirsty for Itsekiri?,Omi ngbe mi
+Urhobo,Do you want stay for Urhobo?,Wo guọ dẹ re?
+Itsekiri,I am tired for Itsekiri?,Aare mi
+Isoko,Do you want leave for Isoko?,Wo guọ yẹ?
+Itsekiri,I am sick for Itsekiri?,Mo se aisan
+Urhobo,Do you want leave for Urhobo?,Wo guọ yẹ?
+Itsekiri,I am happy for Itsekiri?,Inu mi dun
+Isoko,Do you want talk for Isoko?,Wo guọ ta?
+Itsekiri,Help me for Itsekiri?,Ran mi lowo
+Urhobo,Do you want talk for Urhobo?,Wo guọ ta?
+Itsekiri,Come for Itsekiri?,Wa
+Isoko,Do you want gist for Isoko?,Wo guọ ta?
+Itsekiri,Go for Itsekiri?,Lo
+Urhobo,Do you want gist for Urhobo?,Wo guọ ta?
+Itsekiri,Wait for Itsekiri?,Duro
+Isoko,Do you want play for Isoko?,Wo guọ ghe?
+Itsekiri,Stop for Itsekiri?,Duro
+Urhobo,Do you want play for Urhobo?,Wo guọ ghe?
+Itsekiri,Run for Itsekiri?,Sare
+Isoko,Do you want fight for Isoko?,Wo guọ irọ?
+Itsekiri,Quick for Itsekiri?,Kakia
+Urhobo,Do you want fight for Urhobo?,Wo guọ irọ?
+Itsekiri,Slow for Itsekiri?,Jeje
+Isoko,Do you want peace for Isoko?,Wo guọ ọ vbe?
+Itsekiri,Big for Itsekiri?,Nla
+Urhobo,Do you want peace for Urhobo?,Wo guọ ọ vbe?
+Itsekiri,Small for Itsekiri?,Kekere
+Isoko,Do you want money for Isoko?,Wo guọ eghọ?
+Itsekiri,Good for Itsekiri?,Dara
+Urhobo,Do you want money for Urhobo?,Wo guọ eghọ?
+Itsekiri,Bad for Itsekiri?,Buburu
+Isoko,Do you want job for Isoko?,Wo guọ irọ?
+Itsekiri,Beautiful for Itsekiri?,Lewa
+Urhobo,Do you want job for Urhobo?,Wo guọ irọ?
+Itsekiri,Strong for Itsekiri?,Lagi
+Isoko,Do you want help for Isoko?,Wo guọ fẹ mẹ?
+Itsekiri,Hot for Itsekiri?,Gbona
+Urhobo,Do you want help for Urhobo?,Wo guọ fẹ mẹ?
+Itsekiri,Cold for Itsekiri?,Tutu
+Isoko,Do you need help for Isoko?,Wo guọ fẹ mẹ?
+Itsekiri,New for Itsekiri?,Titun
+Urhobo,Do you need help for Urhobo?,Wo guọ fẹ mẹ?
+Itsekiri,Old for Itsekiri?,Atijo
+Isoko,Do you need water for Isoko?,Wo guọ ame?
+Itsekiri,Man for Itsekiri?,Okunrin
+Urhobo,Do you need water for Urhobo?,Wo guọ ame?
+Itsekiri,Woman for Itsekiri?,Obinrin
+Isoko,Do you need food for Isoko?,Wo guọ emu?
+Itsekiri,Boy for Itsekiri?,Omokunrin
+Urhobo,Do you need food for Urhobo?,Wo guọ emu?
+Itsekiri,Girl for Itsekiri?,Omobinrin
+Isoko,Do you need rest for Isoko?,Wo guọ re do?
+Itsekiri,Baby for Itsekiri?,Omo
+Urhobo,Do you need rest for Urhobo?,Wo guọ re do?
+Itsekiri,King for Itsekiri?,Oba
+Isoko,Do you need sleep for Isoko?,Wo guọ re do?
+Itsekiri,Chief for Itsekiri?,Oloye
+Urhobo,Do you need sleep for Urhobo?,Wo guọ re do?
+Itsekiri,Elder for Itsekiri?,Agba
+Isoko,Do you need love for Isoko?,Wo guọ guọ?
+Itsekiri,Warri for Itsekiri?,Warri
+Urhobo,Do you need love for Urhobo?,Wo guọ guọ?
+Itsekiri,Delta for Itsekiri?,Delta
+Isoko,Do you need money for Isoko?,Wo guọ eghọ?
+Itsekiri,Itsekiri no dey carry last,Itsekiri no dey carry last
+Urhobo,Do you need money for Urhobo?,Wo guọ eghọ?
+Isoko,Do you need time for Isoko?,Wo guọ ẹre?
+Urhobo,Do you need time for Urhobo?,Wo guọ ẹre?
+Isoko,Do you need space for Isoko?,Wo guọ ẹre?
+Urhobo,Do you need space for Urhobo?,Wo guọ ẹre?
+Isoko,Do you need light for Isoko?,Wo guọ ẹrẹ?
+Urhobo,Do you need light for Urhobo?,Wo guọ ẹrẹ?
+Isoko,Do you need network for Isoko?,Wo guọ foni?
+Urhobo,Do you need network for Urhobo?,Wo guọ foni?
+Isoko,Do you need data for Isoko?,Wo guọ foni?
+Urhobo,Do you need data for Urhobo?,Wo guọ foni?
+Isoko,Do you need credit for Isoko?,Wo guọ foni?
+Urhobo,Do you need credit for Urhobo?,Wo guọ foni?
+Isoko,Do you need phone for Isoko?,Wo guọ foni?
+Urhobo,Do you need phone for Urhobo?,Wo guọ foni?
+Isoko,Oghene guide you,Oghene guide you
+Isoko,Do you need charger for Isoko?,Wo guọ foni?
+Isoko,Oghene protect you,Oghene protect you
+Urhobo,Do you need charger for Urhobo?,Wo guọ foni?
+Isoko,Oghene provide for you,Oghene provide for you
+Isoko,Do you need car for Isoko?,Wo guọ mọto?
+Isoko,Oghene heal you,Oghene heal you
+Urhobo,Do you need car for Urhobo?,Wo guọ mọto?
+Isoko,Oghene forgive you,Oghene forgive you
+Isoko,Do you need house for Isoko?,Wo guọ uwẹ?
+Isoko,Oghene answer prayer,Oghene answer prayer
+Urhobo,Do you need house for Urhobo?,Wo guọ uwẹ?
+Isoko,Oghene open door,Oghene open door
+Isoko,Do you need cloth for Isoko?,Wo guọ iwu?
+Isoko,Oghene make way,Oghene make way
+Urhobo,Do you need cloth for Urhobo?,Wo guọ iwu?
+Isoko,Oghene do am,Oghene do am
+Isoko,Do you need shoe for Isoko?,Wo guọ sapa?
+Isoko,Oghene go do am,Oghene go do am
+Urhobo,Do you need shoe for Urhobo?,Wo guọ sapa?
+Isoko,Oghene sabi all,Oghene sabi all
+Isoko,Do you need bag for Isoko?,Wo guọ agba?
+Isoko,Oghene know all,Oghene know all
+Urhobo,Do you need bag for Urhobo?,Wo guọ agba?
+Isoko,Oghene see all,Oghene see all
+Isoko,Do you need key for Isoko?,Wo guọ urẹ?
+Isoko,Oghene hear all,Oghene hear all
+Urhobo,Do you need key for Urhobo?,Wo guọ urẹ?
+Isoko,Oghene na our Father,Oghene na our Father
+Isoko,Do you need pen for Isoko?,Wo guọ vbe?
+Isoko,Jesus na our Saviour,Jesus na our Saviour
+Urhobo,Do you need pen for Urhobo?,Wo guọ vbe?
+Isoko,Holy Spirit na our Comforter,Holy Spirit na our Comforter
+Isoko,Do you need book for Isoko?,Wo guọ ẹwẹ?
+Urhobo,Do you need book for Urhobo?,Wo guọ ẹwẹ?
+Isoko,Do you need school for Isoko?,Wo guọ uwẹ ẹwẹ?
+Urhobo,Do you need school for Urhobo?,Wo guọ uwẹ ẹwẹ?
+Isoko,Do you need teacher for Isoko?,Wo guọ ọsẹ ẹwẹ?
+Urhobo,Do you need teacher for Urhobo?,Wo guọ ọsẹ ẹwẹ?
+Isoko,Do you need doctor for Isoko?,Wo guọ ọsẹ ẹmẹ?
+Urhobo,Do you need doctor for Urhobo?,Wo guọ ọsẹ ẹmẹ?
+Isoko,Do you need pastor for Isoko?,Wo guọ ọsẹ Oghene?
+Urhobo,Do you need pastor for Urhobo?,Wo guọ ọsẹ Oghene?
+Isoko,Do you need friend for Isoko?,Wo guọ ọgba?
+Urhobo,Do you need friend for Urhobo?,Wo guọ ọgba?
+Isoko,Do you need family for Isoko?,Wo guọ ivie?
+Urhobo,Do you need family for Urhobo?,Wo guọ ivie?
+Isoko,Do you need God for Isoko?,Wo guọ Oghene?
+Urhobo,Do you need God for Urhobo?,Wo guọ Oghene?
+Isoko,God dey for you for Isoko?,Oghene re for you
+Urhobo,God dey for you for Urhobo?,Oghene re for you
+Isoko,Jesus love you for Isoko?,Jesus guọ you
+Urhobo,Jesus love you for Urhobo?,Jesus guọ you
+Urhobo,Happy birthday for Urhobo?,Migwo ọdẹ yọ
+Urhobo,Happy new year for Urhobo?,Migwo ọdẹ ọkọ
+Urhobo,Merry Christmas for Urhobo?,Migwo Christmas
+Urhobo,Happy Sunday for Urhobo?,Migwo Sunday
+Urhobo,Happy weekend for Urhobo?,Migwo weekend
+Urhobo,Welcome back for Urhobo?,Migwo re
+Isoko,E don tey for Isoko?,E don tey
+Urhobo,E don tey for Urhobo?,E don tey
+Isoko,How body for Isoko?,Migwo
+Urhobo,How body for Urhobo?,Migwo
+Isoko,How family for Isoko?,Ivie ru kẹ?
+Urhobo,How family for Urhobo?,Ivie ru kẹ?
+Isoko,How mama for Isoko?,Ọni ru kẹ?
+Urhobo,How mama for Urhobo?,Ọni ru kẹ?
+Isoko,How papa for Isoko?,Ọsẹ ru kẹ?
+Urhobo,How papa for Urhobo?,Ọsẹ ru kẹ?
+Isoko,How pikin for Isoko?,Ọmọ ru kẹ?
+Urhobo,How pikin for Urhobo?,Ọmọ ru kẹ?
+Isoko,How work for Isoko?,Irọ ru kẹ?
+Urhobo,How work for Urhobo?,Irọ ru kẹ?
+Isoko,How business for Isoko?,Irọ ru kẹ?
+Urhobo,How business for Urhobo?,Irọ ru kẹ?
+Isoko,How school for Isoko?,Ẹwẹ ru kẹ?
+Urhobo,How school for Urhobo?,Ẹwẹ ru kẹ?
+Isoko,How market for Isoko?,Eki ru kẹ?
+Urhobo,How market for Urhobo?,Eki ru kẹ?
+Isoko,How road for Isoko?,Edẹ ru kẹ?
+Urhobo,How road for Urhobo?,Edẹ ru kẹ?
+Isoko,How weather for Isoko?,Ọrẹ ru kẹ?
+Urhobo,How weather for Urhobo?,Ọrẹ ru kẹ?
+Isoko,How night for Isoko?,Asa ru kẹ?
+Urhobo,How night for Urhobo?,Asa ru kẹ?
+Isoko,How morning for Isoko?,Owhere ru kẹ?
+Urhobo,How morning for Urhobo?,Owhere ru kẹ?
+Isoko,How you sleep for Isoko?,Wo re do vbe?
+Urhobo,How you sleep for Urhobo?,Wo re do vbe?
+Isoko,How you wake for Isoko?,Wo vbe vbe?
+Urhobo,How you wake for Urhobo?,Wo vbe vbe?
+Isoko,You wake for Isoko?,Wo vbe?
+Urhobo,You wake for Urhobo?,Wo vbe?
+Isoko,You pray for Isoko?,Wo vwẹ ẹrẹ?
+Urhobo,You pray for Urhobo?,Wo vwẹ ẹrẹ?
+Isoko,You chop for Isoko?,Wo re emu?
+Urhobo,You chop for Urhobo?,Wo re emu?
+Isoko,You bath for Isoko?,Wo vwẹ ame?
+Urhobo,You bath for Urhobo?,Wo vwẹ ame?
+Isoko,You dress for Isoko?,Wo vbe iwu?
+Urhobo,You dress for Urhobo?,Wo vbe iwu?
+Isoko,You comot for Isoko?,Wo yẹ?
+Urhobo,You comot for Urhobo?,Wo yẹ?
+Isoko,You reach for Isoko?,Wo vbe?
+Urhobo,You reach for Urhobo?,Wo vbe?
+Isoko,You enter for Isoko?,Wo vbe?
+Urhobo,You enter for Urhobo?,Wo vbe?
+Isoko,You sit for Isoko?,Wo dẹ re?
+Urhobo,You sit for Urhobo?,Wo dẹ re?
+Isoko,You stand for Isoko?,Wo vbe rẹ?
+Urhobo,You stand for Urhobo?,Wo vbe rẹ?
+Isoko,You go for Isoko?,Wo yẹ?
+Urhobo,You go for Urhobo?,Wo yẹ?
+Isoko,You come for Isoko?,Wo vre?
+Urhobo,You come for Urhobo?,Wo vre?
+Isoko,You return for Isoko?,Wo vre?
+Urhobo,You return for Urhobo?,Wo vre?
+Isoko,You travel for Isoko?,Wo kẹ?
+Urhobo,You travel for Urhobo?,Wo kẹ?
+Isoko,You waka for Isoko?,Wo kẹ?
+Urhobo,You waka for Urhobo?,Wo kẹ?
+Isoko,You run for Isoko?,Wo dha?
+Urhobo,You run for Urhobo?,Wo dha?
+Isoko,You trek for Isoko?,Wo kẹ?
+Urhobo,You trek for Urhobo?,Wo kẹ?
+Isoko,You drive for Isoko?,Wo kẹ mọto?
+Urhobo,You drive for Urhobo?,Wo kẹ mọto?
+Isoko,You ride for Isoko?,Wo kẹ?
+Urhobo,You ride for Urhobo?,Wo kẹ?
+Isoko,You fly for Isoko?,Wo kẹ?
+Urhobo,You fly for Urhobo?,Wo kẹ?
+Isoko,You swim for Isoko?,Wo vwẹ urhie?
+Urhobo,You swim for Urhobo?,Wo vwẹ urhie?
+Isoko,You climb for Isoko?,Wo kẹ?
+Urhobo,You climb for Urhobo?,Wo kẹ?
+Isoko,You jump for Isoko?,Wo dha?
+Urhobo,You jump for Urhobo?,Wo dha?
+Isoko,You fall for Isoko?,Wo dha?
+Urhobo,You fall for Urhobo?,Wo dha?
+Isoko,You rise for Isoko?,Wo vbe?
+Urhobo,You rise for Urhobo?,Wo vbe?
+Isoko,You win for Isoko?,Wo vbe?
+Urhobo,You win for Urhobo?,Wo vbe?
+Isoko,You lose for Isoko?,Wo yẹ?
+Urhobo,You lose for Urhobo?,Wo yẹ?
+Isoko,You try for Isoko?,Wo irọ?
+Urhobo,You try for Urhobo?,Wo irọ?
+Isoko,You fail for Isoko?,Wo yẹ?
+Urhobo,You fail for Urhobo?,Wo yẹ?
+Isoko,You pass for Isoko?,Wo vbe?
+Urhobo,You pass for Urhobo?,Wo vbe?
+Isoko,You succeed for Isoko?,Wo vbe?
+Urhobo,You succeed for Urhobo?,Wo vbe?
+Isoko,You hammer for Isoko?,Wo vbe?
+Urhobo,You hammer for Urhobo?,Wo vbe?
+Isoko,You blow for Isoko?,Wo vbe?
+Urhobo,You blow for Urhobo?,Wo vbe?
+Isoko,You shine for Isoko?,Wo vbe?
+Urhobo,You shine for Urhobo?,Wo vbe?
+Isoko,You glow for Isoko?,Wo vbe?
+Urhobo,You glow for Urhobo?,Wo vbe?
+Isoko,You fine for Isoko?,Wo mọ?
+Urhobo,You fine for Urhobo?,Wo mọ?
+Isoko,You sweet for Isoko?,Wo mọ?
+Urhobo,You sweet for Urhobo?,Wo mọ?
+Isoko,You hot for Isoko?,Wo vwẹ?
+Urhobo,You hot for Urhobo?,Wo vwẹ?
+Isoko,You cool for Isoko?,Wo kẹ?
+Urhobo,You cool for Urhobo?,Wo kẹ?
+Isoko,You sharp for Isoko?,Wo vbe?
+Urhobo,You sharp for Urhobo?,Wo vbe?
+Isoko,You wise for Isoko?,Wo riẹ?
+Urhobo,You wise for Urhobo?,Wo riẹ?
+Isoko,You strong for Isoko?,Wo vbe?
+Urhobo,You strong for Urhobo?,Wo vbe?
+Isoko,You brave for Isoko?,Wo vbe?
+Urhobo,You brave for Urhobo?,Wo vbe?
+Isoko,You kind for Isoko?,Wo vbe?
+Urhobo,You kind for Urhobo?,Wo vbe?
+Isoko,You wicked for Isoko?,Wo yẹ?
+Urhobo,You wicked for Urhobo?,Wo yẹ?
+Isoko,You good for Isoko?,Wo vbe?
+Urhobo,You good for Urhobo?,Wo vbe?
+Isoko,You bad for Isoko?,Wo yẹ?
+Urhobo,You bad for Urhobo?,Wo yẹ?
+Isoko,You holy for Isoko?,Wo vbe?
+Urhobo,You holy for Urhobo?,Wo vbe?
+Isoko,You blessed for Isoko?,Oghene vbe guọ you
+Urhobo,You blessed for Urhobo?,Oghene vbe guọ you
+Isoko,You lucky for Isoko?,Wo vbe?
+Urhobo,You lucky for Urhobo?,Wo vbe?
+Isoko,You rich for Isoko?,Wo vbe eghọ?
+Urhobo,You rich for Urhobo?,Wo vbe eghọ?
+Isoko,You poor for Isoko?,Wo yẹ eghọ?
+Urhobo,You poor for Urhobo?,Wo yẹ eghọ?
+Isoko,You broke for Isoko?,Wo yẹ eghọ?
+Urhobo,You broke for Urhobo?,Wo yẹ eghọ?
+Isoko,You sapa for Isoko?,Wo yẹ eghọ?
+Urhobo,You sapa for Urhobo?,Wo yẹ eghọ?
+Isoko,You balling for Isoko?,Wo ghe?
+Urhobo,You balling for Urhobo?,Wo ghe?
+Isoko,You chilling for Isoko?,Wo re do?
+Urhobo,You chilling for Urhobo?,Wo re do?
+Isoko,You vibing for Isoko?,Wo ghe?
+Urhobo,You vibing for Urhobo?,Wo ghe?
+Isoko,You cruising for Isoko?,Wo ghe?
+Urhobo,You cruising for Urhobo?,Wo ghe?
+Isoko,You jollying for Isoko?,Wo ghe?
+Urhobo,You jollying for Urhobo?,Wo ghe?
+Isoko,You partying for Isoko?,Wo ghe?
+Urhobo,You partying for Urhobo?,Wo ghe?
+Isoko,You dancing for Isoko?,Wo ghe?
+Urhobo,You dancing for Urhobo?,Wo ghe?
+Isoko,You singing for Isoko?,Wo kẹ?
+Urhobo,You singing for Urhobo?,Wo kẹ?
+Isoko,You rapping for Isoko?,Wo kẹ?
+Urhobo,You rapping for Urhobo?,Wo kẹ?
+Isoko,You acting for Isoko?,Wo ghe?
+Urhobo,You acting for Urhobo?,Wo ghe?
+Isoko,You preaching for Isoko?,Wo ta Oghene?
+Urhobo,You preaching for Urhobo?,Wo ta Oghene?
+Isoko,You teaching for Isoko?,Wo fẹ?
+Urhobo,You teaching for Urhobo?,Wo fẹ?
+Isoko,You learning for Isoko?,Wo yẹ?
+Urhobo,You learning for Urhobo?,Wo yẹ?
+Isoko,You studying for Isoko?,Wo yẹ?
+Urhobo,You studying for Urhobo?,Wo yẹ?
+Isoko,You working for Isoko?,Wo irọ?
+Urhobo,You working for Urhobo?,Wo irọ?
+Isoko,You hustling for Isoko?,Wo irọ?
+Urhobo,You hustling for Urhobo?,Wo irọ?
+Isoko,You grinding for Isoko?,Wo irọ?
+Urhobo,You grinding for Urhobo?,Wo irọ?
+Isoko,You pushing for Isoko?,Wo irọ?
+Urhobo,You pushing for Urhobo?,Wo irọ?
+Isoko,You trying for Isoko?,Wo irọ?
+Urhobo,You trying for Urhobo?,Wo irọ?
+Isoko,You failing for Isoko?,Wo yẹ?
+Urhobo,You failing for Urhobo?,Wo yẹ?
+Isoko,You succeeding for Isoko?,Wo vbe?
+Urhobo,You succeeding for Urhobo?,Wo vbe?
+Isoko,You winning for Isoko?,Wo vbe?
+Urhobo,You winning for Urhobo?,Wo vbe?
+Isoko,You losing for Isoko?,Wo yẹ?
+Urhobo,You losing for Urhobo?,Wo yẹ?
+Isoko,You fighting for Isoko?,Wo irọ?
+Urhobo,You fighting for Urhobo?,Wo irọ?
+Isoko,You struggling for Isoko?,Wo irọ?
+Urhobo,You struggling for Urhobo?,Wo irọ?
+Isoko,You suffering for Isoko?,Wo irọ?
+Urhobo,You suffering for Urhobo?,Wo irọ?
+Isoko,You enjoying for Isoko?,Wo ghe?
+Urhobo,You enjoying for Urhobo?,Wo ghe?
+Isoko,You living for Isoko?,Wo re?
+Urhobo,You living for Urhobo?,Wo re?
+Isoko,You surviving for Isoko?,Wo re?
+Urhobo,You surviving for Urhobo?,Wo re?
+Isoko,You thriving for Isoko?,Wo re vbe?
+Urhobo,You thriving for Urhobo?,Wo re vbe?
+Isoko,You shining for Isoko?,Wo vbe?
+Urhobo,You shining for Urhobo?,Wo vbe?
+Isoko,You glowing for Isoko?,Wo vbe?
+Urhobo,You glowing for Urhobo?,Wo vbe?
+Isoko,You blooming for Isoko?,Wo vbe?
+Urhobo,You blooming for Urhobo?,Wo vbe?
+Isoko,You growing for Isoko?,Wo vbe?
+Urhobo,You growing for Urhobo?,Wo vbe?
+Isoko,You developing for Isoko?,Wo vbe?
+Urhobo,You developing for Urhobo?,Wo vbe?
+Isoko,You improving for Isoko?,Wo vbe?
+Urhobo,You improving for Urhobo?,Wo vbe?
+Isoko,You progressing for Isoko?,Wo vbe?
+Urhobo,You progressing for Urhobo?,Wo vbe?
+Isoko,You moving for Isoko?,Wo kẹ?
+Urhobo,You moving for Urhobo?,Wo kẹ?
+Isoko,You going for Isoko?,Wo yẹ?
+Urhobo,You going for Urhobo?,Wo yẹ?
+Isoko,You rising for Isoko?,Wo vbe?
+Urhobo,You rising for Urhobo?,Wo vbe?
+Isoko,You falling for Isoko?,Wo dha?
+Urhobo,You falling for Urhobo?,Wo dha?
+Isoko,You standing for Isoko?,Wo vbe rẹ?
+Urhobo,You standing for Urhobo?,Wo vbe rẹ?
+Isoko,You sitting for Isoko?,Wo dẹ re?
+Urhobo,You sitting for Urhobo?,Wo dẹ re?
+Isoko,You lying for Isoko?,Wo re do?
+Urhobo,You lying for Urhobo?,Wo re do?
+Isoko,You sleeping for Isoko?,Wo re do?
+Urhobo,You sleeping for Urhobo?,Wo re do?
+Isoko,You dreaming for Isoko?,Wo re do?
+Urhobo,You dreaming for Urhobo?,Wo re do?
+Isoko,You waking for Isoko?,Wo vbe?
+Urhobo,You waking for Urhobo?,Wo vbe?
+Isoko,You yawning for Isoko?,Wo vbe?
+Urhobo,You yawning for Urhobo?,Wo vbe?
+Isoko,You eating for Isoko?,Wo re emu?
+Urhobo,You eating for Urhobo?,Wo re emu?
+Isoko,You drinking for Isoko?,Wo vwẹ ame?
+Urhobo,You drinking for Urhobo?,Wo vwẹ ame?
+Isoko,You chewing for Isoko?,Wo re?
+Urhobo,You chewing for Urhobo?,Wo re?
+Isoko,You licking for Isoko?,Wo re?
+Urhobo,You licking for Urhobo?,Wo re?
+Isoko,You biting for Isoko?,Wo re?
+Urhobo,You biting for Urhobo?,Wo re?
+Isoko,You swallowing for Isoko?,Wo re?
+Urhobo,You swallowing for Urhobo?,Wo re?
+Isoko,You tasting for Isoko?,Wo yẹ?
+Urhobo,You tasting for Urhobo?,Wo yẹ?
+Isoko,You smelling for Isoko?,Wo yẹ?
+Urhobo,You smelling for Urhobo?,Wo yẹ?
+Isoko,You touching for Isoko?,Wo mu?
+Urhobo,You touching for Urhobo?,Wo mu?
+Isoko,You feeling for Isoko?,Wo yẹ?
+Urhobo,You feeling for Urhobo?,Wo yẹ?
+Isoko,You holding for Isoko?,Wo mu?
+Urhobo,You holding for Urhobo?,Wo mu?
+Isoko,You carrying for Isoko?,Wo mu?
+Urhobo,You carrying for Urhobo?,Wo mu?
+Isoko,You lifting for Isoko?,Wo mu?
+Urhobo,You lifting for Urhobo?,Wo mu?
+Isoko,You pushing for Isoko?,Wo dha?
+Urhobo,You pushing for Urhobo?,Wo dha?
+Isoko,You pulling for Isoko?,Wo mu?
+Urhobo,You pulling for Urhobo?,Wo mu?
+Isoko,You dragging for Isoko?,Wo mu?
+Urhobo,You dragging for Urhobo?,Wo mu?
+Isoko,You kicking for Isoko?,Wo dha?
+Urhobo,You kicking for Urhobo?,Wo dha?
+Isoko,You throwing for Isoko?,Wo dha?
+Urhobo,You throwing for Urhobo?,Wo dha?
+Isoko,You catching for Isoko?,Wo mu?
+Urhobo,You catching for Urhobo?,Wo mu?
+Isoko,You scoring for Isoko?,Wo vbe?
+Urhobo,You scoring for Urhobo?,Wo vbe?
+Isoko,You celebrating for Isoko?,Wo ghe?
+Urhobo,You celebrating for Urhobo?,Wo ghe?
+Isoko,You shouting for Isoko?,Wo kẹ?
+Urhobo,You shouting for Urhobo?,Wo kẹ?
+Isoko,You praising for Isoko?,Wo kẹ Oghene?
+Urhobo,You praising for Urhobo?,Wo kẹ Oghene?
+Isoko,You worshipping for Isoko?,Wo vwẹ ẹrẹ?
+Urhobo,You worshipping for Urhobo?,Wo vwẹ ẹrẹ?
+Isoko,You thanking for Isoko?,Wo ufuoma?
+Urhobo,You thanking for Urhobo?,Wo ufuoma?
+Isoko,You praying for Isoko?,Wo vwẹ ẹrẹ?
+Urhobo,You praying for Urhobo?,Wo vwẹ ẹrẹ?
+Isoko,You fasting for Isoko?,Wo vwẹ ẹrẹ?
+Urhobo,You fasting for Urhobo?,Wo vwẹ ẹrẹ?
+Isoko,You giving for Isoko?,Wo vbe?
+Urhobo,You giving for Urhobo?,Wo vbe?
+Isoko,You helping for Isoko?,Wo fẹ?
+Urhobo,You helping for Urhobo?,Wo fẹ?
+Isoko,You supporting for Isoko?,Wo fẹ?
+Urhobo,You supporting for Urhobo?,Wo fẹ?
+Isoko,You encouraging for Isoko?,Wo fẹ?
+Urhobo,You encouraging for Urhobo?,Wo fẹ?
+Isoko,You loving for Isoko?,Wo guọ?
+Urhobo,You loving for Urhobo?,Wo guọ?
+Isoko,You caring for Isoko?,Wo guọ?
+Urhobo,You caring for Urhobo?,Wo guọ?
+Isoko,You sharing for Isoko?,Wo vbe?
+Urhobo,You sharing for Urhobo?,Wo vbe?
+Isoko,You dividing for Isoko?,Wo vbe?
+Urhobo,You dividing for Urhobo?,Wo vbe?
+Isoko,You uniting for Isoko?,Wo vbe?
+Urhobo,You uniting for Urhobo?,Wo vbe?
+Isoko,You joining for Isoko?,Wo vbe?
+Urhobo,You joining for Urhobo?,Wo vbe?
+Isoko,You separating for Isoko?,Wo yẹ?
+Urhobo,You separating for Urhobo?,Wo yẹ?
+Isoko,You breaking for Isoko?,Wo dha?
+Urhobo,You breaking for Urhobo?,Wo dha?
+Isoko,You fixing for Isoko?,Wo vbe?
+Urhobo,You fixing for Urhobo?,Wo vbe?
+Isoko,You solving for Isoko?,Wo vbe?
+Urhobo,You solving for Urhobo?,Wo vbe?
+Isoko,You settling for Isoko?,Wo vbe?
+Urhobo,You settling for Urhobo?,Wo vbe?
+Isoko,You making peace for Isoko?,Wo vbe?
+Urhobo,You making peace for Urhobo?,Wo vbe?
+Isoko,You keeping peace for Isoko?,Wo vbe?
+Urhobo,You keeping peace for Urhobo?,Wo vbe?
+Isoko,You protecting for Isoko?,Wo mu?
+Urhobo,You protecting for Urhobo?,Wo mu?
+Isoko,You defending for Isoko?,Wo mu?
+Urhobo,You defending for Urhobo?,Wo mu?
+Isoko,You attacking for Isoko?,Wo dha?
+Urhobo,You attacking for Urhobo?,Wo dha?
+Isoko,You war for Isoko?,Wo irọ?
+Urhobo,You war for Urhobo?,Wo irọ?
+Isoko,You peace for Isoko?,Wo vbe?
+Urhobo,You peace for Urhobo?,Wo vbe?
+Isoko,You unity for Isoko?,Wo vbe?
+Urhobo,You unity for Urhobo?,Wo vbe?
+Isoko,You love Nigeria for Isoko?,Wo guọ Nigeria?
+Urhobo,You love Nigeria for Urhobo?,Wo guọ Nigeria?
+Isoko,You love Delta for Isoko?,Wo guọ Delta?
+Urhobo,You love Delta for Urhobo?,Wo guọ Delta?
+Isoko,You love Isoko for Isoko?,Wo guọ Isoko?
+Urhobo,You love Isoko for Urhobo?,Wo guọ Isoko?
+Isoko,You love Urhobo for Isoko?,Wo guọ Urhobo?
+Urhobo,You love Urhobo for Urhobo?,Wo guọ Urhobo?
+Isoko,You love Warri for Isoko?,Wo guọ Warri?
+Urhobo,You love Warri for Urhobo?,Wo guọ Warri?
+Isoko,You love Lagos for Isoko?,Wo guọ Lagos?
+Urhobo,You love Lagos for Urhobo?,Wo guọ Lagos?
+Isoko,You love Abuja for Isoko?,Wo guọ Abuja?
+Urhobo,You love Abuja for Urhobo?,Wo guọ Abuja?
+Isoko,You love Africa for Isoko?,Wo guọ Africa?
+Urhobo,You love Africa for Urhobo?,Wo guọ Africa?
+Isoko,You love God for Isoko?,Wo guọ Oghene?
+Urhobo,You love God for Urhobo?,Wo guọ Oghene?
+Urhobo,God forgive for Urhobo?,Oghene vwẹ ẹrẹ
+Urhobo,God do am for Urhobo?,Oghene vbe
+Urhobo,God no go shame you for Urhobo?,Oghene no go shame you
+Urhobo,God go lift you for Urhobo?,Oghene go lift you
+Urhobo,God go bless hustle for Urhobo?,Oghene go bless irọ
+Urhobo,Jesus for Urhobo?,Jesus
+Urhobo,Grace for Urhobo?,Oghene vbe
+Urhobo,Delta go better for Urhobo?,Delta go vbe
+Urhobo,Urhobo go better for Urhobo?,Urhobo go vbe
+Urhobo,Warri go better for Urhobo?,Warri go vbe
+Urhobo,Africa go better for Urhobo?,Africa go vbe
+Urhobo,World go better for Urhobo?,World go vbe
+Urhobo,Goal for Urhobo?,Irọ
+Urhobo,Failure for Urhobo?,Yẹ
+Urhobo,Urhobo people sabi hustle,Urhobo people sabi hustle pass
+Urhobo,Urhobo food sweet,Urhobo food sweet die
+Urhobo,Urhobo culture fine,Urhobo culture fine die
+Urhobo,Oleh na Isoko land,Oleh na Isoko land
+Urhobo,Ozoro na Isoko land,Ozoro na Isoko land
+Urhobo,Ughelli na Urhobo land,Ughelli na Urhobo land
+Urhobo,Delta na our state,Delta na our state
+Urhobo,Warri na our city,Warri na our city
+Urhobo,Sapele na our town,Sapele na our town
+Urhobo,Asaba na capital,Asaba na capital
+Urhobo,Banga soup na Urhobo soup,Banga soup na Urhobo soup
+Urhobo,Starch and banga na heaven,Starch and banga na heaven
+Urhobo,Oghene na God,Oghene na God
