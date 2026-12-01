@@ -108,25 +108,51 @@ function norm(s) {
   return String(s || '').toLowerCase().replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
 }
 function findIsokoAnswer(userText) {
-  const q = norm(userText);
-  if (!q || q.length < 3) return null;
-  for (const r of ISOKO_ROWS) {
+  const rawQ = norm(userText);
+  if (!rawQ || rawQ.length < 2) return null;
+  let wantedLang = null;
+  if (rawQ.includes('urhobo')) wantedLang = 'urhobo';
+  if (rawQ.includes('isoko')) wantedLang = 'isoko';
+  let q = rawQ
+    .replace(/translate to (isoko|urhobo)/g, '')
+    .replace(/translate (to )?(isoko|urhobo)/g, '')
+    .replace(/in (isoko|urhobo)/g, '')
+    .replace(/\btranslate\b/g, '')
+    .replace(/\bplease\b/g, '')
+    .replace(/\s+/g, ' ').trim();
+  if (!q) return null;
+  let rows = ISOKO_ROWS;
+  if (wantedLang) {
+    const langRows = ISOKO_ROWS.filter(r => norm(r.language) === wantedLang);
+    if (langRows.length > 0) rows = langRows;
+  }
+  for (const r of rows) {
     if (norm(r.question) === q) return r;
   }
   let best = null;
-  for (const r of ISOKO_ROWS) {
+  for (const r of rows) {
     const rq = norm(r.question);
-    if (rq.length < 4) continue;
+    if (rq.length < 3) continue;
     if (q.includes(rq) || rq.includes(q)) {
       if (!best || rq.length > norm(best.question).length) best = r;
     }
   }
   if (best) return best;
-  if (q.includes('isoko') || q.includes('urhobo')) {
-    for (const r of ISOKO_ROWS) {
-      const rq = norm(r.question);
-      const words = q.split(' ').filter(w => w.length > 3 && !['how','say','isoko','urhobo','what','mean','means','translate','english'].includes(w));
-      if (words.some(w => rq.includes(w))) return r;
+  const stopWords = new Set(['to','in','isoko','urhobo','translate','please','say','mean','means','what','the','a','an']);
+  const qWords = q.split(' ').filter(w => w.length >= 2 && !stopWords.has(w));
+  const foundParts = [];
+  for (const word of qWords) {
+    let match = rows.find(r => norm(r.question) === word);
+    if (!match) match = rows.find(r => norm(r.question).split(' ').includes(word));
+    if (match && !foundParts.includes(match.answer)) foundParts.push(match.answer);
+  }
+  if (foundParts.length >= 1) {
+    return { language: wantedLang || rows[0]?.language || 'Isoko', question: userText, answer: foundParts.join(' ') };
+  }
+  if (wantedLang) {
+    for (const word of qWords) {
+      const m = ISOKO_ROWS.find(r => norm(r.question).split(' ').includes(word));
+      if (m) return { language: m.language, question: userText, answer: m.answer };
     }
   }
   return null;
@@ -644,7 +670,6 @@ async function gemini(messages, max = 1200, webContext = '', webSources = []) {
 /* ===================== RESPONSE ORCHESTRATION ===================== */
 async function generate(messages, forceSearch = false, max = 1200) {
   const lastUser = [...messages].reverse().find(m => m.role === 'user')?.content || '';
-  // Petrux AI: Use our own Isoko/Urhobo CSV FIRST before Groq/Gemini
   const isokoHit = findIsokoAnswer(lastUser);
   if (isokoHit) {
     return {
