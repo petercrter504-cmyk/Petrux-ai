@@ -4,14 +4,28 @@
  * Origin: Delta State, Nigeria
  * Created in 48 hours.
  *
- * Keeps existing API routes, Paystack Pro plan, Cloudflare image
- * generation, daily image limits, web research, song writing and SSE chat.
- * Adds: stronger reasoning instructions, better context handling, safer
- * caching, bounded concurrency, request validation and provider fallbacks.
+ * Improvements:
+ * - Groq TPM protection and automatic cooldown
+ * - Automatic Gemini fallback
+ * - Smaller conversation context
+ * - Reduced output-token requests
+ * - Reduced web-search context
+ * - Safer caching and bounded concurrency
  *
- * Node.js 18+ required. Existing dependencies: express, pg, resend.
+ * Preserves:
+ * - Paystack Pro
+ * - Cloudflare image generation
+ * - Daily image limits
+ * - Web research
+ * - Song Lab
+ * - Isoko / Urhobo CSV
+ * - Chat and SSE endpoints
+ *
+ * Node.js 18+ required.
+ * Existing dependencies: express, pg, resend.
  * No new npm package is required.
  */
+
 'use strict';
 
 const express = require('express');
@@ -50,7 +64,7 @@ const CLOUDFLARE_API_TOKEN = process.env.CLOUDFLARE_API_TOKEN || '';
 
 const CLOUDFLARE_IMAGE_MODEL = '@cf/black-forest-labs/flux-1-schnell';
 
-const PRICE = 120000; // ₦1,200 in kobo
+const PRICE = 120000;
 const DURATION = 7 * 86400000;
 const PLAN = 'petrux_pro_7_days';
 
@@ -58,6 +72,19 @@ const TIMEOUT = 30000;
 
 const FREE_IMAGE_LIMIT = 3;
 const PRO_IMAGE_LIMIT = 30;
+
+/*
+ * Context limits are deliberately smaller to protect Groq's
+ * 8,000-token-per-minute limit.
+ */
+const MAX_HISTORY_MESSAGES = 6;
+const MAX_MESSAGE_CHARS = 2500;
+const MAX_CONTEXT_CHARS = 7000;
+
+const MAX_WEB_CONTEXT_CHARS = 4500;
+
+const DEFAULT_OUTPUT_TOKENS = 500;
+const SONG_OUTPUT_TOKENS = 900;
 
 /* ===================== PETRUX AI IDENTITY ===================== */
 
@@ -92,7 +119,7 @@ When asked "How were you created?", explain that Peter Oriorowho brought the Pet
 CORE INTELLIGENCE:
 
 - Understand the user's actual intent, not just individual keywords.
-- Use the full recent conversation to resolve references such as "she", "that one",
+- Use recent conversation history to resolve references such as "she", "that one",
   "continue", "the same person", and follow-up questions.
 - Give direct, useful, well-structured answers. Match the user's requested detail.
 - For complex tasks, plan the work internally, solve it carefully, then present
@@ -514,20 +541,34 @@ function clean(messages) {
       typeof m.content === 'string' &&
       m.content.trim()
     )
-    .slice(-12)
+    .slice(-MAX_HISTORY_MESSAGES)
     .map(m => ({
       role: m.role,
-      content: safeText(m.content, 6000)
+      content: safeText(m.content, MAX_MESSAGE_CHARS)
     }));
 
   let total = 0;
   const out = [];
 
+  /*
+   * Work backwards so the newest user message is preserved.
+   */
   for (let i = list.length - 1; i >= 0; i--) {
-    if (total + list[i].content.length > 24000) continue;
+    const item = list[i];
 
-    out.unshift(list[i]);
-    total += list[i].content.length;
+    if (total + item.content.length > MAX_CONTEXT_CHARS) {
+      if (out.length === 0) {
+        out.unshift({
+          role: item.role,
+          content: item.content.slice(-MAX_CONTEXT_CHARS)
+        });
+      }
+
+      continue;
+    }
+
+    out.unshift(item);
+    total += item.content.length;
   }
 
   return out;
@@ -986,7 +1027,7 @@ async function fetchPageText(url) {
 
     if (!r.ok) return '';
 
-    return stripHTML(await r.text()).slice(0, 2500);
+    return stripHTML(await r.text()).slice(0, 1200);
 
   } catch {
     return '';
@@ -1013,12 +1054,14 @@ async function liveWebSearch(query) {
     try {
       const results = await searchNigeriaRSS(q);
 
+      const limited = results.slice(0, 4);
+
       return {
-        results,
+        results: limited,
         provider: 'Nigeria RSS',
-        context: results.map((x, i) =>
+        context: limited.map((x, i) =>
           `SOURCE ${i + 1}\nTitle: ${x.title}\nURL: ${x.url}\nSummary: ${x.snippet}`
-        ).join('\n\n')
+        ).join('\n\n').slice(0, MAX_WEB_CONTEXT_CHARS)
       };
 
     } catch (e) {
@@ -1054,23 +1097,25 @@ async function liveWebSearch(query) {
         throw new Error('No suitable results after filtering.');
       }
 
+      const limited = results.slice(0, 4);
+
       const pages = await Promise.all(
-        results.slice(0, 2).map(x => fetchPageText(x.url))
+        limited.slice(0, 2).map(x => fetchPageText(x.url))
       );
 
       pages.forEach((text, i) => {
         if (text) {
-          results[i].snippet =
-            `${results[i].snippet} ${text}`.slice(0, 1800);
+          limited[i].snippet =
+            `${limited[i].snippet} ${text}`.slice(0, 1400);
         }
       });
 
-      const context = results.map((x, i) =>
+      const context = limited.map((x, i) =>
         `SOURCE ${i + 1}\nTitle: ${x.title}\nURL: ${x.url}\nSummary: ${x.snippet || 'No snippet available.'}`
-      ).join('\n\n');
+      ).join('\n\n').slice(0, MAX_WEB_CONTEXT_CHARS);
 
       return {
-        results,
+        results: limited,
         context,
         provider: name
       };
@@ -1095,6 +1140,35 @@ async function liveWebSearch(query) {
 const responseCache = new Map();
 
 let groqBlockedUntil = 0;
+let groqLastFailure = '';
+
+function getGroqCooldown(error) {
+  if (error.retryAfterMs) {
+    return Math.min(
+      Math.max(error.retryAfterMs, 30000),
+      1800000
+    );
+  }
+
+  /*
+   * A 413 TPM error means the requested token load exceeded
+   * the available throughput. Pause Groq rather than repeatedly
+   * sending requests that will probably fail.
+   */
+  if (error.status === 413) {
+    return 120000;
+  }
+
+  if (error.status === 429) {
+    return 60000;
+  }
+
+  if (error.status >= 500) {
+    return 30000;
+  }
+
+  return 0;
+}
 
 async function responseDetails(r) {
   const raw = await r.text();
@@ -1132,11 +1206,11 @@ For sports results, state only scores supported by the sources and be clear if
 the exact requested match is not confirmed.
 
 SOURCE MATERIAL:
-${webContext}
+${safeText(webContext, MAX_WEB_CONTEXT_CHARS)}
 `;
 }
 
-async function groq(messages, webContext = '', max = 1200, webSources = []) {
+async function groq(messages, webContext = '', max = DEFAULT_OUTPUT_TOKENS, webSources = []) {
   if (!GROQ_API_KEY) {
     const e = new Error('Groq API key is missing.');
     e.status = 503;
@@ -1147,30 +1221,46 @@ async function groq(messages, webContext = '', max = 1200, webSources = []) {
     SYSTEM_PROMPT +
     (webContext ? buildWebInstructions(webContext) : '');
 
+  /*
+   * GPT-OSS requests can consume additional reasoning tokens.
+   * Keep both the input and output budgets conservative.
+   */
+  const safeMax = Math.min(
+    Math.max(Number(max) || DEFAULT_OUTPUT_TOKENS, 200),
+    1000
+  );
+
   const body = {
     model: GROQ_MODEL,
+
     messages: [
       { role: 'system', content: system },
       ...messages
     ],
+
     temperature: webContext ? 0.2 : 0.55,
-    max_completion_tokens: max,
+
+    max_completion_tokens: safeMax,
+
     stream: false
   };
 
   if (GROQ_MODEL.startsWith('openai/gpt-oss-')) {
-    body.reasoning_effort = 'medium';
+    body.reasoning_effort = 'low';
   }
 
   const r = await fetch(
     'https://api.groq.com/openai/v1/chat/completions',
     {
       method: 'POST',
+
       headers: {
         Authorization: `Bearer ${GROQ_API_KEY}`,
         'Content-Type': 'application/json'
       },
+
       body: JSON.stringify(body),
+
       signal: timeoutSignal()
     }
   );
@@ -1212,7 +1302,7 @@ async function groq(messages, webContext = '', max = 1200, webSources = []) {
   };
 }
 
-async function gemini(messages, max = 1200, webContext = '', webSources = []) {
+async function gemini(messages, max = DEFAULT_OUTPUT_TOKENS, webContext = '', webSources = []) {
   if (!GEMINI_API_KEY) {
     const e = new Error('Gemini API key is missing.');
     e.status = 503;
@@ -1226,24 +1316,34 @@ async function gemini(messages, max = 1200, webContext = '', webSources = []) {
     SYSTEM_PROMPT +
     (webContext ? buildWebInstructions(webContext) : '');
 
+  const safeMax = Math.min(
+    Math.max(Number(max) || DEFAULT_OUTPUT_TOKENS, 200),
+    1500
+  );
+
   const r = await fetch(url, {
     method: 'POST',
+
     headers: {
       'Content-Type': 'application/json'
     },
+
     body: JSON.stringify({
       systemInstruction: {
         parts: [{ text: system }]
       },
+
       contents: messages.map(m => ({
         role: m.role === 'assistant' ? 'model' : 'user',
         parts: [{ text: m.content }]
       })),
+
       generationConfig: {
-        maxOutputTokens: max,
+        maxOutputTokens: safeMax,
         temperature: webContext ? 0.2 : 0.55
       }
     }),
+
     signal: timeoutSignal()
   });
 
@@ -1279,11 +1379,10 @@ async function gemini(messages, max = 1200, webContext = '', webSources = []) {
 
 /* ===================== RESPONSE ORCHESTRATION ===================== */
 
-async function generate(messages, forceSearch = false, max = 1200) {
+async function generate(messages, forceSearch = false, max = DEFAULT_OUTPUT_TOKENS) {
   const lastUser =
     [...messages].reverse().find(m => m.role === 'user')?.content || '';
 
-  // Use our own Isoko/Urhobo CSV before Groq/Gemini.
   const isokoHit = findIsokoAnswer(lastUser);
 
   if (isokoHit) {
@@ -1313,6 +1412,7 @@ async function generate(messages, forceSearch = false, max = 1200) {
       messages,
       shouldSearch,
       model: GROQ_MODEL,
+      geminiModel: GEMINI_MODEL,
       max
     }))
     .digest('hex');
@@ -1336,6 +1436,9 @@ async function generate(messages, forceSearch = false, max = 1200) {
 
   let firstError = null;
 
+  /*
+   * GROQ PROVIDER
+   */
   if (
     GROQ_API_KEY &&
     Date.now() >= groqBlockedUntil
@@ -1347,6 +1450,8 @@ async function generate(messages, forceSearch = false, max = 1200) {
         max,
         web?.results || []
       );
+
+      groqLastFailure = '';
 
       if (!shouldSearch) {
         responseCache.set(cacheKey, {
@@ -1365,16 +1470,30 @@ async function generate(messages, forceSearch = false, max = 1200) {
 
     } catch (e) {
       firstError = e;
+      groqLastFailure = e.message;
 
       console.error('Groq provider failed:', e.message);
 
-      if (e.status === 429) {
-        groqBlockedUntil =
-          Date.now() + (e.retryAfterMs || 900000) + 5000;
+      const cooldown = getGroqCooldown(e);
+
+      if (cooldown > 0) {
+        groqBlockedUntil = Date.now() + cooldown;
+
+        console.warn(
+          `Groq temporarily paused for ${Math.ceil(cooldown / 1000)} seconds.`
+        );
       }
     }
+
+  } else if (GROQ_API_KEY && Date.now() < groqBlockedUntil) {
+    console.log(
+      `Groq is cooling down for ${Math.ceil((groqBlockedUntil - Date.now()) / 1000)} seconds. Using fallback.`
+    );
   }
 
+  /*
+   * GEMINI FALLBACK
+   */
   if (GEMINI_API_KEY) {
     try {
       const result = await gemini(
@@ -1424,15 +1543,24 @@ app.get('/api/status', (req, res) => {
     online: true,
 
     brain: {
-      version: '2.0',
+      version: '3.0',
       reasoning: 'enhanced',
-      contextMessages: 12,
+      contextMessages: MAX_HISTORY_MESSAGES,
+      maxContextCharacters: MAX_CONTEXT_CHARS,
+      outputTokens: DEFAULT_OUTPUT_TOKENS,
       selfChecking: 'instruction-guided'
     },
 
     providers: {
       groq: !!GROQ_API_KEY,
-      gemini: !!GEMINI_API_KEY
+      gemini: !!GEMINI_API_KEY,
+
+      groqAvailable: Date.now() >= groqBlockedUntil,
+
+      groqCooldownSeconds: Math.max(
+        0,
+        Math.ceil((groqBlockedUntil - Date.now()) / 1000)
+      )
     },
 
     imageGeneration: {
@@ -1603,7 +1731,7 @@ app.post('/api/song', async (req, res) => {
       content:
         `Write original song lyrics based on this idea: ${prompt}\n` +
         'Include a memorable title, a catchy chorus, verses, and natural musical flow. Do not copy existing songs.'
-    }], false, 1800);
+    }], false, SONG_OUTPUT_TOKENS);
 
     res.json({
       lyrics: result.answer,
@@ -2001,7 +2129,7 @@ app.get('/health', (req, res) => {
   res.json({
     status: 'healthy',
     service: 'Petrux AI',
-    version: '2.0'
+    version: '3.0'
   });
 });
 
@@ -2047,7 +2175,7 @@ app.use((e, req, res, next) => {
 
 app.listen(PORT, () => {
   console.log('================================');
-  console.log('PETRUX AI ONLINE — BRAIN v2.0');
+  console.log('PETRUX AI ONLINE — BRAIN v3.0');
   console.log(`Port: ${PORT}`);
 
   console.log(
@@ -2074,8 +2202,11 @@ app.listen(PORT, () => {
     'Web Search: Nigeria RSS + Bing HTML/RSS + DuckDuckGo'
   );
 
-  console.log('Reasoning: medium (GPT-OSS models)');
-  console.log('Context: up to 12 recent messages');
+  console.log('Groq reasoning: low (GPT-OSS models)');
+  console.log(`Context: ${MAX_HISTORY_MESSAGES} recent messages`);
+  console.log(`Context budget: ${MAX_CONTEXT_CHARS} characters`);
+  console.log(`Default output budget: ${DEFAULT_OUTPUT_TOKENS} tokens`);
+  console.log('Automatic Gemini fallback: enabled');
   console.log('Pro: ₦1,200 / 7 days');
 
   console.log(
