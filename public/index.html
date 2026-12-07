@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#212121">
+<meta name="theme-color" content="#050d18">
 <link rel="manifest" href="/manifest.json">
 <title>Petrux AI</title>
 
@@ -14,12 +14,14 @@
 
 <style>
 :root{
---bg:#212121;
---side:#171717;
---panel:#2f2f2f;
---line:#3d3d3d;
---text:#ececec;
---muted:#a1a1aa;
+--bg:#050b14;
+--side:#07111d;
+--panel:#101c2b;
+--line:#193449;
+--text:#ecfaff;
+--muted:#91aab9;
+--cyan:#54f5ff;
+--blue:#168aff;
 --green:#10a37f;
 }
 
@@ -59,16 +61,52 @@ display:flex;
 overflow:hidden;
 width:100%;
 max-width:100%;
+position:relative;
+background:
+radial-gradient(ellipse at 50% 40%,#0b2438 0%,#07111e 45%,#030812 100%);
+}
+
+/* FUTURISTIC DIGITAL BACKGROUND */
+
+.app:before{
+content:"";
+position:fixed;
+inset:0;
+pointer-events:none;
+z-index:0;
+opacity:.45;
+background-image:
+linear-gradient(#16405a22 1px,transparent 1px),
+linear-gradient(90deg,#16405a22 1px,transparent 1px);
+background-size:38px 38px;
+transform:perspective(500px) rotateX(8deg) scale(1.3);
+transform-origin:center bottom;
+mask-image:linear-gradient(to bottom,transparent 0%,black 35%,black 100%);
+}
+
+.app:after{
+content:"";
+position:fixed;
+inset:0;
+pointer-events:none;
+z-index:0;
+background:
+radial-gradient(circle at 15% 30%,#00d9ff0b,transparent 28%),
+radial-gradient(circle at 85% 65%,#008cff12,transparent 30%);
 }
 
 .sidebar{
 width:260px;
 flex:0 0 260px;
-background:var(--side);
+background:rgba(5,15,27,.96);
+border-right:1px solid #153247;
 display:flex;
 flex-direction:column;
 padding:12px;
 transition:transform .2s;
+position:relative;
+z-index:2;
+backdrop-filter:blur(15px);
 }
 
 .brandrow{
@@ -81,10 +119,12 @@ padding:5px 4px 18px;
 .brand{
 font-weight:750;
 font-size:19px;
+color:white;
 }
 
 .brand span{
-color:#aaa;
+color:var(--cyan);
+text-shadow:0 0 12px var(--cyan);
 }
 
 .iconbtn{
@@ -92,11 +132,11 @@ border:0;
 background:transparent;
 border-radius:9px;
 padding:9px;
-color:#c7c7c7;
+color:#b8d9e8;
 }
 
 .iconbtn:hover,.sidebtn:hover{
-background:#292929;
+background:#123047;
 }
 
 .sidebtn{
@@ -109,7 +149,7 @@ border:0;
 border-radius:9px;
 background:transparent;
 text-align:left;
-color:#e6e6e6;
+color:#d9f3ff;
 font-size:14px;
 }
 
@@ -119,13 +159,14 @@ width:100%;
 padding:12px;
 border:1px solid #7050c9;
 border-radius:12px;
-background:linear-gradient(110deg,#253b68,#56328c,#743da5);
+background:linear-gradient(110deg,#123d66,#56328c,#743da5);
 font-weight:750;
+box-shadow:0 0 20px #593b9b30;
 }
 
 .sideheading{
 font-size:12px;
-color:#888;
+color:#7696a8;
 padding:15px 10px 8px;
 }
 
@@ -145,12 +186,12 @@ padding:9px 11px;
 border:0;
 border-radius:8px;
 background:transparent;
-color:#c8c8c8;
+color:#c8dce8;
 font-size:13px;
 }
 
 .chatitem:hover,.chatitem.active{
-background:#292929;
+background:#10283b;
 color:white;
 }
 
@@ -158,7 +199,7 @@ color:white;
 display:flex;
 align-items:center;
 gap:10px;
-border-top:1px solid #303030;
+border-top:1px solid #153247;
 padding:13px 5px 4px;
 margin-top:10px;
 font-size:13px;
@@ -170,10 +211,12 @@ height:32px;
 border-radius:50%;
 display:grid;
 place-items:center;
-background:#356b60;
-color:white;
+background:#073b50;
+border:1px solid var(--cyan);
+color:var(--cyan);
 font-weight:700;
 flex-shrink:0;
+box-shadow:0 0 13px #00dfff44;
 }
 
 .profile-info{
@@ -186,7 +229,7 @@ font-weight:700;
 
 .profile-status{
 font-size:11px;
-color:#999;
+color:#91aab9;
 }
 
 .main{
@@ -198,26 +241,33 @@ flex-direction:column;
 position:relative;
 overflow:hidden;
 height:100%;
+z-index:1;
+background:transparent;
 }
 
 .topbar{
-height:58px;
-flex:0 0 58px;
+height:70px;
+flex:0 0 70px;
 display:flex;
 align-items:center;
 justify-content:space-between;
 padding:0 20px;
+border-bottom:1px solid #14314766;
+background:rgba(4,13,24,.78);
+backdrop-filter:blur(16px);
+z-index:3;
 }
 
 .modelname{
-font-weight:650;
-font-size:16px;
+font-weight:750;
+font-size:19px;
 cursor:pointer;
+letter-spacing:-.5px;
 }
 
 .status{
 font-size:12px;
-color:#aaa;
+color:#a4c4d3;
 }
 
 .dot{
@@ -230,7 +280,72 @@ margin-right:5px;
 }
 
 .dot.on{
-background:#10a37f;
+background:#38f4bd;
+box-shadow:0 0 10px #38f4bd;
+}
+
+/* PETRUX ORBITAL LOGO */
+
+.petrux-brand{
+display:flex;
+align-items:center;
+gap:12px;
+}
+
+.orbit-logo{
+width:47px;
+height:47px;
+position:relative;
+display:grid;
+place-items:center;
+flex-shrink:0;
+}
+
+.orbit-logo:before,
+.orbit-logo:after{
+content:"";
+position:absolute;
+border:1px solid var(--cyan);
+border-radius:50%;
+inset:4px 0;
+transform:rotate(-30deg);
+box-shadow:0 0 9px #00eaff66;
+animation:orbitSpin 7s linear infinite;
+}
+
+.orbit-logo:after{
+inset:0 5px;
+transform:rotate(55deg);
+animation-direction:reverse;
+}
+
+.orbit-letter{
+font-size:29px;
+font-weight:850;
+color:var(--cyan);
+text-shadow:0 0 12px #00eaff,0 0 28px #00eaff;
+z-index:1;
+}
+
+@keyframes orbitSpin{
+to{transform:rotate(330deg);}
+}
+
+.brand-status{
+font-size:11px;
+color:#72dbe8;
+margin-top:-3px;
+}
+
+.brand-status:before{
+content:"";
+display:inline-block;
+width:6px;
+height:6px;
+background:#36f4b5;
+border-radius:50%;
+margin-right:5px;
+box-shadow:0 0 8px #36f4b5;
 }
 
 .mobilemenu{
@@ -261,6 +376,19 @@ overflow-x:hidden;
 overscroll-behavior:contain;
 -webkit-overflow-scrolling:touch;
 padding:20px 20px 30px;
+position:relative;
+}
+
+.chatarea:before{
+content:"";
+position:fixed;
+pointer-events:none;
+inset:70px 0 0 260px;
+opacity:.12;
+background:
+radial-gradient(circle at 30% 30%,#00eaff 1px,transparent 2px),
+radial-gradient(circle at 80% 60%,#00aaff 1px,transparent 2px);
+background-size:70px 70px,110px 110px;
 }
 
 .welcome{
@@ -271,16 +399,19 @@ align-items:center;
 justify-content:center;
 text-align:center;
 padding:30px;
+position:relative;
 }
 
 .welcome h1{
 font-size:30px;
-font-weight:600;
+font-weight:650;
 margin:0 0 15px;
+color:white;
+text-shadow:0 0 20px #00cfff44;
 }
 
 .welcome p{
-color:#aaa;
+color:#a1bac9;
 max-width:500px;
 margin:0;
 }
@@ -293,6 +424,7 @@ margin:0 auto;
 display:flex;
 flex-direction:column;
 gap:28px;
+position:relative;
 }
 
 .message{
@@ -316,10 +448,12 @@ word-break:normal;
 }
 
 .message.user .bubble{
-background:#303030;
+background:linear-gradient(135deg,#122a41,#17283b);
+border:1px solid #23485e;
 border-radius:20px;
 padding:11px 17px;
 white-space:pre-wrap;
+box-shadow:0 5px 20px #0003;
 }
 
 .message.assistant .bubble{
@@ -330,7 +464,7 @@ max-width:100%;
 }
 
 .message.assistant .avatar{
-background:#10a37f;
+background:#073b50;
 }
 
 .answer-content{
@@ -404,20 +538,20 @@ margin:5px 0;
 .markdown-body blockquote{
 margin:16px 0;
 padding:3px 0 3px 16px;
-border-left:3px solid #777;
-color:#c7c7c7;
+border-left:3px solid var(--cyan);
+color:#c7dce8;
 max-width:100%;
 overflow-wrap:anywhere;
 }
 
 .markdown-body hr{
 border:0;
-border-top:1px solid #444;
+border-top:1px solid #29485b;
 margin:24px 0;
 }
 
 .markdown-body a{
-color:#8ecbff;
+color:#72d9ff;
 text-decoration:underline;
 text-underline-offset:3px;
 overflow-wrap:anywhere;
@@ -425,16 +559,16 @@ word-break:break-word;
 }
 
 .markdown-body a:hover{
-color:#c4e5ff;
+color:white;
 }
 
 .markdown-body strong{
 font-weight:700;
-color:#fff;
+color:white;
 }
 
 .markdown-body em{
-color:#ddd;
+color:#d5e8f2;
 }
 
 .markdown-body img{
@@ -460,7 +594,7 @@ white-space:normal;
 
 .markdown-body th,
 .markdown-body td{
-border:1px solid #4a4a4a;
+border:1px solid #29485b;
 padding:9px 12px;
 text-align:left;
 min-width:100px;
@@ -469,21 +603,21 @@ overflow-wrap:anywhere;
 }
 
 .markdown-body th{
-background:#303030;
+background:#112a40;
 font-weight:700;
 }
 
 .markdown-body tr:nth-child(even){
-background:#292929;
+background:#0d1d2c;
 }
 
 .markdown-body code:not(pre code){
-background:#343434;
-border:1px solid #454545;
+background:#102a3d;
+border:1px solid #24485d;
 border-radius:5px;
 padding:2px 6px;
 font:.88em ui-monospace,SFMono-Regular,Consolas,monospace;
-color:#f0c674;
+color:#8eeeff;
 overflow-wrap:anywhere;
 white-space:break-word;
 }
@@ -492,9 +626,9 @@ white-space:break-word;
 position:relative;
 display:block;
 margin:17px 0 21px;
-border:1px solid #414141;
+border:1px solid #23465c;
 border-radius:12px;
-background:#0d0d0d;
+background:#030b13;
 overflow:hidden;
 width:100%;
 max-width:100%;
@@ -509,9 +643,9 @@ align-items:center;
 justify-content:space-between;
 gap:10px;
 padding:0 12px;
-background:#252525;
-border-bottom:1px solid #3b3b3b;
-color:#c7c7c7;
+background:#102235;
+border-bottom:1px solid #23465c;
+color:#c7e4f0;
 font-size:12px;
 width:100%;
 min-width:0;
@@ -528,8 +662,8 @@ text-overflow:ellipsis;
 
 .code-copy{
 flex-shrink:0;
-border:1px solid #505050;
-background:#303030;
+border:1px solid #37627b;
+background:#17344a;
 color:#eee;
 border-radius:7px;
 padding:5px 10px;
@@ -537,7 +671,7 @@ font-size:12px;
 }
 
 .code-copy:hover{
-background:#454545;
+background:#24516c;
 }
 
 .code-shell pre{
@@ -579,15 +713,15 @@ overflow-x:auto;
 .copy-answer{
 margin-top:13px;
 padding:6px 10px;
-border:1px solid #4a4a4a;
+border:1px solid #28516a;
 border-radius:8px;
 background:transparent;
-color:#aaa;
+color:#9ac8db;
 font-size:12px;
 }
 
 .copy-answer:hover{
-background:#333;
+background:#123149;
 color:white;
 }
 
@@ -599,9 +733,9 @@ cursor:not-allowed;
 .sources-box{
 margin-top:14px;
 padding:12px;
-border:1px solid #444;
+border:1px solid #23465c;
 border-radius:12px;
-background:#292929;
+background:#0b1b2a;
 width:100%;
 max-width:100%;
 min-width:0;
@@ -611,7 +745,7 @@ overflow:hidden;
 .sources-title{
 font-size:12px;
 font-weight:700;
-color:#aaa;
+color:#a4c4d3;
 margin-bottom:8px;
 }
 
@@ -619,7 +753,7 @@ margin-bottom:8px;
 display:block;
 width:100%;
 max-width:100%;
-color:#7dd3fc;
+color:#72d9ff;
 font-size:13px;
 padding:7px 0;
 text-decoration:none;
@@ -633,7 +767,170 @@ text-decoration:underline;
 color:white;
 }
 
-/* Composer */
+/* FUTURISTIC THINKING PANEL */
+
+.thinking-panel{
+width:min(100%,390px);
+margin:5px 0 10px;
+padding:17px 18px;
+border:1px solid #48f5ff;
+border-radius:21px;
+background:
+linear-gradient(145deg,#061827f2,#07111ff5);
+box-shadow:
+0 0 8px #00eaff77,
+0 0 25px #00cfff30,
+inset 0 0 22px #00cfff0c;
+overflow:hidden;
+position:relative;
+}
+
+.thinking-panel:before{
+content:"";
+position:absolute;
+inset:0;
+background:linear-gradient(110deg,transparent,#42efff0b,transparent);
+animation:panelShine 4s linear infinite;
+pointer-events:none;
+}
+
+@keyframes panelShine{
+from{transform:translateX(-100%);}
+to{transform:translateX(100%);}
+}
+
+.thinking-logo{
+width:175px;
+height:175px;
+margin:0 auto 10px;
+position:relative;
+display:grid;
+place-items:center;
+}
+
+.thinking-logo:before,
+.thinking-logo:after{
+content:"";
+position:absolute;
+width:155px;
+height:72px;
+border:2px solid #51f5ff;
+border-radius:50%;
+box-shadow:0 0 12px #00eaff88,inset 0 0 12px #00eaff33;
+}
+
+.thinking-logo:before{
+transform:rotate(0deg);
+animation:thinkingOrbit 5s linear infinite;
+}
+
+.thinking-logo:after{
+transform:rotate(90deg);
+animation:thinkingOrbit 7s linear infinite reverse;
+}
+
+.thinking-logo-inner{
+width:82px;
+height:82px;
+border:2px solid #54f5ff;
+border-radius:50%;
+display:grid;
+place-items:center;
+font-size:55px;
+font-weight:850;
+color:#65f7ff;
+text-shadow:0 0 15px #00eaff,0 0 30px #00eaff;
+box-shadow:0 0 25px #00dfff55,inset 0 0 20px #00dfff22;
+animation:logoPulse 2s ease-in-out infinite;
+}
+
+@keyframes thinkingOrbit{
+to{transform:rotate(360deg);}
+}
+
+@keyframes logoPulse{
+50%{
+transform:scale(1.06);
+box-shadow:0 0 35px #00dfff88;
+}
+}
+
+.thinking-step{
+display:flex;
+align-items:center;
+gap:10px;
+font-size:15px;
+padding:9px 0;
+color:#c7dce8;
+opacity:.45;
+transition:.3s;
+}
+
+.thinking-step.active{
+opacity:1;
+color:#65f5ff;
+text-shadow:0 0 12px #00dfff66;
+}
+
+.thinking-step.done{
+opacity:.8;
+color:#79dfb9;
+}
+
+.step-indicator{
+width:8px;
+height:8px;
+border-radius:50%;
+background:#547183;
+flex-shrink:0;
+}
+
+.thinking-step.active .step-indicator{
+background:#5bf5ff;
+box-shadow:0 0 12px #5bf5ff;
+animation:stepBlink .9s infinite alternate;
+}
+
+.thinking-step.done .step-indicator{
+background:#51eab0;
+}
+
+@keyframes stepBlink{
+to{opacity:.3;transform:scale(.7);}
+}
+
+/* SOUND WAVE */
+
+.soundwave{
+height:62px;
+display:flex;
+align-items:center;
+justify-content:center;
+gap:4px;
+margin:8px 0 4px;
+overflow:hidden;
+}
+
+.soundwave span{
+width:3px;
+height:8px;
+border-radius:8px;
+background:#50f5ff;
+box-shadow:0 0 8px #00eaff;
+animation:wave 1s ease-in-out infinite alternate;
+}
+
+.soundwave span:nth-child(3n){animation-delay:.2s;}
+.soundwave span:nth-child(4n){animation-delay:.4s;}
+.soundwave span:nth-child(5n){animation-delay:.6s;}
+.soundwave span:nth-child(2n){animation-delay:.1s;}
+
+@keyframes wave{
+from{height:5px;opacity:.5;}
+to{height:42px;opacity:1;}
+}
+
+/* COMPOSER */
 
 .composerwrap{
 width:min(790px,calc(100% - 30px));
@@ -641,17 +938,21 @@ min-width:0;
 max-width:100%;
 margin:0 auto 16px;
 flex:0 0 auto;
+position:relative;
+z-index:2;
 }
 
 .composer{
-background:#303030;
-border:1px solid #454545;
+background:rgba(10,27,43,.95);
+border:1px solid #28546b;
 border-radius:26px;
 padding:10px 12px;
 display:flex;
 align-items:flex-end;
 gap:9px;
 min-width:0;
+box-shadow:0 0 20px #00baff13;
+backdrop-filter:blur(12px);
 }
 
 #question{
@@ -668,6 +969,10 @@ padding:7px 4px;
 font-size:15px;
 }
 
+#question::placeholder{
+color:#83a5b8;
+}
+
 .round{
 width:38px;
 height:38px;
@@ -676,14 +981,16 @@ border:0;
 border-radius:50%;
 display:grid;
 place-items:center;
-background:#555;
+background:#16384e;
+color:#9ddfff;
 }
 
 .round.send{
-background:#f4f4f4;
-color:#171717;
+background:#35dff2;
+color:#04101a;
 font-size:20px;
 font-weight:700;
+box-shadow:0 0 13px #00eaff66;
 }
 
 .round:disabled{
@@ -696,7 +1003,7 @@ align-items:center;
 justify-content:space-between;
 gap:8px;
 padding:8px 8px 0;
-color:#999;
+color:#8ba9b9;
 font-size:11px;
 }
 
@@ -715,7 +1022,7 @@ text-align:right;
 .disclaimer{
 flex:0 0 auto;
 text-align:center;
-color:#888;
+color:#7694a5;
 font-size:11px;
 padding:0 10px 12px;
 }
@@ -732,7 +1039,7 @@ font-size:27px;
 }
 
 .muted{
-color:#aaa;
+color:#9ab4c3;
 }
 
 .field{
@@ -752,8 +1059,8 @@ margin-bottom:8px;
 width:100%;
 max-width:100%;
 min-width:0;
-background:#303030;
-border:1px solid #484848;
+background:#102235;
+border:1px solid #28516a;
 border-radius:13px;
 padding:13px;
 color:white;
@@ -761,17 +1068,18 @@ outline:0;
 }
 
 .primary{
-background:#10a37f;
-border:0;
+background:linear-gradient(110deg,#087eaa,#10a3c9);
+border:1px solid #4ceaff66;
 color:white;
 border-radius:12px;
 padding:11px 17px;
 font-weight:650;
+box-shadow:0 0 15px #00cfff22;
 }
 
 .secondary{
-background:#333;
-border:1px solid #555;
+background:#123047;
+border:1px solid #28516a;
 border-radius:12px;
 padding:10px 15px;
 }
@@ -779,8 +1087,8 @@ padding:10px 15px;
 .result{
 margin-top:18px;
 padding:16px;
-background:#2b2b2b;
-border:1px solid #414141;
+background:#0b1c2b;
+border:1px solid #28516a;
 border-radius:13px;
 white-space:pre-wrap;
 overflow-wrap:anywhere;
@@ -798,7 +1106,7 @@ max-height:700px;
 object-fit:contain;
 border-radius:12px;
 margin-top:12px;
-background:#171717;
+background:#07111d;
 }
 
 .image-actions{
@@ -811,7 +1119,7 @@ margin-top:12px;
 .image-actions a{
 display:inline-block;
 text-decoration:none;
-background:#10a37f;
+background:#087eaa;
 color:white;
 padding:10px 15px;
 border-radius:10px;
@@ -820,7 +1128,7 @@ font-weight:650;
 
 .image-limit{
 font-size:13px;
-color:#aaa;
+color:#9ab4c3;
 margin-top:10px;
 }
 
@@ -837,7 +1145,7 @@ display:none;
 position:fixed;
 inset:0;
 z-index:100;
-background:#000b;
+background:#000c;
 align-items:center;
 justify-content:center;
 padding:18px;
@@ -852,7 +1160,7 @@ display:flex;
 width:min(440px,100%);
 max-height:95vh;
 overflow-y:auto;
-background:linear-gradient(145deg,#242438,#171725);
+background:linear-gradient(145deg,#10233a,#10101e);
 border:1px solid #6550a5;
 border-radius:23px;
 padding:25px;
@@ -865,7 +1173,7 @@ position:absolute;
 right:16px;
 top:13px;
 border:0;
-background:#333;
+background:#233a50;
 border-radius:50%;
 width:30px;
 height:30px;
@@ -923,9 +1231,9 @@ cursor:wait;
 .pro-email{
 width:100%;
 padding:13px;
-background:#303030;
+background:#102235;
 color:white;
-border:1px solid #555;
+border:1px solid #28516a;
 border-radius:12px;
 outline:0;
 }
@@ -942,7 +1250,7 @@ overflow-wrap:anywhere;
 display:none;
 }
 
-/* Mobile layout */
+/* MOBILE */
 
 @media(max-width:700px){
 
@@ -962,7 +1270,7 @@ transform:translateX(0);
 display:block;
 position:fixed;
 inset:0;
-background:#0008;
+background:#000b;
 z-index:19;
 }
 
@@ -983,10 +1291,6 @@ width:100%;
 min-width:0;
 padding:12px 14px 20px;
 overflow-x:hidden;
-}
-
-.composerwrap{
-width:calc(100% - 20px);
 }
 
 .messages{
@@ -1080,8 +1384,6 @@ width:calc(100% - 28px);
 margin:25px auto;
 }
 
-/* Keep the composer at the bottom of the chat page */
-
 .page.active#chat{
 display:flex;
 flex:1 1 0%;
@@ -1105,7 +1407,7 @@ width:calc(100% - 20px);
 margin:0 auto;
 padding-top:8px;
 padding-bottom:max(10px,env(safe-area-inset-bottom));
-background:var(--bg);
+background:transparent;
 }
 
 #chat .disclaimer{
@@ -1113,9 +1415,36 @@ flex:0 0 auto;
 padding:0 10px 8px;
 }
 
+.thinking-panel{
+width:100%;
+max-width:390px;
+padding:13px;
 }
 
-/* Extra-small phones */
+.thinking-logo{
+width:145px;
+height:145px;
+}
+
+.thinking-logo:before,
+.thinking-logo:after{
+width:130px;
+height:60px;
+}
+
+.thinking-logo-inner{
+width:70px;
+height:70px;
+font-size:47px;
+}
+
+.thinking-step{
+font-size:14px;
+}
+
+}
+
+/* SMALL PHONES */
 
 @media(max-width:380px){
 
@@ -1162,7 +1491,14 @@ width:calc(100% - 14px);
 
 }
 
-/* Prevent accidental whole-page horizontal scrolling */
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media(prefers-reduced-motion:reduce){
+*{
+animation-duration:.01ms!important;
+animation-iteration-count:1!important;
+}
+}
 
 html,body{
 overflow-x:hidden;
@@ -1209,8 +1545,22 @@ overflow-x:hidden;
 <header class="topbar">
 
 <div class="row">
+
 <button class="iconbtn mobilemenu" onclick="toggleSidebar(true)">☰</button>
-<div class="modelname" onclick="showPage('chat')">Petrux AI</div>
+
+<div class="petrux-brand" onclick="showPage('chat')">
+
+<div class="orbit-logo">
+<span class="orbit-letter">P</span>
+</div>
+
+<div>
+<div class="modelname">Petrux AI</div>
+<div class="brand-status">Online · Intelligent AI</div>
+</div>
+
+</div>
+
 </div>
 
 <div class="status">
@@ -1225,8 +1575,15 @@ overflow-x:hidden;
 <div class="chatarea" id="chatarea">
 
 <div class="welcome" id="welcome">
+
+<div class="thinking-logo" style="width:130px;height:130px;margin-bottom:20px;">
+<div class="thinking-logo-inner">P</div>
+</div>
+
 <h1>What can I help with?</h1>
-<p>Ask Petrux anything. Get help with ideas, writing, learning and more.</p>
+
+<p>Welcome to Petrux AI. Ask anything, explore ideas and discover more.</p>
+
 </div>
 
 <div class="messages" id="messages"></div>
@@ -1239,9 +1596,9 @@ overflow-x:hidden;
 
 <button class="round" onclick="showPage('images')">＋</button>
 
-<textarea id="question" rows="1" placeholder="Message Petrux AI..."></textarea>
+<textarea id="question" rows="1" placeholder="Ask Petrux AI anything..."></textarea>
 
-<button class="round send" id="sendBtn" onclick="sendMessage()">↑</button>
+<button class="round send" id="sendBtn" onclick="sendMessage()">➤</button>
 
 </div>
 
@@ -1482,7 +1839,7 @@ showPage('chat');
 
 }
 
-/* Safe Markdown rendering */
+/* SAFE MARKDOWN */
 
 function renderMarkdown(target,rawText){
 
@@ -1625,6 +1982,8 @@ if(!ok)throw new Error('Copy failed');
 
 }
 
+/* SOURCES */
+
 function createSourcesBox(sources){
 
 if(!Array.isArray(sources)||!sources.length)return null;
@@ -1669,7 +2028,112 @@ return box;
 
 }
 
-/* Add a message and keep its copy text synchronized */
+/* SOUND WAVE HTML */
+
+function createSoundWave(){
+
+const wave=document.createElement('div');
+
+wave.className='soundwave';
+
+for(let i=0;i<39;i++){
+
+const bar=document.createElement('span');
+
+wave.append(bar);
+
+}
+
+return wave;
+
+}
+
+/* THINKING PANEL */
+
+function showThinking(bubble){
+
+bubble.innerHTML='';
+
+const panel=document.createElement('div');
+
+panel.className='thinking-panel';
+
+const logo=document.createElement('div');
+
+logo.className='thinking-logo';
+
+const inner=document.createElement('div');
+
+inner.className='thinking-logo-inner';
+inner.textContent='P';
+
+logo.append(inner);
+
+panel.append(logo);
+
+const labels=[
+'Analyzing your message...',
+'Preparing context...',
+'Generating response...'
+];
+
+const steps=[];
+
+labels.forEach((label,index)=>{
+
+const step=document.createElement('div');
+
+step.className='thinking-step'+(index===0?' active':'');
+
+const indicator=document.createElement('span');
+
+indicator.className='step-indicator';
+
+const text=document.createElement('span');
+
+text.textContent=label;
+
+step.append(indicator,text);
+
+panel.append(step);
+
+steps.push(step);
+
+});
+
+panel.append(createSoundWave());
+
+bubble.append(panel);
+
+let current=0;
+
+const timer=setInterval(()=>{
+
+if(!bubble.isConnected){
+
+clearInterval(timer);
+return;
+
+}
+
+if(current<steps.length-1){
+
+steps[current].classList.remove('active');
+steps[current].classList.add('done');
+
+current++;
+
+steps[current].classList.add('active');
+
+}
+
+},1800);
+
+return ()=>clearInterval(timer);
+
+}
+
+/* ADD MESSAGE */
 
 function addMessage(role,text,sources=[]){
 
@@ -1681,7 +2145,6 @@ row.className='message '+role;
 const bubble=document.createElement('div');
 bubble.className='bubble';
 
-/* Store the actual text separately from the rendered HTML */
 bubble.dataset.copyText=String(text??'');
 
 if(role==='assistant'){
@@ -1716,12 +2179,10 @@ const copyButton=document.createElement('button');
 copyButton.className='copy-answer';
 copyButton.textContent='📋 Copy';
 
-/* Do not allow copying the temporary Thinking message */
 copyButton.disabled=String(text).trim()==='Thinking...';
 
 copyButton.onclick=async()=>{
 
-/* Read the latest answer from the bubble, not the original function argument */
 const answerToCopy=bubble.dataset.copyText||'';
 
 if(!answerToCopy||answerToCopy.trim()==='Thinking...'){
@@ -1777,7 +2238,6 @@ box,
 answerBox.querySelector('.copy-answer')
 );
 
-/* Keep the answer copy button attached to the latest answer */
 const copyButton=answerBox.querySelector('.copy-answer');
 
 if(copyButton){
@@ -1786,7 +2246,7 @@ copyButton.disabled=false;
 
 }
 
-/* Chat request with timeout and clear errors */
+/* CHAT REQUEST */
 
 async function sendMessage(){
 
@@ -1808,8 +2268,9 @@ addMessage('user',text);
 
 const bubble=addMessage('assistant','Thinking...');
 
-/* Empty until the real answer arrives */
 bubble.dataset.copyText='';
+
+const stopThinking=showThinking(bubble);
 
 busy=true;
 
@@ -1865,12 +2326,12 @@ const answer=data.answer||'Sorry, no answer was returned.';
 
 const sources=Array.isArray(data.sources)?data.sources:[];
 
-/* IMPORTANT: Update the copy text before rendering the answer */
+stopThinking();
+
 bubble.dataset.copyText=answer;
 
 renderMarkdown(bubble,answer);
 
-/* Enable copying now that the real answer exists */
 const answerCopyButton=bubble.parentElement.querySelector('.copy-answer');
 
 if(answerCopyButton){
@@ -1907,6 +2368,8 @@ saveChats();
 
 }catch(error){
 
+stopThinking();
+
 console.error('Petrux chat error:',error);
 
 let errorMessage;
@@ -1921,7 +2384,6 @@ errorMessage='Sorry, there was a problem: '+error.message;
 
 }
 
-/* Display the error and synchronize the copy button */
 bubble.textContent=errorMessage;
 bubble.dataset.copyText=errorMessage;
 
@@ -1944,6 +2406,8 @@ $('sendBtn').disabled=false;
 }
 
 }
+
+/* SONG LAB */
 
 async function writeSong(){
 
@@ -2006,6 +2470,8 @@ button.disabled=false;
 }
 
 }
+
+/* IMAGE GENERATION */
 
 function updateImageLimit(data){
 
@@ -2178,6 +2644,8 @@ return /pro required|subscription required|unauthorized|access denied/i.test(mes
 
 }
 
+/* VOICE STUDIO */
+
 async function askVoice(){
 
 const text=$('voiceInput').value.trim();
@@ -2273,6 +2741,8 @@ speech.rate=1;
 speechSynthesis.speak(speech);
 
 }
+
+/* PAYSTACK */
 
 function openPro(){
 
@@ -2417,7 +2887,7 @@ window.location.pathname
 
 }
 
-/* Composer input resizing */
+/* COMPOSER */
 
 $('question').addEventListener('input',function(){
 
@@ -2439,7 +2909,7 @@ sendMessage();
 
 });
 
-/* Keep chat composer visible when mobile keyboard opens */
+/* MOBILE KEYBOARD */
 
 if(window.visualViewport){
 
@@ -2455,7 +2925,7 @@ $('chatarea').scrollTop=$('chatarea').scrollHeight;
 
 }
 
-/* Start application */
+/* APPLICATION STARTUP */
 
 renderChats();
 
